@@ -1,0 +1,710 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>통영시 버스노선표 — 시내버스 128개 노선 · 정류장 8,309곳 | 통영시 생활정보</title>
+<meta name="description" content="통영시 시내버스 128개 노선의 기점·종점과 정류장 8,309곳을 노선별 순서대로 표로 정리했습니다. 노선마다 지나는 정류장 이름을 순서대로 적었습니다. 통영시 시외·고속버스와 기차 시간표는 아직 싣지 않았습니다. 시외버스는 출발 터미널 홈페이지나 교통 앱에서 확인하세요.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://seosan-info.github.io/tongyeong/guide/bus/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="통영시 버스노선표 — 시내버스 128개 노선 · 정류장 8,309곳 | 통영시 생활정보">
+<meta property="og:description" content="통영시 시내버스 128개 노선의 기점·종점과 정류장 8,309곳을 노선별 순서대로 표로 정리했습니다. 노선마다 지나는 정류장 이름을 순서대로 적었습니다. 통영시 시외·고속버스와 기차 시간표는 아직 싣지 않았습니다. 시외버스는 출발 터미널 홈페이지나 교통 앱에서 확인하세요.">
+<meta property="og:url" content="https://seosan-info.github.io/tongyeong/guide/bus/">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary">
+<style>
+:root{--ink:#16211c;--ink2:#3d4a44;--muted:#79847e;--paper:#fff;--bg:#f5f6f2;
+--line:#e3e7e1;--line2:#edf0ea;--green:#1f6b52;--green-d:#155141;--green-s:#e8f2ec;
+--gold:#a97512;--gold-s:#fbf2dd;--blue:#2f5f9e;--blue-s:#eaf0f9}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);line-height:1.6;font-size:15px;
+font-family:"Pretendard","Pretendard Variable",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",system-ui,sans-serif;
+letter-spacing:-.012em;-webkit-font-smoothing:antialiased}
+a{color:var(--green)}
+.wrap{max-width:880px;margin:0 auto;padding:0 16px}
+header.top{background:var(--paper);border-bottom:1px solid var(--line)}
+header.top .wrap{padding:12px 16px}
+header.top .back{display:inline-block;font-size:13px;font-weight:700;text-decoration:none;color:var(--green)}
+header.top .site{margin:6px 0 0;font-size:12px;color:var(--muted)}
+main{padding:22px 0 40px}
+h1{font-size:21px;line-height:1.36;margin:0 0 10px;word-break:keep-all}
+.lead{margin:0 0 6px;color:var(--ink2);font-size:14px;word-break:keep-all}
+.stamp{margin:0 0 18px;font-size:12px;color:var(--muted)}
+nav.toc{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:0 0 20px}
+nav.toc b{display:block;font-size:12px;color:var(--muted);margin:0 0 6px;font-weight:700}
+nav.toc ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+nav.toc a{display:inline-block;padding:5px 10px;border-radius:999px;background:var(--green-s);
+text-decoration:none;font-size:12.5px;font-weight:700;color:var(--green-d)}
+h2{font-size:17px;margin:26px 0 8px;padding-top:8px;border-top:1px solid var(--line);word-break:keep-all}
+h2 .n{font-size:13px;font-weight:700;color:var(--gold);margin-left:4px}
+h3{font-size:14.5px;margin:16px 0 6px;color:var(--ink2);word-break:keep-all}
+h3 .n{font-size:12.5px;font-weight:700;color:var(--muted);margin-left:4px}
+p.note,div.note{font-size:12.5px;color:var(--muted);margin:6px 0 12px;word-break:keep-all}
+ul.list{list-style:none;margin:0;padding:0}
+ul.list>li{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:0 0 8px}
+.nm{font-size:15px;font-weight:800;word-break:keep-all;overflow-wrap:anywhere}
+.meta,.addr,.hours,.desc,.fee,.age{font-size:13px;color:var(--ink2);margin:2px 0 0;overflow-wrap:anywhere;word-break:keep-all}
+.meta{color:var(--muted);font-size:12.5px}
+.tel{font-size:13px;margin:3px 0 0;overflow-wrap:anywhere}
+.tel a{font-weight:700;text-decoration:none;color:var(--green-d)}
+.badges{list-style:none;display:flex;flex-wrap:wrap;gap:4px;margin:5px 0 0;padding:0}
+.badges li{font-size:11.5px;font-weight:700;color:var(--gold);background:var(--gold-s);
+border-radius:5px;padding:2px 6px}
+.links{margin:7px 0 0;font-size:12.5px;display:flex;gap:6px;flex-wrap:wrap}
+.links a{display:inline-block;padding:3px 9px;border-radius:999px;border:1px solid var(--green-s);
+background:var(--green-s);color:var(--green-d);text-decoration:none;font-weight:700}
+.scrollwrap{overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid var(--line);border-radius:12px;background:var(--paper);margin:0 0 12px}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th,td{padding:7px 9px;border-bottom:1px solid var(--line2);text-align:left;vertical-align:top;white-space:nowrap}
+th{background:#fafbf8;font-size:12px;color:var(--ink2)}
+td.w{white-space:normal;min-width:120px}
+td.cell{white-space:normal;overflow-wrap:anywhere}
+.sum{list-style:none;padding:0;margin:0 0 16px;display:grid;gap:6px}
+.sum li{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:8px 12px;font-size:13.5px}
+.sum b{color:var(--gold)}
+.card{display:block;background:var(--paper);border:1px solid var(--line);border-radius:12px;
+padding:11px 13px;margin:0 0 8px;text-decoration:none;color:inherit}
+.card b{display:block;font-size:15px;font-weight:800}
+.card span{display:block;font-size:12.5px;color:var(--muted);margin-top:2px}
+.card em{font-style:normal;color:var(--gold);font-weight:800}
+footer{border-top:1px solid var(--line);background:var(--paper);padding:20px 0 34px;font-size:13px;color:var(--muted)}
+footer h2{font-size:13.5px;border-top:0;margin:0 0 8px;padding:0;color:var(--ink2)}
+footer ul{list-style:none;margin:0 0 14px;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+footer ul a{display:inline-block;padding:5px 10px;border-radius:999px;background:var(--green-s);
+color:var(--green-d);text-decoration:none;font-weight:700;font-size:12.5px}
+footer .fine{font-size:12px;line-height:1.6;margin:0}
+@media (max-width:420px){h1{font-size:19.5px}body{font-size:14.5px}}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "통영시 생활정보", "item": "https://seosan-info.github.io/tongyeong/"}, {"@type": "ListItem", "position": 2, "name": "생활정보 가이드", "item": "https://seosan-info.github.io/tongyeong/guide/"}, {"@type": "ListItem", "position": 3, "name": "버스노선표", "item": "https://seosan-info.github.io/tongyeong/guide/bus/"}]}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="back" href="../../">← 통영시 생활정보 열기</a>
+<p class="site">통영시 생활정보</p>
+</div></header>
+<main><div class="wrap">
+<h1>통영시 버스노선표 — 시내버스 128개 노선 · 정류장 8,309곳</h1>
+<p class="lead">통영시 시내버스 128개 노선의 기점·종점과 정류장 8,309곳을 노선별 순서대로 표로 정리했습니다. 노선마다 지나는 정류장 이름을 순서대로 적었습니다. 통영시 시외·고속버스와 기차 시간표는 아직 싣지 않았습니다. 시외버스는 출발 터미널 홈페이지나 교통 앱에서 확인하세요.</p>
+<p class="stamp">자료 기준 2026-12-12 · 원본 사이트의 자료를 그대로 옮겨 적었습니다.</p>
+<nav class="toc"><b>다른 목록 보기</b><ul><li><a href="../">📋 가이드 전체</a></li><li><a href="../hospital/">🏥 병의원·약국</a></li><li><a href="../mart/">🛒 마트·편의</a></li><li><a href="../sports/">💪 운동·체육</a></li><li><a href="../kids/">🛝 놀이터·키즈</a></li><li><a href="../trip/">🚗 아이 나들이</a></li><li><a href="../event/">🎉 축제·공연</a></li><li><a href="../deal/">🎁 내주변할인</a></li><li><a href="../bus/">🚌 버스노선표</a></li><li><a href="../dong/">🏘️ 동·읍·면별</a></li></ul></nav>
+<h2>시내버스 노선 목록</h2>
+<p class="note">노선 128개와 정류장 8,309곳입니다. 자료 기준 2026-12-12. 출처: TAGO 국가대중교통정보센터 통영시(38050) 경유정류소 · 카카오맵 버스노선.</p>
+<div class="scrollwrap"><table>
+<thead><tr><th>노선</th><th>종류</th><th>기점</th><th>종점</th><th>정류장</th></tr></thead><tbody>
+<tr><td class="cell">100</td><td class="cell">일반버스</td><td class="cell">거제대교종점</td><td class="cell">도남동</td><td class="cell">77</td></tr>
+<tr><td class="cell">101</td><td class="cell">일반버스</td><td class="cell">도남동종점</td><td class="cell">신우희가로 기종점</td><td class="cell">70</td></tr>
+<tr><td class="cell">206</td><td class="cell">일반버스</td><td class="cell">용화사</td><td class="cell">내포</td><td class="cell">80</td></tr>
+<tr><td class="cell">113</td><td class="cell">일반버스</td><td class="cell">거제대교종점</td><td class="cell">도남동</td><td class="cell">74</td></tr>
+<tr><td class="cell">121</td><td class="cell">일반버스</td><td class="cell">도남동종점</td><td class="cell">시외버스터미널</td><td class="cell">75</td></tr>
+<tr><td class="cell">141</td><td class="cell">일반버스</td><td class="cell">도남동종점</td><td class="cell">신우희가로 기종점</td><td class="cell">74</td></tr>
+<tr><td class="cell">143</td><td class="cell">일반버스</td><td class="cell">거제대교종점</td><td class="cell">도남동</td><td class="cell">86</td></tr>
+<tr><td class="cell">144</td><td class="cell">일반버스</td><td class="cell">도남동종점</td><td class="cell">인평종점</td><td class="cell">54</td></tr>
+<tr><td class="cell">200</td><td class="cell">일반버스</td><td class="cell">시외버스터미널</td><td class="cell">용화사</td><td class="cell">58</td></tr>
+<tr><td class="cell">211</td><td class="cell">일반버스</td><td class="cell">시외버스터미널</td><td class="cell">용화사</td><td class="cell">66</td></tr>
+<tr><td class="cell">235</td><td class="cell">일반버스</td><td class="cell">용화사</td><td class="cell">시외버스터미널</td><td class="cell">70</td></tr>
+<tr><td class="cell">231</td><td class="cell">일반버스</td><td class="cell">용화사</td><td class="cell">시외버스터미널</td><td class="cell">29</td></tr>
+<tr><td class="cell">240</td><td class="cell">일반버스</td><td class="cell">용화사</td><td class="cell">도산종점</td><td class="cell">85</td></tr>
+<tr><td class="cell">243</td><td class="cell">일반버스</td><td class="cell">용화사</td><td class="cell">거제대교</td><td class="cell">27</td></tr>
+<tr><td class="cell">244</td><td class="cell">일반버스</td><td class="cell">용화사</td><td class="cell">해양대종점</td><td class="cell">18</td></tr>
+<tr><td class="cell">300</td><td class="cell">일반버스</td><td class="cell">노산</td><td class="cell">산양스포츠파크</td><td class="cell">98</td></tr>
+<tr><td class="cell">301</td><td class="cell">일반버스</td><td class="cell">산양스포츠파크</td><td class="cell">시외버스터미널</td><td class="cell">87</td></tr>
+<tr><td class="cell">302</td><td class="cell">일반버스</td><td class="cell">무전종점</td><td class="cell">산양스포츠파크</td><td class="cell">68</td></tr>
+<tr><td class="cell">303</td><td class="cell">일반버스</td><td class="cell">거제대교종점</td><td class="cell">산양스포츠파크</td><td class="cell">98</td></tr>
+<tr><td class="cell">321</td><td class="cell">일반버스</td><td class="cell">산양스포츠파크</td><td class="cell">시외버스터미널</td><td class="cell">96</td></tr>
+<tr><td class="cell">344</td><td class="cell">일반버스</td><td class="cell">산양스포츠파크</td><td class="cell">해양대종점</td><td class="cell">35</td></tr>
+<tr><td class="cell">400</td><td class="cell">일반버스</td><td class="cell">시외버스터미널</td><td class="cell">해양대종점</td><td class="cell">64</td></tr>
+<tr><td class="cell">401</td><td class="cell">일반버스</td><td class="cell">시외버스터미널</td><td class="cell">인평종점</td><td class="cell">73</td></tr>
+<tr><td class="cell">403</td><td class="cell">일반버스</td><td class="cell">인평종점</td><td class="cell">거제대교</td><td class="cell">39</td></tr>
+<tr><td class="cell">409</td><td class="cell">일반버스</td><td class="cell">분지포</td><td class="cell">해양대종점</td><td class="cell">82</td></tr>
+<tr><td class="cell">414</td><td class="cell">일반버스</td><td class="cell">무전종점</td><td class="cell">해양대종점</td><td class="cell">57</td></tr>
+<tr><td class="cell">436</td><td class="cell">일반버스</td><td class="cell">황리임중</td><td class="cell">해양대종점</td><td class="cell">116</td></tr>
+<tr><td class="cell">442</td><td class="cell">일반버스</td><td class="cell">시외버스터미널</td><td class="cell">인평종점</td><td class="cell">31</td></tr>
+<tr><td class="cell">443</td><td class="cell">일반버스</td><td class="cell">거제대교종점</td><td class="cell">해양대종점</td><td class="cell">44</td></tr>
+<tr><td class="cell">500</td><td class="cell">일반버스</td><td class="cell">시외버스터미널</td><td class="cell">원항마을</td><td class="cell">91</td></tr>
+<tr><td class="cell">501</td><td class="cell">일반버스</td><td class="cell">당포항</td><td class="cell">시외버스터미널</td><td class="cell">88</td></tr>
+<tr><td class="cell">502</td><td class="cell">일반버스</td><td class="cell">무전종점</td><td class="cell">당포항</td><td class="cell">69</td></tr>
+<tr><td class="cell">503</td><td class="cell">일반버스</td><td class="cell">당포항</td><td class="cell">거제대교</td><td class="cell">99</td></tr>
+<tr><td class="cell">530</td><td class="cell">일반버스</td><td class="cell">시외버스터미널</td><td class="cell">척포</td><td class="cell">111</td></tr>
+<tr><td class="cell">534</td><td class="cell">일반버스</td><td class="cell">금평</td><td class="cell">신우희가로 기종점</td><td class="cell">101</td></tr>
+<tr><td class="cell">535</td><td class="cell">일반버스</td><td class="cell">금평</td><td class="cell">신우희가로 기종점</td><td class="cell">101</td></tr>
+<tr><td class="cell">533</td><td class="cell">일반버스</td><td class="cell">거제대교종점</td><td class="cell">금평</td><td class="cell">54</td></tr>
+<tr><td class="cell">600</td><td class="cell">일반버스</td><td class="cell">서호시장</td><td class="cell">시외버스터미널</td><td class="cell">39</td></tr>
+<tr><td class="cell">615</td><td class="cell">일반버스</td><td class="cell">도리골</td><td class="cell">시외버스터미널</td><td class="cell">59</td></tr>
+<tr><td class="cell">613</td><td class="cell">일반버스</td><td class="cell">거제대교종점</td><td class="cell">도리골</td><td class="cell">68</td></tr>
+<tr><td class="cell">752</td><td class="cell">일반버스</td><td class="cell">무량촌</td><td class="cell">거제대교</td><td class="cell">46</td></tr>
+<tr><td class="cell">653</td><td class="cell">일반버스</td><td class="cell">서호시장</td><td class="cell">성포</td><td class="cell">63</td></tr>
+<tr><td class="cell">660</td><td class="cell">일반버스</td><td class="cell">서호시장</td><td class="cell">황리임중</td><td class="cell">95</td></tr>
+<tr><td class="cell">663</td><td class="cell">일반버스</td><td class="cell">서호시장</td><td class="cell">황리임중</td><td class="cell">92</td></tr>
+<tr><td class="cell">664</td><td class="cell">일반버스</td><td class="cell">무량촌</td><td class="cell">서호시장</td><td class="cell">88</td></tr>
+<tr><td class="cell">665</td><td class="cell">일반버스</td><td class="cell">고성당동</td><td class="cell">서호시장</td><td class="cell">101</td></tr>
+<tr><td class="cell">667</td><td class="cell">일반버스</td><td class="cell">고성당동</td><td class="cell">도리골</td><td class="cell">113</td></tr>
+<tr><td class="cell">671</td><td class="cell">일반버스</td><td class="cell">분지포</td><td class="cell">서호시장</td><td class="cell">56</td></tr>
+<tr><td class="cell">672</td><td class="cell">일반버스</td><td class="cell">가오치터미널</td><td class="cell">서호시장</td><td class="cell">85</td></tr>
+<tr><td class="cell">674</td><td class="cell">일반버스</td><td class="cell">수월리</td><td class="cell">서호시장</td><td class="cell">91</td></tr>
+<tr><td class="cell">675</td><td class="cell">일반버스</td><td class="cell">저산</td><td class="cell">서호시장</td><td class="cell">94</td></tr>
+<tr><td class="cell">676</td><td class="cell">일반버스</td><td class="cell">골안마을</td><td class="cell">서호시장</td><td class="cell">76</td></tr>
+<tr><td class="cell">678</td><td class="cell">일반버스</td><td class="cell">월평</td><td class="cell">서호시장</td><td class="cell">83</td></tr>
+<tr><td class="cell">348</td><td class="cell">일반버스</td><td class="cell">산양스포츠파크</td><td class="cell">해간도종점</td><td class="cell">129</td></tr>
+<tr><td class="cell">104</td><td class="cell">일반버스</td><td class="cell">시외버스터미널</td><td class="cell">이운마을</td><td class="cell">84</td></tr>
+<tr><td class="cell">354</td><td class="cell">일반버스</td><td class="cell">당포항</td><td class="cell">구집</td><td class="cell">112</td></tr>
+<tr><td class="cell">105</td><td class="cell">일반버스</td><td class="cell">시외버스터미널</td><td class="cell">봉전마을입구</td><td class="cell">99</td></tr>
+<tr><td class="cell">610</td><td class="cell">일반버스</td><td class="cell">서호시장</td><td class="cell">시외버스터미널</td><td class="cell">47</td></tr>
+<tr><td class="cell">341</td><td class="cell">일반버스</td><td class="cell">미수광바위종점</td><td class="cell">시외버스터미널</td><td class="cell">65</td></tr>
+<tr><td class="cell">640</td><td class="cell">일반버스</td><td class="cell">서호시장</td><td class="cell">시외버스터미널</td><td class="cell">44</td></tr>
+<tr><td class="cell">601</td><td class="cell">일반버스</td><td class="cell">서호시장</td><td class="cell">시외버스터미널</td><td class="cell">35</td></tr>
+<tr><td class="cell">281</td><td class="cell">일반버스</td><td class="cell">시외버스터미널</td><td class="cell">용화사</td><td class="cell">60</td></tr>
+<tr><td class="cell">381</td><td class="cell">일반버스</td><td class="cell">시외버스터미널</td><td class="cell">산양스포츠파크</td><td class="cell">43</td></tr>
+<tr><td class="cell">181</td><td class="cell">일반버스</td><td class="cell">도남동종점</td><td class="cell">시외버스터미널</td><td class="cell">71</td></tr>
+<tr><td class="cell">428</td><td class="cell">일반버스</td><td class="cell">해양대종점</td><td class="cell">시외버스터미널</td><td class="cell">74</td></tr>
+<tr><td class="cell">581</td><td class="cell">일반버스</td><td class="cell">금평</td><td class="cell">시외버스터미널</td><td class="cell">98</td></tr>
+<tr><td class="cell">481</td><td class="cell">일반버스</td><td class="cell">시외버스터미널</td><td class="cell">인평종점</td><td class="cell">36</td></tr>
+<tr><td class="cell">184</td><td class="cell">일반버스</td><td class="cell">도남동종점</td><td class="cell">시외버스터미널</td><td class="cell">67</td></tr>
+<tr><td class="cell">128</td><td class="cell">일반버스</td><td class="cell">시외버스터미널</td><td class="cell">도남동</td><td class="cell">39</td></tr>
+<tr><td class="cell">312</td><td class="cell">좌석버스</td><td class="cell">무전종점</td><td class="cell">산양스포츠파크</td><td class="cell">37</td></tr>
+<tr><td class="cell">411</td><td class="cell">좌석버스</td><td class="cell">인평종점</td><td class="cell">시외버스터미널</td><td class="cell">82</td></tr>
+<tr><td class="cell">541</td><td class="cell">좌석버스</td><td class="cell">풍화리해란</td><td class="cell">시외버스터미널</td><td class="cell">109</td></tr>
+<tr><td class="cell">630</td><td class="cell">좌석버스</td><td class="cell">서호시장</td><td class="cell">우포마을</td><td class="cell">46</td></tr>
+<tr><td class="cell">758</td><td class="cell">좌석버스</td><td class="cell">거제대교종점</td><td class="cell">시외버스터미널</td><td class="cell">32</td></tr>
+<tr><td class="cell">405</td><td class="cell">좌석버스</td><td class="cell">해양대종점</td><td class="cell">시외버스터미널</td><td class="cell">27</td></tr>
+<tr><td class="cell">677</td><td class="cell">좌석버스</td><td class="cell">서호시장</td><td class="cell">원산종점</td><td class="cell">38</td></tr>
+<tr><td class="cell">440</td><td class="cell">좌석버스</td><td class="cell">해양대종점</td><td class="cell">신우희가로 기종점</td><td class="cell">19</td></tr>
+<tr><td class="cell">661</td><td class="cell">좌석버스</td><td class="cell">서호시장</td><td class="cell">안정사</td><td class="cell">81</td></tr>
+<tr><td class="cell">965</td><td class="cell">좌석버스</td><td class="cell">고성당동</td><td class="cell">시외버스터미널</td><td class="cell">63</td></tr>
+<tr><td class="cell">906</td><td class="cell">좌석버스</td><td class="cell">내포</td><td class="cell">시외버스터미널</td><td class="cell">32</td></tr>
+<tr><td class="cell">940</td><td class="cell">좌석버스</td><td class="cell">도산면사무소</td><td class="cell">시외버스터미널</td><td class="cell">26</td></tr>
+<tr><td class="cell">953</td><td class="cell">좌석버스</td><td class="cell">성포</td><td class="cell">시외버스터미널</td><td class="cell">36</td></tr>
+<tr><td class="cell">961</td><td class="cell">좌석버스</td><td class="cell">안정사</td><td class="cell">시외버스터미널</td><td class="cell">21</td></tr>
+<tr><td class="cell">978</td><td class="cell">좌석버스</td><td class="cell">월평</td><td class="cell">시외버스터미널</td><td class="cell">24</td></tr>
+<tr><td class="cell">963</td><td class="cell">좌석버스</td><td class="cell">황리임중</td><td class="cell">시외버스터미널</td><td class="cell">51</td></tr>
+<tr><td class="cell">930</td><td class="cell">좌석버스</td><td class="cell">우포마을</td><td class="cell">시외버스터미널</td><td class="cell">41</td></tr>
+<tr><td class="cell">973</td><td class="cell">좌석버스</td><td class="cell">저산</td><td class="cell">시외버스터미널</td><td class="cell">53</td></tr>
+<tr><td class="cell">954</td><td class="cell">좌석버스</td><td class="cell">구집마을</td><td class="cell">시외버스터미널</td><td class="cell">26</td></tr>
+<tr><td class="cell">955</td><td class="cell">좌석버스</td><td class="cell">대방포</td><td class="cell">시외버스터미널</td><td class="cell">43</td></tr>
+<tr><td class="cell">964</td><td class="cell">좌석버스</td><td class="cell">무량촌</td><td class="cell">시외버스터미널</td><td class="cell">49</td></tr>
+<tr><td class="cell">971</td><td class="cell">좌석버스</td><td class="cell">분지포</td><td class="cell">시외버스터미널</td><td class="cell">49</td></tr>
+<tr><td class="cell">976</td><td class="cell">좌석버스</td><td class="cell">골안마을</td><td class="cell">시외버스터미널</td><td class="cell">39</td></tr>
+<tr><td class="cell">51</td><td class="cell">일반버스</td><td class="cell">충렬사</td><td class="cell">충렬사</td><td class="cell">69</td></tr>
+<tr><td class="cell">52</td><td class="cell">일반버스</td><td class="cell">충렬사</td><td class="cell">충렬사</td><td class="cell">62</td></tr>
+<tr><td class="cell">53</td><td class="cell">일반버스</td><td class="cell">충렬사</td><td class="cell">충렬사</td><td class="cell">79</td></tr>
+<tr><td class="cell">54</td><td class="cell">일반버스</td><td class="cell">충렬사</td><td class="cell">충렬사</td><td class="cell">76</td></tr>
+<tr><td class="cell">55</td><td class="cell">일반버스</td><td class="cell">충렬사</td><td class="cell">충렬사</td><td class="cell">80</td></tr>
+<tr><td class="cell">56</td><td class="cell">일반버스</td><td class="cell">충렬사</td><td class="cell">충렬사</td><td class="cell">77</td></tr>
+<tr><td class="cell">61</td><td class="cell">일반버스</td><td class="cell">시외버스터미널</td><td class="cell">시외버스터미널</td><td class="cell">27</td></tr>
+<tr><td class="cell">81</td><td class="cell">일반버스</td><td class="cell">거제대교종점</td><td class="cell">시외버스터미널</td><td class="cell">71</td></tr>
+<tr><td class="cell">60</td><td class="cell">일반버스</td><td class="cell">시외버스터미널</td><td class="cell">춘원마을</td><td class="cell">75</td></tr>
+<tr><td class="cell">410</td><td class="cell">일반버스</td><td class="cell">해양대종점</td><td class="cell">시외버스터미널</td><td class="cell">72</td></tr>
+<tr><td class="cell">418</td><td class="cell">일반버스</td><td class="cell">해양대종점</td><td class="cell">오촌</td><td class="cell">91</td></tr>
+<tr><td class="cell">455</td><td class="cell">일반버스</td><td class="cell">해양대종점</td><td class="cell">대방포</td><td class="cell">79</td></tr>
+<tr><td class="cell">456</td><td class="cell">일반버스</td><td class="cell">해양대종점</td><td class="cell">오촌</td><td class="cell">79</td></tr>
+<tr><td class="cell">457</td><td class="cell">일반버스</td><td class="cell">대방포</td><td class="cell">해양대종점</td><td class="cell">38</td></tr>
+<tr><td class="cell">531</td><td class="cell">일반버스</td><td class="cell">척포</td><td class="cell">시외버스터미널</td><td class="cell">111</td></tr>
+<tr><td class="cell">540</td><td class="cell">일반버스</td><td class="cell">풍화리해란</td><td class="cell">시외버스터미널</td><td class="cell">112</td></tr>
+<tr><td class="cell">620</td><td class="cell">일반버스</td><td class="cell">서호시장</td><td class="cell">시외버스터미널</td><td class="cell">47</td></tr>
+<tr><td class="cell">673</td><td class="cell">일반버스</td><td class="cell">서호시장</td><td class="cell">저산</td><td class="cell">93</td></tr>
+<tr><td class="cell">750</td><td class="cell">일반버스</td><td class="cell">거제대교종점</td><td class="cell">신우희가로 기종점</td><td class="cell">55</td></tr>
+<tr><td class="cell">900</td><td class="cell">일반버스</td><td class="cell">시외버스터미널</td><td class="cell">노산</td><td class="cell">13</td></tr>
+<tr><td class="cell">948</td><td class="cell">일반버스</td><td class="cell">시외버스터미널</td><td class="cell">해간도종점</td><td class="cell">81</td></tr>
+<tr><td class="cell">74</td><td class="cell">일반버스</td><td class="cell">한선1차아파트</td><td class="cell">시외버스터미널</td><td class="cell">56</td></tr>
+<tr><td class="cell">75</td><td class="cell">일반버스</td><td class="cell">한선1차아파트</td><td class="cell">시외버스터미널</td><td class="cell">56</td></tr>
+<tr><td class="cell">140</td><td class="cell">일반버스</td><td class="cell">신우희가로</td><td class="cell">도남동</td><td class="cell">45</td></tr>
+<tr><td class="cell">972</td><td class="cell">일반버스</td><td class="cell">가오치터미널</td><td class="cell">시외버스터미널</td><td class="cell">47</td></tr>
+<tr><td class="cell">974</td><td class="cell">일반버스</td><td class="cell">수월리</td><td class="cell">시외버스터미널</td><td class="cell">60</td></tr>
+<tr><td class="cell">542</td><td class="cell">일반버스</td><td class="cell">풍화리해란</td><td class="cell">시외버스터미널</td><td class="cell">81</td></tr>
+<tr><td class="cell">543</td><td class="cell">일반버스</td><td class="cell">시외버스터미널</td><td class="cell">풍화리해란</td><td class="cell">76</td></tr>
+<tr><td class="cell">582</td><td class="cell">일반버스</td><td class="cell">금평</td><td class="cell">시외버스터미널</td><td class="cell">49</td></tr>
+<tr><td class="cell">931</td><td class="cell">일반버스</td><td class="cell">시외버스터미널</td><td class="cell">우포마을</td><td class="cell">76</td></tr>
+<tr><td class="cell">631</td><td class="cell">일반버스</td><td class="cell">우포마을</td><td class="cell">서호시장</td><td class="cell">39</td></tr>
+<tr><td class="cell">740</td><td class="cell">일반버스</td><td class="cell">거제대교종점</td><td class="cell">신우희가로 기종점</td><td class="cell">48</td></tr>
+<tr><td class="cell">754</td><td class="cell">일반버스</td><td class="cell">신우희가로 기종점</td><td class="cell">거제대교</td><td class="cell">29</td></tr>
+<tr><td class="cell">616</td><td class="cell">일반버스</td><td class="cell">도리골</td><td class="cell">시외버스터미널</td><td class="cell">26</td></tr>
+<tr><td class="cell">668</td><td class="cell">일반버스</td><td class="cell">도리골</td><td class="cell">당동</td><td class="cell">55</td></tr>
+<tr><td class="cell">76</td><td class="cell">마을버스</td><td class="cell">한선1차아파트</td><td class="cell">시외버스터미널</td><td class="cell">58</td></tr>
+</tbody></table></div>
+<h2>노선별 정류장</h2>
+<h3>노선별 정류장 순서</h3>
+<p class="nm" style="margin-top:12px">100번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>거제대교종점 → 도남동</b> (42개 정류장) — 거제대교종점 · 신촌마을 · 충렬여중고 · 죽촌마을입구 · 원평마을입구 · 삼화삼거리 · 오촌마을 · 동남전원맨션 · 미진이지비아2차 · 용남면사무소 · 청구아파트 · 미진이지비아 · 미늘고개 · 통영시청옆 · 무전골프장 · (구)무전동주민센터 · 통영시보건소 · 아울렛줌 · 무전새마을금고 · 북신시장 · 공설운동장 · 유영초등학교 · 토성고개 · 중앙시장 · 문화마당 · 서호시장 · 서호시장 · 만복아파트 · 윤이상기념관 · 충무교입구 · 진남초등학교 · 봉평오거리 · 봉평농협 · 통영고등학교 · 성원1차아파트 · 도봉새마을금고 · 통영리스타트플랫폼 · 발개삼거리 · 유람선터미널 · 통영전통공예관 · 남포초등학교 · 도남동</p>
+<p class="desc"><b>도남동종점 → 거제대교</b> (35개 정류장) — 도남동종점 · 남포초등학교 · 유람선터미널 · 발개삼거리 · 통영리스타트플랫폼 · 도봉새마을금고 · 성원1차아파트 · 통영고등학교 · 봉평오거리 · 진남초등학교 · 두룡초등학교후문 · 두룡초등학교 · 신한토탈 아파트 · 서호시장 · 문화마당 · 중앙시장 · 토성고개 · 유영초등학교 · 북신오거리 · 북신시장 · 통영축협 · 수아지오 · 대성암 · 미늘고개 · 청구아파트 · 용남면사무소 · 용남초등학교 · 동신교회 · 오촌마을 · 삼화삼거리 · 동림파크 · 죽촌마을입구 · 충렬여중고 · 신촌마을 · 거제대교</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%86%B5%EC%98%81%20100%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">101번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>도남동종점 → 신우희가로 기종점</b> (33개 정류장) — 도남동종점 · 남포초등학교 · 유람선터미널 · 발개삼거리 · 통영리스타트플랫폼 · 도봉새마을금고 · 성원1차아파트 · 통영고등학교 · 봉평오거리 · 진남초등학교 · 두룡초등학교후문 · 두룡초등학교 · 신한토탈 아파트 · 서호시장 · 문화마당 · 중앙시장 · 토성고개 · 유영초등학교 · 북신오거리 · 북신시장 · 통영고려병원 · 디지털프라자 · 한진로즈힐 · 새통영병원 · 원문마을 · 농업기술센터입구 · 더팰리스6차 · 한선1차아파트 · 푸르지오1차아파트 · 통영경찰서 · 시외버스터미널 · 조암마을 · 신우희가로 기종점</p>
+<p class="desc"><b>신우희가로 → 도남동</b> (37개 정류장) — 신우희가로 · 이마트 · 시외버스터미널 · 통영경찰서 · 한선2차아파트 · 한선3차아파트 · 죽림주공아파트 · 농업기술센터입구 · 한창그린파크 · 원문고개 · 새통영병원 · 한진로즈힐 · 하나은행 · 청솔약국 · 북신시장 · 공설운동장 · 유영초등학교 · 토성고개 · 중앙시장 · 문화마당 · 서호시장 · 서호시장 · 만복아파트 · 윤이상기념관 · 충무교입구 · 진남초등학교 · 봉평오거리 · 봉평농협 · 통영고등학교 · 성원1차아파트 · 도봉새마을금고 · 통영리스타트플랫폼 · 발개삼거리 · 유람선터미널 · 통영전통공예관 · 남포초등학교 · 도남동</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%86%B5%EC%98%81%20101%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">206번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>용화사 → 내포</b> (38개 정류장) — 용화사 · 봉평주공아파트 · 천우아파트 · 용화사거리 · 통영중학교 · 봉평오거리 · 진남초등학교 · 두룡초등학교후문 · 두룡초등학교 · 신한토탈 아파트 · 서호시장 · 문화마당 · 중앙시장 · 토성고개 · 유영초등학교 · 북신오거리 · 북신시장 · 통영축협 · 수아지오 · 대성암 · 미늘고개 · 청구아파트 · 용남면사무소 · 용남초등학교 · 동신교회 · 오촌마을 · 삼화삼거리 · 동림파크 · 원평마을입구 · 원평마을 · 적촌마을 · 원평초등학교 · 죽촌마을 · 적촌승선장 · 적촌길 · 적촌마을입구 · 내포마을 · 내포</p>
+<p class="desc"><b>내포 → 용화사</b> (42개 정류장) — 내포 · 적촌마을입구 · 적촌길 · 적촌승선장 · 밤개마을입구 · 죽촌마을 · 원평초등학교 · 적촌마을 · 원평마을 · 원평마을입구 · 삼화삼거리 · 오촌마을 · 동남전원맨션 · 미진이지비아2차 · 용남면사무소 · 청구아파트 · 미진이지비아 · 미늘고개 · 통영시청옆 · 무전골프장 · (구)무전동주민센터 · 통영시보건소 · 아울렛줌 · 무전새마을금고 · 북신시장 · 공설운동장 · 유영초등학교 · 토성고개 · 중앙시장 · 문화마당 · 서호시장 · 서호시장 · 만복아파트 · 윤이상기념관 · 충무교입구 · 진남초등학교 · 봉평오거리 · 통영중학교 · 용화사거리 · 천우아파트 · 봉평주공아파트 · 용화사</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%86%B5%EC%98%81%20206%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">113번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>거제대교종점 → 도남동</b> (40개 정류장) — 거제대교종점 · 신촌마을 · 충렬여중고 · 죽촌마을입구 · 원평마을입구 · 삼화삼거리 · 오촌마을 · 동남전원맨션 · 미진이지비아2차 · 용남면사무소 · 청구아파트 · 미진이지비아 · 미늘고개 · 통영시청옆 · 통영시청 · 만복제일맨션 · 대우협동빌라 · 변전소 · 정량새마을금고 · 삼성타워 · 남망산공원입구 · 중앙시장 · 문화마당 · 서호시장 · 서호시장 · 만복아파트 · 윤이상기념관 · 충무교입구 · 진남초등학교 · 봉평오거리 · 봉평농협 · 통영고등학교 · 성원1차아파트 · 도봉새마을금고 · 통영리스타트플랫폼 · 발개삼거리 · 유람선터미널 · 통영전통공예관 · 남포초등학교 · 도남동</p>
+<p class="desc"><b>도남동종점 → 거제대교</b> (34개 정류장) — 도남동종점 · 남포초등학교 · 유람선터미널 · 발개삼거리 · 통영리스타트플랫폼 · 도봉새마을금고 · 성원1차아파트 · 통영고등학교 · 봉평오거리 · 진남초등학교 · 두룡초등학교후문 · 두룡초등학교 · 신한토탈 아파트 · 서호시장 · 문화마당 · 중앙시장 · 남망산공원입구 · 삼성타워 · 청마문학관입구 · 대우협동빌라 · 만복제일맨션 · 통영시청 · 미늘고개 · 청구아파트 · 용남면사무소 · 용남초등학교 · 동신교회 · 오촌마을 · 삼화삼거리 · 동림파크 · 죽촌마을입구 · 충렬여중고 · 신촌마을 · 거제대교</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%86%B5%EC%98%81%20113%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">121번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>도남동종점 → 시외버스터미널</b> (36개 정류장) — 도남동종점 · 남포초등학교 · 유람선터미널 · 발개삼거리 · 통영리스타트플랫폼 · 도봉새마을금고 · 성원1차아파트 · 통영고등학교 · 봉평오거리 · 진남초등학교 · 두룡초등학교후문 · 두룡초등학교 · 신한토탈 아파트 · 서호시장 · 문화마당 · 중앙시장 · 남망산공원입구 · 삼성타워 · 청마문학관입구 · 대우협동빌라 · 만복제일맨션 · 북문탕 · 북신오거리 · 북신시장 · 통영고려병원 · 디지털프라자 · 한진로즈힐 · 새통영병원 · 원문마을 · 농업기술센터입구 · 향교마을입구 · 죽림마을입구 · 주영팰리스3차앞 · 한국전력 · 통영경찰서 · 시외버스터미널</p>
+<p class="desc"><b>시외버스터미널 → 도남동</b> (39개 정류장) — 시외버스터미널 · 통영경찰서 · 주영팰리스 · 죽림마을 · 향교마을 · 농업기술센터입구 · 한창그린파크 · 원문고개 · 새통영병원 · 한진로즈힐 · 하나은행 · 청솔약국 · 북신시장 · 북문탕 · 만복제일맨션 · 대우협동빌라 · 변전소 · 정량새마을금고 · 삼성타워 · 남망산공원입구 · 중앙시장 · 문화마당 · 서호시장 · 서호시장 · 만복아파트 · 윤이상기념관 · 충무교입구 · 진남초등학교 · 봉평오거리 · 봉평농협 · 통영고등학교 · 성원1차아파트 · 도봉새마을금고 · 통영리스타트플랫폼 · 발개삼거리 · 유람선터미널 · 통영전통공예관 · 남포초등학교 · 도남동</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%86%B5%EC%98%81%20121%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">141번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>도남동종점 → 신우희가로 기종점</b> (35개 정류장) — 도남동종점 · 남포초등학교 · 유람선터미널 · 발개대로 · 케이블카하부역사 · 루지 · 도남주공아파트 · 한려초등학교 · 성원1차아파트 · 통영고등학교 · 봉평오거리 · 진남초등학교 · 두룡초등학교후문 · 두룡초등학교 · 신한토탈 아파트 · 서호시장 · 문화마당 · 중앙시장 · 토성고개 · 유영초등학교 · 북신오거리 · 북신시장 · 통영고려병원 · 디지털프라자 · 한진로즈힐 · 새통영병원 · 원문마을 · 농업기술센터입구 · 더팰리스6차 · 한선1차아파트 · 푸르지오1차아파트 · 통영경찰서 · 시외버스터미널 · 조암마을 · 신우희가로 기종점</p>
+<p class="desc"><b>신우희가로 → 도남동</b> (39개 정류장) — 신우희가로 · 이마트 · 시외버스터미널 · 통영경찰서 · 한선2차아파트 · 한선3차아파트 · 죽림주공아파트 · 농업기술센터입구 · 한창그린파크 · 원문고개 · 새통영병원 · 한진로즈힐 · 하나은행 · 청솔약국 · 북신시장 · 공설운동장 · 유영초등학교 · 토성고개 · 중앙시장 · 문화마당 · 서호시장 · 서호시장 · 만복아파트 · 윤이상기념관 · 충무교입구 · 진남초등학교 · 봉평오거리 · 봉평농협 · 통영고등학교 · 성원1차아파트 · 한려초등학교 · 도남사회복지관 · 루지 · 케이블카하부역사 · 발개대로 · 유람선터미널 · 통영전통공예관 · 남포초등학교 · 도남동</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%86%B5%EC%98%81%20141%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">143번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>거제대교종점 → 도남동</b> (46개 정류장) — 거제대교종점 · 신촌마을 · 충렬여중고 · 죽촌마을입구 · 죽촌마을 · 원평초등학교 · 적촌마을 · 원평마을 · 원평마을입구 · 삼화삼거리 · 오촌마을 · 동남전원맨션 · 미진이지비아2차 · 용남면사무소 · 청구아파트 · 미진이지비아 · 미늘고개 · 통영시청옆 · 무전골프장 · (구)무전동주민센터 · 통영시보건소 · 아울렛줌 · 무전새마을금고 · 북신시장 · 공설운동장 · 유영초등학교 · 토성고개 · 중앙시장 · 문화마당 · 서호시장 · 서호시장 · 만복아파트 · 윤이상기념관 · 충무교입구 · 진남초등학교 · 봉평오거리 · 봉평농협 · 통영고등학교 · 성원1차아파트 · 도봉새마을금고 · 통영리스타트플랫폼 · 발개삼거리 · 유람선터미널 · 통영전통공예관 · 남포초등학교 · 도남동</p>
+<p class="desc"><b>도남동종점 → 거제대교</b> (40개 정류장) — 도남동종점 · 남포초등학교 · 유람선터미널 · 발개삼거리 · 통영리스타트플랫폼 · 도봉새마을금고 · 성원1차아파트 · 통영고등학교 · 봉평오거리 · 진남초등학교 · 두룡초등학교후문 · 두룡초등학교 · 신한토탈 아파트 · 서호시장 · 문화마당 · 중앙시장 · 토성고개 · 유영초등학교 · 북신오거리 · 북신시장 · 통영축협 · 수아지오 · 대성암 · 미늘고개 · 청구아파트 · 용남면사무소 · 용남초등학교 · 동신교회 · 오촌마을 · 삼화삼거리 · 동림파크 · 원평마을입구 · 원평마을 · 적촌마을 · 원평초등학교 · 죽촌마을 · 죽촌마을입구 · 충렬여중고 · 신촌마을 · 거제대교</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%86%B5%EC%98%81%20143%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">144번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>도남동종점 → 인평종점</b> (25개 정류장) — 도남동종점 · 남포초등학교 · 유람선터미널 · 발개삼거리 · 통영리스타트플랫폼 · 도봉새마을금고 · 성원1차아파트 · 통영고등학교 · 봉평오거리 · 진남초등학교 · 두룡초등학교후문 · 해저터널 · 당동노인정 · 통영대교밑 · 경상국립대학교해양과학대학 · 도천동주민센터 · 한실아파트 · 충무중학교 · 충무여자중학교 · 인평초등학교 · 해성아파트 · 해양대종점 · 천대마을입구 · 민양마을 · 인평종점</p>
+<p class="desc"><b>인평종점 → 도남동</b> (29개 정류장) — 인평종점 · 민양마을 · 민양마을 · 천대마을입구 · 해양대종점 · 해성아파트 · 인평초등학교 · 인평주공아파트 · 충무중학교 · 한실아파트 · 도천동주민센터 · 경상국립대학교해양과학대학 · 통영대교밑 · 당동노인정 · 해저터널 · 윤이상기념관 · 충무교입구 · 진남초등학교 · 봉평오거리 · 봉평농협 · 통영고등학교 · 성원1차아파트 · 도봉새마을금고 · 통영리스타트플랫폼 · 발개삼거리 · 유람선터미널 · 통영전통공예관 · 남포초등학교 · 도남동</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%86%B5%EC%98%81%20144%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">200번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>시외버스터미널 → 용화사</b> (30개 정류장) — 시외버스터미널 · 통영경찰서 · 한선2차아파트 · 한선3차아파트 · 죽림주공아파트 · 농업기술센터입구 · 한창그린파크 · 원문고개 · 새통영병원 · 한진로즈힐 · 하나은행 · 청솔약국 · 북신시장 · 공설운동장 · 유영초등학교 · 토성고개 · 중앙시장 · 문화마당 · 서호시장 · 서호시장 · 만복아파트 · 윤이상기념관 · 충무교입구 · 진남초등학교 · 봉평오거리 · 통영중학교 · 용화사거리 · 천우아파트 · 봉평주공아파트 · 용화사</p>
+<p class="desc"><b>용화사 → 시외버스터미널</b> (28개 정류장) — 용화사 · 봉평주공아파트 · 천우아파트 · 용화사거리 · 통영중학교 · 봉평오거리 · 진남초등학교 · 두룡초등학교후문 · 두룡초등학교 · 신한토탈 아파트 · 서호시장 · 문화마당 · 중앙시장 · 토성고개 · 유영초등학교 · 북신오거리 · 북신시장 · 통영고려병원 · 디지털프라자 · 한진로즈힐 · 새통영병원 · 원문마을 · 농업기술센터입구 · 더팰리스6차 · 한선1차아파트 · 푸르지오1차아파트 · 통영경찰서 · 시외버스터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%86%B5%EC%98%81%20200%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">211번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>시외버스터미널 → 용화사</b> (34개 정류장) — 시외버스터미널 · 통영경찰서 · 한선2차아파트 · 한선3차아파트 · 죽림주공아파트 · 농업기술센터입구 · 한창그린파크 · 원문고개 · 새통영병원 · 한진로즈힐 · 하나은행 · 청솔약국 · 북신시장 · 북문탕 · 만복제일맨션 · 대우협동빌라 · 변전소 · 정량새마을금고 · 삼성타워 · 남망산공원입구 · 중앙시장 · 문화마당 · 서호시장 · 서호시장 · 만복아파트 · 윤이상기념관 · 충무교입구 · 진남초등학교 · 봉평오거리 · 통영중학교 · 용화사거리 · 천우아파트 · 봉평주공아파트 · 용화사</p>
+<p class="desc"><b>용화사 → 시외버스터미널</b> (32개 정류장) — 용화사 · 봉평주공아파트 · 천우아파트 · 용화사거리 · 통영중학교 · 봉평오거리 · 진남초등학교 · 두룡초등학교후문 · 두룡초등학교 · 신한토탈 아파트 · 서호시장 · 문화마당 · 중앙시장 · 남망산공원입구 · 삼성타워 · 청마문학관입구 · 대우협동빌라 · 만복제일맨션 · 북문탕 · 북신오거리 · 북신시장 · 통영고려병원 · 디지털프라자 · 한진로즈힐 · 새통영병원 · 원문마을 · 농업기술센터입구 · 더팰리스6차 · 한선1차아파트 · 푸르지오1차아파트 · 통영경찰서 · 시외버스터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%86%B5%EC%98%81%20211%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">235번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>용화사 → 시외버스터미널</b> (34개 정류장) — 용화사 · 봉평주공아파트 · 천우아파트 · 용화사거리 · 통영중학교 · 봉평오거리 · 진남초등학교 · 두룡초등학교후문 · 두룡초등학교 · 신한토탈 아파트 · 서호시장 · 문화마당 · 중앙시장 · 토성고개 · 유영초등학교 · 북신오거리 · 북신시장 · 통영고려병원 · 디지털프라자 · 한진로즈힐 · 새통영병원 · 원문마을 · 농업기술센터입구 · 향교마을입구 · 홀리골입구 · 힐스테이트 · 홀리마을입구 · 홀리골마을 · 홀리마을입구 · 힐스테이트 · 주영팰리스3차앞 · 한국전력 · 통영경찰서 · 시외버스터미널</p>
+<p class="desc"><b>시외버스터미널 → 용화사</b> (36개 정류장) — 시외버스터미널 · 통영경찰서 · 주영팰리스 · 홀리골입구 · 힐스테이트 · 홀리마을입구 · 홀리골마을 · 홀리마을입구 · 힐스테이트 · 죽림마을 · 향교마을 · 농업기술센터입구 · 한창그린파크 · 원문고개 · 새통영병원 · 한진로즈힐 · 하나은행 · 청솔약국 · 북신시장 · 공설운동장 · 유영초등학교 · 토성고개 · 중앙시장 · 문화마당 · 서호시장 · 서호시장 · 만복아파트 · 윤이상기념관 · 충무교입구 · 진남초등학교 · 봉평오거리 · 통영중학교 · 용화사거리 · 천우아파트 · 봉평주공아파트 · 용화사</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%86%B5%EC%98%81%20235%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">231번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>용화사 → 시외버스터미널</b> (29개 정류장) — 용화사 · 봉평주공아파트 · 천우아파트 · 용화사거리 · 통영중학교 · 봉평오거리 · 진남초등학교 · 두룡초등학교후문 · 두룡초등학교 · 신한토탈 아파트 · 서호시장 · 문화마당 · 중앙시장 · 토성고개 · 유영초등학교 · 북신오거리 · 북신시장 · 통영고려병원 · 디지털프라자 · 한진로즈힐 · 새통영병원 · 원문마을 · 농업기술센터입구 · 향교마을입구 · 죽림마을입구 · 주영팰리스3차앞 · 한국전력 · 통영경찰서 · 시외버스터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%86%B5%EC%98%81%20231%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">240번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>용화사 → 도산종점</b> (43개 정류장) — 용화사 · 봉평주공아파트 · 천우아파트 · 용화사거리 · 통영중학교 · 봉평오거리 · 진남초등학교 · 두룡초등학교후문 · 두룡초등학교 · 신한토탈 아파트 · 서호시장 · 문화마당 · 중앙시장 · 토성고개 · 유영초등학교 · 북신오거리 · 북신시장 · 통영고려병원 · 디지털프라자 · 한진로즈힐 · 새통영병원 · 원문마을 · 농업기술센터입구 · 더팰리스6차 · 한선1차아파트 · 푸르지오1차아파트 · 통영경찰서 · 시외버스터미널 · 조암마을 · 신세계자동차학원 · 구허 · 구허마을 · 상노산 · 만보설비 · 한퇴마을종점 · 한퇴골 · 백동전원빌라 · 덕치마을입구 · 덕치마을 · 지법마을 · 도산농협 · 도산면사무소 · 도산종점</p>
+<p class="desc"><b>도산종점 → 용화사</b> (42개 정류장) — 도산종점 · 도산면사무소 · 도산농협 · 지법마을 · 덕치마을 · 덕치마을입구 · 한퇴마을 · 상노산 · 호반휴게소 · 구허마을 · 구허 · 조암마을 · 시외버스터미널 · 통영경찰서 · 한선2차아파트 · 한선3차아파트 · 죽림주공아파트 · 농업기술센터입구 · 한창그린파크 · 원문고개 · 새통영병원 · 한진로즈힐 · 하나은행 · 청솔약국 · 북신시장 · 공설운동장 · 유영초등학교 · 토성고개 · 중앙시장 · 문화마당 · 서호시장 · 서호시장 · 만복아파트 · 윤이상기념관 · 충무교입구 · 진남초등학교 · 봉평오거리 · 통영중학교 · 용화사거리 · 천우아파트 · 봉평주공아파트 · 용화사</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%86%B5%EC%98%81%20240%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">243번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>용화사 → 거제대교</b> (27개 정류장) — 용화사 · 봉평주공아파트 · 천우아파트 · 용화사거리 · 통영중학교 · 봉평오거리 · 진남초등학교 · 두룡초등학교후문 · 만유빌라 · 충렬사 · 산복도로 · 충무고등학교 · 한진로즈힐 · 하나은행 · 대성암 · 미늘고개 · 청구아파트 · 용남면사무소 · 용남초등학교 · 동신교회 · 오촌마을 · 삼화삼거리 · 동림파크 · 죽촌마을입구 · 충렬여중고 · 신촌마을 · 거제대교</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%86%B5%EC%98%81%20243%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">244번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>용화사 → 해양대종점</b> (18개 정류장) — 용화사 · 봉평주공아파트 · 천우아파트 · 용화사거리 · 통영중학교 · 운하맨션 · 대영유토피아 · 미수해안로 · 미수동주민센터 · 현대아파트 · 경상국립대학교해양과학대학 · 도천동주민센터 · 한실아파트 · 충무중학교 · 충무여자중학교 · 인평초등학교 · 해성아파트 · 해양대종점</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%86%B5%EC%98%81%20244%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">300번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>노산 → 산양스포츠파크</b> (48개 정류장) — 노산 · 광도초등학교 · 광도농협 · 구허 · 조암마을 · 시외버스터미널 · 통영경찰서 · 한선2차아파트 · 한선3차아파트 · 죽림주공아파트 · 농업기술센터입구 · 한창그린파크 · 원문고개 · 새통영병원 · 한진로즈힐 · 하나은행 · 청솔약국 · 북신시장 · 공설운동장 · 유영초등학교 · 토성고개 · 중앙시장 · 문화마당 · 서호시장 · 서호시장 · 만복아파트 · 윤이상기념관 · 충무교입구 · 충무교 · 미수해안로 · 미수동주민센터 · 현대아파트 · 경남아파트 · 대우상가아파트 · 유성타워앞 · 미수휴먼시아 · 세포고개 · 세포마을 · 철둑입구 · 새길입구 · 새길입구 · 남전마을입구 · 산양읍사무소 · 산양삼거리 · 산양초등학교 · 산양중학교 · 산양우체국 · 산양스포츠파크</p>
+<p class="desc"><b>산양스포츠파크 → 노산</b> (50개 정류장) — 산양스포츠파크 · 산양우체국 · 산양중학교 · 산양초등학교 · 산양삼거리 · 산양읍사무소 · 남전마을입구 · 새길입구 · 세포마을 · 철둑입구 · 세포마을 · 세포고개 · 미수휴먼시아 · 미수교회 · 대우상가아파트 · 경남아파트 · 현대아파트 · 미수동주민센터 · 미수해안로 · 대영유토피아 · 종우아파트 · 봉평오거리 · 진남초등학교 · 두룡초등학교후문 · 두룡초등학교 · 신한토탈 아파트 · 서호시장 · 문화마당 · 중앙시장 · 토성고개 · 유영초등학교 · 북신오거리 · 북신시장 · 통영고려병원 · 디지털프라자 · 한진로즈힐 · 새통영병원 · 원문마을 · 농업기술센터입구 · 더팰리스6차 · 한선1차아파트 · 푸르지오1차아파트 · 통영경찰서 · 시외버스터미널 · 조암마을 · 신세계자동차학원 · 구허 · 광도농협 · 광도초등학교 · 노산</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%86%B5%EC%98%81%20300%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">301번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>산양스포츠파크 → 시외버스터미널</b> (44개 정류장) — 산양스포츠파크 · 산양우체국 · 산양중학교 · 산양초등학교 · 산양삼거리 · 산양읍사무소 · 남전마을입구 · 새길입구 · 세포마을 · 철둑입구 · 세포마을 · 세포고개 · 미수휴먼시아 · 미수교회 · 대우상가아파트 · 경남아파트 · 현대아파트 · 미수동주민센터 · 미수해안로 · 대영유토피아 · 종우아파트 · 봉평오거리 · 진남초등학교 · 두룡초등학교후문 · 두룡초등학교 · 신한토탈 아파트 · 서호시장 · 문화마당 · 중앙시장 · 토성고개 · 유영초등학교 · 북신오거리 · 북신시장 · 통영고려병원 · 디지털프라자 · 한진로즈힐 · 새통영병원 · 원문마을 · 농업기술센터입구 · 더팰리스6차 · 한선1차아파트 · 푸르지오1차아파트 · 통영경찰서 · 시외버스터미널</p>
+<p class="desc"><b>시외버스터미널 → 산양스포츠파크</b> (43개 정류장) — 시외버스터미널 · 통영경찰서 · 한선2차아파트 · 한선3차아파트 · 죽림주공아파트 · 농업기술센터입구 · 한창그린파크 · 원문고개 · 새통영병원 · 한진로즈힐 · 하나은행 · 청솔약국 · 북신시장 · 공설운동장 · 유영초등학교 · 토성고개 · 중앙시장 · 문화마당 · 서호시장 · 서호시장 · 만복아파트 · 윤이상기념관 · 충무교입구 · 충무교 · 미수해안로 · 미수동주민센터 · 현대아파트 · 경남아파트 · 대우상가아파트 · 유성타워앞 · 미수휴먼시아 · 세포고개 · 세포마을 · 철둑입구 · 새길입구 · 새길입구 · 남전마을입구 · 산양읍사무소 · 산양삼거리 · 산양초등학교 · 산양중학교 · 산양우체국 · 산양스포츠파크</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%86%B5%EC%98%81%20301%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">302번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>무전종점 → 산양스포츠파크</b> (33개 정류장) — 무전종점 · 무전새마을금고 · 북신시장 · 공설운동장 · 유영초등학교 · 토성고개 · 중앙시장 · 문화마당 · 서호시장 · 서호시장 · 만복아파트 · 윤이상기념관 · 충무교입구 · 충무교 · 미수해안로 · 미수동주민센터 · 현대아파트 · 경남아파트 · 대우상가아파트 · 유성타워앞 · 미수휴먼시아 · 세포고개 · 세포마을 · 철둑입구 · 새길입구 · 새길입구 · 남전마을입구 · 산양읍사무소 · 산양삼거리 · 산양초등학교 · 산양중학교 · 산양우체국 · 산양스포츠파크</p>
+<p class="desc"><b>산양스포츠파크 → 무전종점</b> (35개 정류장) — 산양스포츠파크 · 산양우체국 · 산양중학교 · 산양초등학교 · 산양삼거리 · 산양읍사무소 · 남전마을입구 · 새길입구 · 세포마을 · 철둑입구 · 세포마을 · 세포고개 · 미수휴먼시아 · 미수교회 · 대우상가아파트 · 경남아파트 · 현대아파트 · 미수동주민센터 · 미수해안로 · 대영유토피아 · 종우아파트 · 봉평오거리 · 진남초등학교 · 두룡초등학교후문 · 두룡초등학교 · 신한토탈 아파트 · 서호시장 · 문화마당 · 중앙시장 · 토성고개 · 유영초등학교 · 북신오거리 · 북신시장 · 통영축협 · 무전종점</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%86%B5%EC%98%81%20302%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">303번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>거제대교종점 → 산양스포츠파크</b> (50개 정류장) — 거제대교종점 · 신촌마을 · 충렬여중고 · 죽촌마을입구 · 원평마을입구 · 삼화삼거리 · 오촌마을 · 동남전원맨션 · 미진이지비아2차 · 용남면사무소 · 청구아파트 · 미진이지비아 · 미늘고개 · 통영시청옆 · 무전골프장 · (구)무전동주민센터 · 통영시보건소 · 아울렛줌 · 무전새마을금고 · 북신시장 · 공설운동장 · 유영초등학교 · 토성고개 · 중앙시장 · 문화마당 · 서호시장 · 서호시장 · 만복아파트 · 윤이상기념관 · 충무교입구 · 충무교 · 미수해안로 · 미수동주민센터 · 현대아파트 · 경남아파트 · 대우상가아파트 · 유성타워앞 · 미수휴먼시아 · 세포고개 · 세포마을 · 철둑입구 · 새길입구 · 새길입구 · 남전마을입구 · 산양읍사무소 · 산양삼거리 · 산양초등학교 · 산양중학교 · 산양우체국 · 산양스포츠파크</p>
+<p class="desc"><b>산양스포츠파크 → 거제대교</b> (48개 정류장) — 산양스포츠파크 · 산양우체국 · 산양중학교 · 산양초등학교 · 산양삼거리 · 산양읍사무소 · 남전마을입구 · 새길입구 · 세포마을 · 철둑입구 · 세포마을 · 세포고개 · 미수휴먼시아 · 미수교회 · 대우상가아파트 · 경남아파트 · 현대아파트 · 미수동주민센터 · 미수해안로 · 대영유토피아 · 종우아파트 · 봉평오거리 · 진남초등학교 · 두룡초등학교후문 · 두룡초등학교 · 신한토탈 아파트 · 서호시장 · 문화마당 · 중앙시장 · 토성고개 · 유영초등학교 · 북신오거리 · 북신시장 · 통영축협 · 수아지오 · 대성암 · 미늘고개 · 청구아파트 · 용남면사무소 · 용남초등학교 · 동신교회 · 오촌마을 · 삼화삼거리 · 동림파크 · 죽촌마을입구 · 충렬여중고 · 신촌마을 · 거제대교</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%86%B5%EC%98%81%20303%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">321번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>산양스포츠파크 → 시외버스터미널</b> (49개 정류장) — 산양스포츠파크 · 산양우체국 · 산양중학교 · 산양초등학교 · 산양삼거리 · 산양읍사무소 · 남전마을입구 · 새길입구 · 세포마을 · 철둑입구 · 세포마을 · 세포고개 · 미수휴먼시아 · 미수교회 · 대우상가아파트 · 경남아파트 · 현대아파트 · 미수동주민센터 · 미수해안로 · 대영유토피아 · 종우아파트 · 봉평오거리 · 진남초등학교 · 두룡초등학교후문 · 두룡초등학교 · 신한토탈 아파트 · 서호시장 · 문화마당 · 중앙시장 · 남망산공원입구 · 삼성타워 · 청마문학관입구 · 대우협동빌라 · 만복제일맨션 · 북문탕 · 북신오거리 · 북신시장 · 통영고려병원 · 디지털프라자 · 한진로즈힐 · 새통영병원 · 원문마을 · 농업기술센터입구 · 향교마을입구 · 죽림마을입구 · 주영팰리스3차앞 · 한국전력 · 통영경찰서 · 시외버스터미널</p>
+<p class="desc"><b>시외버스터미널 → 산양스포츠파크</b> (47개 정류장) — 시외버스터미널 · 통영경찰서 · 주영팰리스 · 죽림마을 · 향교마을 · 농업기술센터입구 · 한창그린파크 · 원문고개 · 새통영병원 · 한진로즈힐 · 하나은행 · 청솔약국 · 북신시장 · 북문탕 · 만복제일맨션 · 대우협동빌라 · 변전소 · 정량새마을금고 · 삼성타워 · 남망산공원입구 · 중앙시장 · 문화마당 · 서호시장 · 서호시장 · 만복아파트 · 윤이상기념관 · 충무교입구 · 충무교 · 미수해안로 · 미수동주민센터 · 현대아파트 · 경남아파트 · 대우상가아파트 · 유성타워앞 · 미수휴먼시아 · 세포고개 · 세포마을 · 철둑입구 · 새길입구 · 새길입구 · 남전마을입구 · 산양읍사무소 · 산양삼거리 · 산양초등학교 · 산양중학교 · 산양우체국 · 산양스포츠파크</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%86%B5%EC%98%81%20321%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">344번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>산양스포츠파크 → 해양대종점</b> (35개 정류장) — 산양스포츠파크 · 산양우체국 · 산양중학교 · 산양초등학교 · 산양삼거리 · 산양읍사무소 · 남전마을입구 · 새길입구 · 세포마을 · 철둑입구 · 세포마을 · 세포고개 · 미수휴먼시아 · 미수교회 · 대우상가아파트 · 경남아파트 · 현대아파트 · 미수동주민센터 · 미수해안로 · 대영유토피아 · 종우아파트 · 봉평오거리 · 진남초등학교 · 두룡초등학교후문 · 해저터널 · 당동노인정 · 통영대교밑 · 경상국립대학교해양과학대학 · 도천동주민센터 · 한실아파트 · 충무중학교 · 충무여자중학교 · 인평초등학교 · 해성아파트 · 해양대종점</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%86%B5%EC%98%81%20344%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">400번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>시외버스터미널 → 해양대종점</b> (33개 정류장) — 시외버스터미널 · 통영경찰서 · 한선2차아파트 · 한선3차아파트 · 죽림주공아파트 · 농업기술센터입구 · 한창그린파크 · 원문고개 · 새통영병원 · 한진로즈힐 · 하나은행 · 청솔약국 · 북신시장 · 공설운동장 · 유영초등학교 · 토성고개 · 중앙시장 · 문화마당 · 서호시장 · 서호시장 · 통영농협 · 영생아파트 · 해저터널 · 당동노인정 · 통영대교밑 · 경상국립대학교해양과학대학 · 도천동주민센터 · 한실아파트 · 충무중학교 · 충무여자중학교 · 인평초등학교 · 해성아파트 · 해양대종점</p>
+<p class="desc"><b>해양대종점 → 시외버스터미널</b> (31개 정류장) — 해양대종점 · 해성아파트 · 인평초등학교 · 인평주공아파트 · 충무중학교 · 한실아파트 · 도천동주민센터 · 경상국립대학교해양과학대학 · 통영대교밑 · 당동노인정 · 해저터널 · 영생아파트 · 통영농협 · 서호시장 · 문화마당 · 중앙시장 · 토성고개 · 유영초등학교 · 북신오거리 · 북신시장 · 통영고려병원 · 디지털프라자 · 한진로즈힐 · 새통영병원 · 원문마을 · 농업기술센터입구 · 더팰리스6차 · 한선1차아파트 · 푸르지오1차아파트 · 통영경찰서 · 시외버스터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%86%B5%EC%98%81%20400%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">401번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>시외버스터미널 → 인평종점</b> (37개 정류장) — 시외버스터미널 · 통영경찰서 · 주영팰리스 · 죽림마을 · 향교마을 · 농업기술센터입구 · 한창그린파크 · 원문고개 · 새통영병원 · 한진로즈힐 · 하나은행 · 아울렛줌 · 무전새마을금고 · 북신시장 · 공설운동장 · 유영초등학교 · 토성고개 · 중앙시장 · 문화마당 · 서호시장 · 서호시장 · 통영농협 · 영생아파트 · 해저터널 · 당동노인정 · 통영대교밑 · 경상국립대학교해양과학대학 · 도천동주민센터 · 한실아파트 · 충무중학교 · 충무여자중학교 · 인평초등학교 · 해성아파트 · 해양대종점 · 천대마을입구 · 민양마을 · 인평종점</p>
+<p class="desc"><b>인평종점 → 시외버스터미널</b> (36개 정류장) — 인평종점 · 민양마을 · 민양마을 · 천대마을입구 · 해양대종점 · 해성아파트 · 인평초등학교 · 인평주공아파트 · 충무중학교 · 한실아파트 · 도천동주민센터 · 경상국립대학교해양과학대학 · 통영대교밑 · 당동노인정 · 해저터널 · 영생아파트 · 통영농협 · 서호시장 · 문화마당 · 중앙시장 · 토성고개 · 유영초등학교 · 북신오거리 · 북신시장 · 통영축협 · 수아지오 · 디지털프라자 · 한진로즈힐 · 새통영병원 · 원문마을 · 농업기술센터입구 · 향교마을입구 · 주영팰리스3차앞 · 한국전력 · 통영경찰서 · 시외버스터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%86%B5%EC%98%81%20401%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">403번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>인평종점 → 거제대교</b> (39개 정류장) — 인평종점 · 민양마을 · 민양마을 · 천대마을입구 · 해양대종점 · 해성아파트 · 인평초등학교 · 인평주공아파트 · 충무중학교 · 한실아파트 · 도천동주민센터 · 경상국립대학교해양과학대학 · 통영대교밑 · 당동노인정 · 해저터널 · 영생아파트 · 통영농협 · 서호시장 · 문화마당 · 중앙시장 · 토성고개 · 유영초등학교 · 북신오거리 · 북신시장 · 통영축협 · 수아지오 · 대성암 · 미늘고개 · 청구아파트 · 용남면사무소 · 용남초등학교 · 동신교회 · 오촌마을 · 삼화삼거리 · 동림파크 · 죽촌마을입구 · 충렬여중고 · 신촌마을 · 거제대교</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%86%B5%EC%98%81%20403%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">409번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>분지포 → 해양대종점</b> (42개 정류장) — 분지포 · 만성수산 · 낭계마을 · 낭계마을 · 낭계마을입구 · 서해수산 · 송계마을 · 동래마을 · 법송5길 · 법송3길 · 법송1길 · 좌진마을 · 죽전마을 · 용호마을입구 · 용호마을 · 마구촌마을 · 애조마을 · 새통영병원 · 한진로즈힐 · 하나은행 · 청솔약국 · 북신시장 · 공설운동장 · 유영초등학교 · 토성고개 · 중앙시장 · 문화마당 · 서호시장 · 서호시장 · 통영농협 · 영생아파트 · 해저터널 · 당동노인정 · 통영대교밑 · 경상국립대학교해양과학대학 · 도천동주민센터 · 한실아파트 · 충무중학교 · 충무여자중학교 · 인평초등학교 · 해성아파트 · 해양대종점</p>
+<p class="desc"><b>해양대종점 → 분지포</b> (40개 정류장) — 해양대종점 · 해성아파트 · 인평초등학교 · 인평주공아파트 · 충무중학교 · 한실아파트 · 도천동주민센터 · 경상국립대학교해양과학대학 · 통영대교밑 · 당동노인정 · 해저터널 · 영생아파트 · 통영농협 · 서호시장 · 문화마당 · 중앙시장 · 토성고개 · 유영초등학교 · 북신오거리 · 북신시장 · 통영고려병원 · 말구리 · 원문고개 · 원문마을 · 애조마을 · 마구촌입구 · 마구촌마을 · 용호마을 · 용호마을입구 · 죽전마을 · 좌진마을 · 법송1길 · 법송4길 · 법송6길 · 동래마을 · 송계마을 · 낭계마을입구 · 낭계마을 · 낭계마을 · 분지포</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%86%B5%EC%98%81%20409%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">414번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>무전종점 → 해양대종점</b> (29개 정류장) — 무전종점 · 무전새마을금고 · 북신시장 · 북문탕 · 만복제일맨션 · 대우협동빌라 · 변전소 · 정량새마을금고 · 삼성타워 · 동원아파트입구 · 중소기업은행 · 남망산공원입구 · 중앙시장 · 문화마당 · 서호시장 · 서호시장 · 통영농협 · 영생아파트 · 해저터널 · 당동노인정 · 통영대교밑 · 경상국립대학교해양과학대학 · 도천동주민센터 · 한실아파트 · 충무중학교 · 충무여자중학교 · 인평초등학교 · 해성아파트 · 해양대종점</p>
+<p class="desc"><b>해양대종점 → 무전종점</b> (28개 정류장) — 해양대종점 · 해성아파트 · 인평초등학교 · 인평주공아파트 · 충무중학교 · 한실아파트 · 도천동주민센터 · 경상국립대학교해양과학대학 · 통영대교밑 · 당동노인정 · 해저터널 · 영생아파트 · 통영농협 · 서호시장 · 문화마당 · 중앙시장 · 남망산공원입구 · 동원아파트입구 · 중소기업은행 · 삼성타워 · 청마문학관입구 · 대우협동빌라 · 만복제일맨션 · 북문탕 · 북신오거리 · 북신시장 · 통영축협 · 무전종점</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%86%B5%EC%98%81%20414%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">436번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>황리임중 → 해양대종점</b> (57개 정류장) — 황리임중 · 성동조선 · 임내마을 · 임내삼거리 · 임외마을 · 안정마을 · 성우오스타 · 주영안정빌라 · 호암마을 · 예포마을 · 범우개 · 입도마을입구 · 입도마을 · 적덕마을 · 삼정레미콘 · 수직마을 · 대촌마을입구 · 전두마을 · 노산 · 광도초등학교 · 광도농협 · 구허 · 조암마을 · 시외버스터미널 · 통영경찰서 · 주영팰리스 · 죽림마을 · 향교마을 · 농업기술센터입구 · 한창그린파크 · 원문고개 · 새통영병원 · 한진로즈힐 · 하나은행 · 아울렛줌 · 무전새마을금고 · 북신시장 · 공설운동장 · 유영초등학교 · 토성고개 · 중앙시장 · 문화마당 · 서호시장 · 서호시장 · 통영농협 · 영생아파트 · 해저터널 · 당동노인정 · 통영대교밑 · 경상국립대학교해양과학대학 · 도천동주민센터 · 한실아파트 · 충무중학교 · 충무여자중학교 · 인평초등학교 · 해성아파트 · 해양대종점</p>
+<p class="desc"><b>해양대종점 → 황리임중</b> (59개 정류장) — 해양대종점 · 해성아파트 · 인평초등학교 · 인평주공아파트 · 충무중학교 · 한실아파트 · 도천동주민센터 · 경상국립대학교해양과학대학 · 통영대교밑 · 당동노인정 · 해저터널 · 영생아파트 · 통영농협 · 서호시장 · 문화마당 · 중앙시장 · 토성고개 · 유영초등학교 · 북신오거리 · 북신시장 · 통영축협 · 수아지오 · 디지털프라자 · 한진로즈힐 · 새통영병원 · 원문마을 · 농업기술센터입구 · 향교마을입구 · 죽림마을입구 · 주영팰리스3차앞 · 한국전력 · 통영경찰서 · 시외버스터미널 · 조암마을 · 신세계자동차학원 · 구허 · 광도농협 · 광도초등학교 · 노산 · 전두마을 · 대촌마을입구 · 수직마을 · 동성아스콘 · 적덕마을 · 입도마을 · 입도마을입구 · 범우개 · 예포마을 · 호암마을 · 주영안정빌라 · 성우오스타 · 안정마을 · 안황스포츠센터 · 팔복주유소 · 임외사거리 · 임내삼거리 · 임내마을 · 성동조선 · 황리임중</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%86%B5%EC%98%81%20436%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">442번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>시외버스터미널 → 인평종점</b> (31개 정류장) — 시외버스터미널 · 통영경찰서 · 한선2차아파트 · 한선3차아파트 · 죽림주공아파트 · 농업기술센터입구 · 한창그린파크 · 원문고개 · 새통영병원 · 한진로즈힐 · 하나은행 · 청솔약국 · 북신시장 · 공설운동장 · 유영초등학교 · 토성고개 · 중앙시장 · 문화마당 · 서호시장 · 서호시장 · 통영농협 · 영생아파트 · 해저터널 · 당동노인정 · 통영대교밑 · 해양과학대 정문 · 국치마을 · 국치마을 · 천대마을 · 민양마을 · 인평종점</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%86%B5%EC%98%81%20442%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">443번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>거제대교종점 → 해양대종점</b> (44개 정류장) — 거제대교종점 · 신촌마을 · 충렬여중고 · 죽촌마을입구 · 죽촌마을 · 원평초등학교 · 적촌마을 · 원평마을 · 원평마을입구 · 삼화삼거리 · 오촌마을 · 동남전원맨션 · 미진이지비아2차 · 용남면사무소 · 청구아파트 · 미진이지비아 · 미늘고개 · 통영시청옆 · 무전골프장 · (구)무전동주민센터 · 통영시보건소 · 아울렛줌 · 무전새마을금고 · 북신시장 · 공설운동장 · 유영초등학교 · 토성고개 · 중앙시장 · 문화마당 · 서호시장 · 서호시장 · 통영농협 · 영생아파트 · 해저터널 · 당동노인정 · 통영대교밑 · 경상국립대학교해양과학대학 · 도천동주민센터 · 한실아파트 · 충무중학교 · 충무여자중학교 · 인평초등학교 · 해성아파트 · 해양대종점</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%86%B5%EC%98%81%20443%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">500번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>시외버스터미널 → 원항마을</b> (47개 정류장) — 시외버스터미널 · 통영경찰서 · 한선2차아파트 · 한선3차아파트 · 죽림주공아파트 · 농업기술센터입구 · 한창그린파크 · 원문고개 · 새통영병원 · 한진로즈힐 · 하나은행 · 청솔약국 · 북신시장 · 공설운동장 · 유영초등학교 · 토성고개 · 중앙시장 · 문화마당 · 서호시장 · 서호시장 · 만복아파트 · 윤이상기념관 · 충무교입구 · 진남초등학교 · 봉평오거리 · 운하맨션 · 대영유토피아 · 미수해안로 · 미수동주민센터 · 현대아파트 · 경남아파트 · 대우상가아파트 · 유성타워앞 · 미수휴먼시아 · 세포고개 · 세포마을 · 철둑입구 · 새길입구 · 새길입구 · 남전마을입구 · 산양읍사무소 · 산양삼거리 · 삼덕사입구 · 원항마을 · 당포항 · 당포승선장 · 원항마을</p>
+<p class="desc"><b>원항마을 → 시외버스터미널</b> (44개 정류장) — 원항마을 · 당포항 · 원항고개 · 삼덕사입구 · 산양삼거리 · 산양읍사무소 · 남전마을입구 · 새길입구 · 세포마을 · 철둑입구 · 세포마을 · 세포고개 · 미수휴먼시아 · 미수교회 · 대우상가아파트 · 경남아파트 · 현대아파트 · 미수동주민센터 · 미수해안로 · 대영유토피아 · 종우아파트 · 봉평오거리 · 진남초등학교 · 두룡초등학교후문 · 두룡초등학교 · 신한토탈 아파트 · 서호시장 · 문화마당 · 중앙시장 · 토성고개 · 유영초등학교 · 북신오거리 · 북신시장 · 통영고려병원 · 디지털프라자 · 한진로즈힐 · 새통영병원 · 원문마을 · 농업기술센터입구 · 더팰리스6차 · 한선1차아파트 · 푸르지오1차아파트 · 통영경찰서 · 시외버스터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%86%B5%EC%98%81%20500%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">501번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>당포항 → 시외버스터미널</b> (43개 정류장) — 당포항 · 원항고개 · 삼덕사입구 · 산양삼거리 · 산양읍사무소 · 남전마을입구 · 새길입구 · 세포마을 · 철둑입구 · 세포마을 · 세포고개 · 미수휴먼시아 · 미수교회 · 대우상가아파트 · 경남아파트 · 현대아파트 · 미수동주민센터 · 미수해안로 · 대영유토피아 · 종우아파트 · 봉평오거리 · 진남초등학교 · 두룡초등학교후문 · 두룡초등학교 · 신한토탈 아파트 · 서호시장 · 문화마당 · 중앙시장 · 토성고개 · 유영초등학교 · 북신오거리 · 북신시장 · 통영고려병원 · 디지털프라자 · 한진로즈힐 · 새통영병원 · 원문마을 · 농업기술센터입구 · 더팰리스6차 · 한선1차아파트 · 푸르지오1차아파트 · 통영경찰서 · 시외버스터미널</p>
+<p class="desc"><b>시외버스터미널 → 당포항</b> (45개 정류장) — 시외버스터미널 · 통영경찰서 · 한선2차아파트 · 한선3차아파트 · 죽림주공아파트 · 농업기술센터입구 · 한창그린파크 · 원문고개 · 새통영병원 · 한진로즈힐 · 하나은행 · 청솔약국 · 북신시장 · 공설운동장 · 유영초등학교 · 토성고개 · 중앙시장 · 문화마당 · 서호시장 · 서호시장 · 만복아파트 · 윤이상기념관 · 충무교입구 · 진남초등학교 · 봉평오거리 · 운하맨션 · 대영유토피아 · 미수해안로 · 미수동주민센터 · 현대아파트 · 경남아파트 · 대우상가아파트 · 유성타워앞 · 미수휴먼시아 · 세포고개 · 세포마을 · 철둑입구 · 새길입구 · 새길입구 · 남전마을입구 · 산양읍사무소 · 산양삼거리 · 삼덕사입구 · 원항마을 · 당포항</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%86%B5%EC%98%81%20501%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">502번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>무전종점 → 당포항</b> (35개 정류장) — 무전종점 · 무전새마을금고 · 북신시장 · 공설운동장 · 유영초등학교 · 토성고개 · 중앙시장 · 문화마당 · 서호시장 · 서호시장 · 만복아파트 · 윤이상기념관 · 충무교입구 · 진남초등학교 · 봉평오거리 · 운하맨션 · 대영유토피아 · 미수해안로 · 미수동주민센터 · 현대아파트 · 경남아파트 · 대우상가아파트 · 유성타워앞 · 미수휴먼시아 · 세포고개 · 세포마을 · 철둑입구 · 새길입구 · 새길입구 · 남전마을입구 · 산양읍사무소 · 산양삼거리 · 삼덕사입구 · 원항마을 · 당포항</p>
+<p class="desc"><b>당포항 → 무전종점</b> (34개 정류장) — 당포항 · 원항고개 · 삼덕사입구 · 산양삼거리 · 산양읍사무소 · 남전마을입구 · 새길입구 · 세포마을 · 철둑입구 · 세포마을 · 세포고개 · 미수휴먼시아 · 미수교회 · 대우상가아파트 · 경남아파트 · 현대아파트 · 미수동주민센터 · 미수해안로 · 대영유토피아 · 종우아파트 · 봉평오거리 · 진남초등학교 · 두룡초등학교후문 · 두룡초등학교 · 신한토탈 아파트 · 서호시장 · 문화마당 · 중앙시장 · 토성고개 · 유영초등학교 · 북신오거리 · 북신시장 · 통영축협 · 무전종점</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%86%B5%EC%98%81%20502%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">503번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>당포항 → 거제대교</b> (47개 정류장) — 당포항 · 원항고개 · 삼덕사입구 · 산양삼거리 · 산양읍사무소 · 남전마을입구 · 새길입구 · 세포마을 · 철둑입구 · 세포마을 · 세포고개 · 미수휴먼시아 · 미수교회 · 대우상가아파트 · 경남아파트 · 현대아파트 · 미수동주민센터 · 미수해안로 · 대영유토피아 · 종우아파트 · 봉평오거리 · 진남초등학교 · 두룡초등학교후문 · 두룡초등학교 · 신한토탈 아파트 · 서호시장 · 문화마당 · 중앙시장 · 토성고개 · 유영초등학교 · 북신오거리 · 북신시장 · 통영축협 · 수아지오 · 대성암 · 미늘고개 · 청구아파트 · 용남면사무소 · 용남초등학교 · 동신교회 · 오촌마을 · 삼화삼거리 · 동림파크 · 죽촌마을입구 · 충렬여중고 · 신촌마을 · 거제대교</p>
+<p class="desc"><b>거제대교종점 → 당포항</b> (52개 정류장) — 거제대교종점 · 신촌마을 · 충렬여중고 · 죽촌마을입구 · 원평마을입구 · 삼화삼거리 · 오촌마을 · 동남전원맨션 · 미진이지비아2차 · 용남면사무소 · 청구아파트 · 미진이지비아 · 미늘고개 · 통영시청옆 · 무전골프장 · (구)무전동주민센터 · 통영시보건소 · 아울렛줌 · 무전새마을금고 · 북신시장 · 공설운동장 · 유영초등학교 · 토성고개 · 중앙시장 · 문화마당 · 서호시장 · 서호시장 · 만복아파트 · 윤이상기념관 · 충무교입구 · 진남초등학교 · 봉평오거리 · 운하맨션 · 대영유토피아 · 미수해안로 · 미수동주민센터 · 현대아파트 · 경남아파트 · 대우상가아파트 · 유성타워앞 · 미수휴먼시아 · 세포고개 · 세포마을 · 철둑입구 · 새길입구 · 새길입구 · 남전마을입구 · 산양읍사무소 · 산양삼거리 · 삼덕사입구 · 원항마을 · 당포항</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%86%B5%EC%98%81%20503%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">530번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>시외버스터미널 → 척포</b> (52개 정류장) — 시외버스터미널 · 통영경찰서 · 한선2차아파트 · 한선3차아파트 · 죽림주공아파트 · 농업기술센터입구 · 한창그린파크 · 원문고개 · 새통영병원 · 한진로즈힐 · 하나은행 · 청솔약국 · 북신시장 · 공설운동장 · 유영초등학교 · 토성고개 · 중앙시장 · 문화마당 · 서호시장 · 서호시장 · 만복아파트 · 윤이상기념관 · 충무교입구 · 충무교 · 미수해안로 · 미수동주민센터 · 현대아파트 · 경남아파트 · 대우상가아파트 · 유성타워앞 · 미수휴먼시아 · 세포고개 · 세포마을 · 철둑입구 · 새길입구 · 새길입구 · 남전마을입구 · 산양읍사무소 · 산양삼거리 · 삼덕사입구 · 원항마을 · 당포항 · 중화마을고개 · 중화마을 · 중화마을회관 · 생태탐방원 · 연명마을윗길 · 연명마을입구 · 연명마을 · 달아공원 · 달아마을 · 척포</p>
+<p class="desc"><b>척포 → 시외버스터미널</b> (59개 정류장) — 척포 · 물개마을 · 물개마을 · 새바지고개 · 봉전마을 · 봉전마을고개 · 봉전상촌길 · 화양초등학교 · 신봉종점 · 남촌마을 · 신전삼거리 · 양촌마을 · 중촌마을 · 상촌아랫마을 · 상촌마을 · 박경리기념관 · 산양스포츠파크 · 산양우체국 · 산양중학교 · 산양초등학교 · 산양삼거리 · 산양읍사무소 · 남전마을입구 · 새길입구 · 세포마을 · 철둑입구 · 세포마을 · 세포고개 · 미수휴먼시아 · 미수교회 · 대우상가아파트 · 경남아파트 · 현대아파트 · 미수동주민센터 · 미수해안로 · 대영유토피아 · 종우아파트 · 봉평오거리 · 진남초등학교 · 두룡초등학교후문 · 두룡초등학교 · 신한토탈 아파트 · 문화마당 · 중앙시장 · 토성고개 · 유영초등학교 · 북신오거리 · 북신시장 · 통영고려병원 · 디지털프라자 · 한진로즈힐 · 새통영병원 · 원문마을 · 농업기술센터입구 · 더팰리스6차 · 한선1차아파트 · 푸르지오1차아파트 · 통영경찰서 · 시외버스터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%86%B5%EC%98%81%20530%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">534번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>금평 → 신우희가로 기종점</b> (50개 정류장) — 금평 · 금평중촌마을 · 산양스포츠파크 · 산양스포츠파크 · 산양우체국 · 산양중학교 · 산양초등학교 · 산양삼거리 · 산양읍사무소 · 남전마을입구 · 새길입구 · 세포마을 · 철둑입구 · 세포마을 · 세포고개 · 미수휴먼시아 · 미수교회 · 대우상가아파트 · 경남아파트 · 현대아파트 · 미수동주민센터 · 미수해안로 · 대영유토피아 · 종우아파트 · 봉평오거리 · 진남초등학교 · 두룡초등학교후문 · 두룡초등학교 · 신한토탈 아파트 · 서호시장 · 문화마당 · 중앙시장 · 토성고개 · 유영초등학교 · 북신오거리 · 북신시장 · 통영고려병원 · 디지털프라자 · 한진로즈힐 · 새통영병원 · 원문마을 · 농업기술센터입구 · 향교마을입구 · 죽림마을입구 · 주영팰리스3차앞 · 한국전력 · 통영경찰서 · 시외버스터미널 · 조암마을 · 신우희가로 기종점</p>
+<p class="desc"><b>신우희가로 기종점 → 금평</b> (51개 정류장) — 신우희가로 기종점 · 신우희가로 · 이마트 · 시외버스터미널 · 통영경찰서 · 주영팰리스 · 죽림마을 · 향교마을 · 농업기술센터입구 · 한창그린파크 · 원문고개 · 새통영병원 · 한진로즈힐 · 하나은행 · 청솔약국 · 북신시장 · 공설운동장 · 유영초등학교 · 토성고개 · 중앙시장 · 문화마당 · 서호시장 · 서호시장 · 만복아파트 · 윤이상기념관 · 충무교입구 · 진남초등학교 · 봉평오거리 · 운하맨션 · 대영유토피아 · 미수해안로 · 미수동주민센터 · 현대아파트 · 경남아파트 · 대우상가아파트 · 유성타워앞 · 미수휴먼시아 · 세포고개 · 세포마을 · 철둑입구 · 새길입구 · 새길입구 · 남전마을입구 · 산양읍사무소 · 산양삼거리 · 산양초등학교 · 산양중학교 · 산양우체국 · 산양스포츠파크 · 금평중촌마을 · 금평</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%86%B5%EC%98%81%20534%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">535번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>금평 → 신우희가로 기종점</b> (51개 정류장) — 금평 · 금평중촌마을 · 산양스포츠파크 · 산양스포츠파크 · 산양우체국 · 남전마을회관 · 산양중학교 · 산양초등학교 · 산양삼거리 · 산양읍사무소 · 남전마을입구 · 새길입구 · 세포마을 · 철둑입구 · 세포마을 · 세포고개 · 미수휴먼시아 · 미수교회 · 대우상가아파트 · 경남아파트 · 현대아파트 · 미수동주민센터 · 미수해안로 · 대영유토피아 · 종우아파트 · 봉평오거리 · 진남초등학교 · 두룡초등학교후문 · 두룡초등학교 · 신한토탈 아파트 · 서호시장 · 문화마당 · 중앙시장 · 토성고개 · 유영초등학교 · 북신오거리 · 북신시장 · 통영고려병원 · 디지털프라자 · 한진로즈힐 · 새통영병원 · 원문마을 · 농업기술센터입구 · 향교마을입구 · 죽림마을입구 · 주영팰리스3차앞 · 한국전력 · 통영경찰서 · 시외버스터미널 · 조암마을 · 신우희가로 기종점</p>
+<p class="desc"><b>신우희가로 → 금평</b> (50개 정류장) — 신우희가로 · 이마트 · 시외버스터미널 · 통영경찰서 · 주영팰리스 · 죽림마을 · 향교마을 · 농업기술센터입구 · 한창그린파크 · 원문고개 · 새통영병원 · 한진로즈힐 · 하나은행 · 청솔약국 · 북신시장 · 공설운동장 · 유영초등학교 · 토성고개 · 중앙시장 · 문화마당 · 서호시장 · 서호시장 · 만복아파트 · 윤이상기념관 · 충무교입구 · 진남초등학교 · 봉평오거리 · 운하맨션 · 대영유토피아 · 미수해안로 · 미수동주민센터 · 현대아파트 · 경남아파트 · 대우상가아파트 · 유성타워앞 · 미수휴먼시아 · 세포고개 · 세포마을 · 철둑입구 · 새길입구 · 새길입구 · 남전마을입구 · 산양읍사무소 · 산양삼거리 · 산양초등학교 · 산양중학교 · 산양우체국 · 산양스포츠파크 · 금평중촌마을 · 금평</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%86%B5%EC%98%81%20535%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">533번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>거제대교종점 → 금평</b> (54개 정류장) — 거제대교종점 · 신촌마을 · 충렬여중고 · 원평마을입구 · 삼화삼거리 · 오촌마을 · 동남전원맨션 · 미진이지비아2차 · 용남면사무소 · 청구아파트 · 미진이지비아 · 미늘고개 · 통영시청옆 · 무전골프장 · (구)무전동주민센터 · 통영시보건소 · 아울렛줌 · 무전새마을금고 · 북신시장 · 공설운동장 · 유영초등학교 · 토성고개 · 중앙시장 · 문화마당 · 서호시장 · 서호시장 · 만복아파트 · 윤이상기념관 · 충무교입구 · 진남초등학교 · 봉평오거리 · 운하맨션 · 대영유토피아 · 미수해안로 · 미수동주민센터 · 현대아파트 · 경남아파트 · 대우상가아파트 · 유성타워앞 · 미수휴먼시아 · 세포고개 · 세포마을 · 철둑입구 · 새길입구 · 새길입구 · 남전마을입구 · 산양읍사무소 · 산양삼거리 · 산양초등학교 · 산양중학교 · 산양우체국 · 산양스포츠파크 · 금평중촌마을 · 금평</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%86%B5%EC%98%81%20533%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">600번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>서호시장 → 시외버스터미널</b> (19개 정류장) — 서호시장 · 문화마당 · 중앙시장 · 토성고개 · 유영초등학교 · 북신오거리 · 북신시장 · 통영축협 · 수아지오 · 디지털프라자 · 한진로즈힐 · 새통영병원 · 원문마을 · 농업기술센터입구 · 더팰리스6차 · 한선1차아파트 · 푸르지오1차아파트 · 통영경찰서 · 시외버스터미널</p>
+<p class="desc"><b>시외버스터미널 → 서호시장</b> (20개 정류장) — 시외버스터미널 · 통영경찰서 · 한선2차아파트 · 한선3차아파트 · 죽림주공아파트 · 농업기술센터입구 · 한창그린파크 · 원문고개 · 새통영병원 · 한진로즈힐 · 하나은행 · 아울렛줌 · 무전새마을금고 · 북신시장 · 공설운동장 · 유영초등학교 · 토성고개 · 중앙시장 · 문화마당 · 서호시장</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%86%B5%EC%98%81%20600%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">615번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>도리골 → 시외버스터미널</b> (28개 정류장) — 도리골 · 로젠빌 · 통영여자중학교 · 통영여자고등학교 · 신한토탈 아파트 · 서호시장 · 문화마당 · 중앙시장 · 남망산공원입구 · 삼성타워 · 청마문학관입구 · 대우협동빌라 · 만복제일맨션 · 북문탕 · 북신오거리 · 북신시장 · 통영축협 · 수아지오 · 디지털프라자 · 한진로즈힐 · 새통영병원 · 원문마을 · 농업기술센터입구 · 더팰리스6차 · 한선1차아파트 · 푸르지오1차아파트 · 통영경찰서 · 시외버스터미널</p>
+<p class="desc"><b>시외버스터미널 → 도리골</b> (31개 정류장) — 시외버스터미널 · 통영경찰서 · 한선2차아파트 · 한선3차아파트 · 죽림주공아파트 · 농업기술센터입구 · 한창그린파크 · 원문고개 · 새통영병원 · 한진로즈힐 · 하나은행 · 아울렛줌 · 무전새마을금고 · 북신시장 · 북문탕 · 만복제일맨션 · 대우협동빌라 · 변전소 · 정량새마을금고 · 삼성타워 · 남망산공원입구 · 중앙시장 · 문화마당 · 서호시장 · 서호시장 · 만복아파트 · 윤이상기념관 · 통영여자고등학교 · 통영여자중학교 · 로젠빌 · 도리골</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%86%B5%EC%98%81%20615%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">613번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>거제대교종점 → 도리골</b> (36개 정류장) — 거제대교종점 · 신촌마을 · 충렬여중고 · 원평마을입구 · 삼화삼거리 · 오촌마을 · 동남전원맨션 · 미진이지비아2차 · 용남면사무소 · 청구아파트 · 미진이지비아 · 미늘고개 · 통영시청옆 · 무전골프장 · (구)무전동주민센터 · 통영시보건소 · 아울렛줌 · 무전새마을금고 · 북신시장 · 북문탕 · 만복제일맨션 · 대우협동빌라 · 변전소 · 정량새마을금고 · 삼성타워 · 남망산공원입구 · 중앙시장 · 문화마당 · 서호시장 · 서호시장 · 만복아파트 · 윤이상기념관 · 통영여자고등학교 · 통영여자중학교 · 로젠빌 · 도리골</p>
+<p class="desc"><b>도리골 → 거제대교</b> (32개 정류장) — 도리골 · 로젠빌 · 통영여자중학교 · 통영여자고등학교 · 신한토탈 아파트 · 서호시장 · 문화마당 · 중앙시장 · 남망산공원입구 · 삼성타워 · 청마문학관입구 · 대우협동빌라 · 만복제일맨션 · 북문탕 · 북신오거리 · 북신시장 · 통영축협 · 수아지오 · 대성암 · 미늘고개 · 청구아파트 · 용남면사무소 · 용남초등학교 · 동신교회 · 오촌마을 · 삼화삼거리 · 삼화삼거리 · 동림파크 · 죽촌마을입구 · 충렬여중고 · 신촌마을 · 거제대교</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%86%B5%EC%98%81%20613%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">752번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>무량촌 → 거제대교</b> (46개 정류장) — 무량촌 · 무량마을 · 무량촌입구 · 임외마을 · 안정마을 · 성우오스타 · 주영안정빌라 · 호암마을 · 예포마을 · 범우개 · 입도마을입구 · 입도마을 · 적덕마을 · 삼정레미콘 · 수직마을 · 대촌마을입구 · 전두마을 · 노산 · 광도초등학교 · 광도농협 · 구허 · 조암마을 · 시외버스터미널 · 통영경찰서 · 주영팰리스 · 죽림마을 · 향교마을 · 농업기술센터입구 · 한창그린파크 · 원문고개 · 새통영병원 · 한진로즈힐 · 하나은행 · 대성암 · 미늘고개 · 청구아파트 · 용남면사무소 · 용남초등학교 · 동신교회 · 오촌마을 · 삼화삼거리 · 동림파크 · 죽촌마을입구 · 충렬여중고 · 신촌마을 · 거제대교</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%86%B5%EC%98%81%20752%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">653번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>서호시장 → 성포</b> (30개 정류장) — 서호시장 · 문화마당 · 중앙시장 · 토성고개 · 유영초등학교 · 북신오거리 · 북신시장 · 통영축협 · 수아지오 · 대성암 · 미늘고개 · 청구아파트 · 용남면사무소 · 용남초등학교 · 동신교회 · 오촌마을 · 삼화삼거리 · 동림파크 · 죽촌마을입구 · 충렬여중고 · 신촌마을 · 오량초등학교 · 오량마을 · 청포마을 · 청곡마을 · 장좌마을 · 지석마을 · 하사근마을 · 사등면사무소 · 성포</p>
+<p class="desc"><b>성포 → 서호시장</b> (33개 정류장) — 성포 · 사등면사무소 · 지석마을 · 지석교 · 청곡마을 · 청포마을 · 오량마을 · 오량초등학교 · 신촌마을 · 충렬여중고 · 죽촌마을입구 · 원평마을입구 · 삼화삼거리 · 오촌마을 · 동남전원맨션 · 미진이지비아2차 · 용남면사무소 · 청구아파트 · 미진이지비아 · 미늘고개 · 통영시청옆 · 무전골프장 · (구)무전동주민센터 · 통영시보건소 · 아울렛줌 · 무전새마을금고 · 북신시장 · 공설운동장 · 유영초등학교 · 토성고개 · 중앙시장 · 문화마당 · 서호시장</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%86%B5%EC%98%81%20653%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">660번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>서호시장 → 황리임중</b> (49개 정류장) — 서호시장 · 문화마당 · 중앙시장 · 토성고개 · 유영초등학교 · 북신오거리 · 북신시장 · 통영축협 · 수아지오 · 디지털프라자 · 한진로즈힐 · 새통영병원 · 원문마을 · 농업기술센터입구 · 향교마을입구 · 죽림마을입구 · 주영팰리스3차앞 · 한국전력 · 통영경찰서 · 시외버스터미널 · 조암마을 · 신세계자동차학원 · 구허 · 광도농협 · 광도초등학교 · 노산 · 전두마을 · 대촌마을 · 천개마을 · 대촌마을 · 대촌마을입구 · 수직마을 · 동성아스콘 · 적덕마을 · 입도마을 · 입도마을입구 · 범우개 · 예포마을 · 호암마을 · 주영안정빌라 · 성우오스타 · 안정마을 · 안황스포츠센터 · 팔복주유소 · 임외사거리 · 임내삼거리 · 임내마을 · 성동조선 · 황리임중</p>
+<p class="desc"><b>황리임중 → 서호시장</b> (46개 정류장) — 황리임중 · 성동조선 · 임내마을 · 임내삼거리 · 임외마을 · 안정마을 · 성우오스타 · 주영안정빌라 · 호암마을 · 예포마을 · 범우개 · 입도마을입구 · 입도마을 · 적덕마을 · 삼정레미콘 · 수직마을 · 대촌마을입구 · 대촌마을 · 천개마을 · 대촌마을 · 전두마을 · 노산 · 광도초등학교 · 광도농협 · 구허 · 조암마을 · 시외버스터미널 · 통영경찰서 · 주영팰리스 · 죽림마을 · 향교마을 · 농업기술센터입구 · 한창그린파크 · 원문고개 · 새통영병원 · 한진로즈힐 · 하나은행 · 아울렛줌 · 무전새마을금고 · 북신시장 · 공설운동장 · 유영초등학교 · 토성고개 · 중앙시장 · 문화마당 · 서호시장</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%86%B5%EC%98%81%20660%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">663번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>서호시장 → 황리임중</b> (46개 정류장) — 서호시장 · 문화마당 · 중앙시장 · 토성고개 · 유영초등학교 · 북신오거리 · 북신시장 · 통영축협 · 수아지오 · 디지털프라자 · 한진로즈힐 · 새통영병원 · 원문마을 · 농업기술센터입구 · 향교마을입구 · 죽림마을입구 · 주영팰리스3차앞 · 한국전력 · 통영경찰서 · 시외버스터미널 · 조암마을 · 신세계자동차학원 · 구허 · 광도농협 · 광도초등학교 · 노산 · 전두마을 · 대촌마을입구 · 수직마을 · 동성아스콘 · 적덕마을 · 입도마을 · 입도마을입구 · 범우개 · 예포마을 · 호암마을 · 주영안정빌라 · 성우오스타 · 안정마을 · 안황스포츠센터 · 팔복주유소 · 임외사거리 · 임내삼거리 · 임내마을 · 성동조선 · 황리임중</p>
+<p class="desc"><b>춘원마을 → 서호시장</b> (46개 정류장) — 춘원마을 · 무량촌입구 · 임외사거리 · 임내삼거리 · 임내마을 · 임내마을 · 임내삼거리 · 임외마을 · 안정마을 · 성우오스타 · 주영안정빌라 · 호암마을 · 예포마을 · 범우개 · 입도마을입구 · 입도마을 · 적덕마을 · 삼정레미콘 · 수직마을 · 대촌마을입구 · 전두마을 · 노산 · 광도초등학교 · 광도농협 · 구허 · 조암마을 · 시외버스터미널 · 통영경찰서 · 주영팰리스 · 죽림마을 · 향교마을 · 농업기술센터입구 · 한창그린파크 · 원문고개 · 새통영병원 · 한진로즈힐 · 하나은행 · 아울렛줌 · 무전새마을금고 · 북신시장 · 공설운동장 · 유영초등학교 · 토성고개 · 중앙시장 · 문화마당 · 서호시장</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%86%B5%EC%98%81%20663%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">664번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>무량촌 → 서호시장</b> (42개 정류장) — 무량촌 · 무량마을 · 무량촌입구 · 임외마을 · 안정마을 · 성우오스타 · 주영안정빌라 · 호암마을 · 예포마을 · 범우개 · 입도마을입구 · 입도마을 · 적덕마을 · 삼정레미콘 · 수직마을 · 대촌마을입구 · 전두마을 · 노산 · 광도초등학교 · 광도농협 · 구허 · 조암마을 · 시외버스터미널 · 통영경찰서 · 주영팰리스 · 죽림마을 · 향교마을 · 농업기술센터입구 · 한창그린파크 · 원문고개 · 새통영병원 · 한진로즈힐 · 하나은행 · 아울렛줌 · 무전새마을금고 · 북신시장 · 공설운동장 · 유영초등학교 · 토성고개 · 중앙시장 · 문화마당 · 서호시장</p>
+<p class="desc"><b>서호시장 → 무량마을</b> (46개 정류장) — 서호시장 · 문화마당 · 중앙시장 · 토성고개 · 유영초등학교 · 북신오거리 · 북신시장 · 통영축협 · 수아지오 · 디지털프라자 · 한진로즈힐 · 새통영병원 · 원문마을 · 농업기술센터입구 · 향교마을입구 · 죽림마을입구 · 주영팰리스3차앞 · 한국전력 · 통영경찰서 · 시외버스터미널 · 조암마을 · 신세계자동차학원 · 구허 · 광도농협 · 광도초등학교 · 노산 · 전두마을 · 대촌마을입구 · 수직마을 · 동성아스콘 · 적덕마을 · 입도마을 · 입도마을입구 · 범우개 · 예포마을 · 호암마을 · 주영안정빌라 · 성우오스타 · 안정마을 · 안황스포츠센터 · 팔복주유소 · 임외사거리 · 무량촌입구 · 무량마을 · 무량촌 · 무량마을</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%86%B5%EC%98%81%20664%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">665번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>고성당동 → 서호시장</b> (49개 정류장) — 고성당동 · 당동 · 당동 · 용동마을 · 상원 · 마동마을 · 송곡 · 춘원마을입구 · 춘원마을 · 무량촌입구 · 임외마을 · 안정마을 · 성우오스타 · 주영안정빌라 · 호암마을 · 예포마을 · 범우개 · 입도마을입구 · 입도마을 · 적덕마을 · 삼정레미콘 · 수직마을 · 대촌마을입구 · 전두마을 · 노산 · 광도초등학교 · 광도농협 · 구허 · 조암마을 · 시외버스터미널 · 통영경찰서 · 주영팰리스 · 죽림마을 · 향교마을 · 농업기술센터입구 · 한창그린파크 · 원문고개 · 새통영병원 · 한진로즈힐 · 하나은행 · 아울렛줌 · 무전새마을금고 · 북신시장 · 공설운동장 · 유영초등학교 · 토성고개 · 중앙시장 · 문화마당 · 서호시장</p>
+<p class="desc"><b>서호시장 → 당동</b> (52개 정류장) — 서호시장 · 문화마당 · 중앙시장 · 토성고개 · 유영초등학교 · 북신오거리 · 북신시장 · 통영축협 · 수아지오 · 디지털프라자 · 한진로즈힐 · 새통영병원 · 원문마을 · 농업기술센터입구 · 향교마을입구 · 죽림마을입구 · 주영팰리스3차앞 · 한국전력 · 통영경찰서 · 시외버스터미널 · 조암마을 · 신세계자동차학원 · 구허 · 광도농협 · 광도초등학교 · 노산 · 전두마을 · 대촌마을입구 · 수직마을 · 동성아스콘 · 적덕마을 · 입도마을 · 입도마을입구 · 범우개 · 예포마을 · 호암마을 · 주영안정빌라 · 성우오스타 · 안정마을 · 안황스포츠센터 · 팔복주유소 · 임외사거리 · 무량촌입구 · 춘원마을 · 춘원마을입구 · 송곡마을 · 마동마을 · 상원 · 용동마을 · 당동 · 당동 · 당동</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%86%B5%EC%98%81%20665%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">667번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>고성당동 → 도리골</b> (56개 정류장) — 고성당동 · 당동 · 당동 · 용동마을 · 상원 · 마동마을 · 송곡 · 춘원마을입구 · 춘원마을 · 무량촌입구 · 임외마을 · 안정마을 · 성우오스타 · 주영안정빌라 · 호암마을 · 예포마을 · 범우개 · 입도마을입구 · 입도마을 · 적덕마을 · 삼정레미콘 · 수직마을 · 대촌마을입구 · 전두마을 · 노산 · 광도초등학교 · 광도농협 · 구허 · 조암마을 · 시외버스터미널 · 통영경찰서 · 주영팰리스 · 죽림마을 · 향교마을 · 농업기술센터입구 · 한창그린파크 · 원문고개 · 새통영병원 · 한진로즈힐 · 하나은행 · 아울렛줌 · 무전새마을금고 · 북신시장 · 공설운동장 · 유영초등학교 · 토성고개 · 중앙시장 · 문화마당 · 서호시장 · 서호시장 · 만복아파트 · 윤이상기념관 · 통영여자고등학교 · 통영여자중학교 · 로젠빌 · 도리골</p>
+<p class="desc"><b>도리골 → 당동</b> (57개 정류장) — 도리골 · 로젠빌 · 통영여자중학교 · 통영여자고등학교 · 신한토탈 아파트 · 서호시장 · 문화마당 · 중앙시장 · 토성고개 · 유영초등학교 · 북신오거리 · 북신시장 · 통영축협 · 수아지오 · 디지털프라자 · 한진로즈힐 · 새통영병원 · 원문마을 · 농업기술센터입구 · 향교마을입구 · 죽림마을입구 · 주영팰리스3차앞 · 한국전력 · 통영경찰서 · 시외버스터미널 · 조암마을 · 신세계자동차학원 · 구허 · 광도농협 · 광도초등학교 · 노산 · 전두마을 · 대촌마을입구 · 수직마을 · 동성아스콘 · 적덕마을 · 입도마을 · 입도마을입구 · 범우개 · 예포마을 · 호암마을 · 주영안정빌라 · 성우오스타 · 안정마을 · 안황스포츠센터 · 팔복주유소 · 임외사거리 · 무량촌입구 · 춘원마을 · 춘원마을입구 · 송곡마을 · 마동마을 · 상원 · 용동마을 · 당동 · 당동 · 당동</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%86%B5%EC%98%81%20667%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">671번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>분지포 → 서호시장</b> (29개 정류장) — 분지포 · 만성수산 · 낭계마을 · 낭계마을 · 낭계마을입구 · 서해수산 · 송계마을 · 동래마을 · 법송5길 · 법송3길 · 법송1길 · 좌진마을 · 죽전마을 · 용호마을입구 · 용호마을 · 마구촌마을 · 애조마을 · 새통영병원 · 한진로즈힐 · 하나은행 · 청솔약국 · 북신시장 · 공설운동장 · 유영초등학교 · 토성고개 · 중앙시장 · 문화마당 · 서호시장 · 서호시장</p>
+<p class="desc"><b>서호시장 → 분지포</b> (27개 정류장) — 서호시장 · 문화마당 · 중앙시장 · 토성고개 · 유영초등학교 · 북신오거리 · 북신시장 · 통영고려병원 · 말구리 · 원문고개 · 원문마을 · 애조마을 · 마구촌입구 · 마구촌마을 · 용호마을 · 용호마을입구 · 죽전마을 · 좌진마을 · 법송1길 · 법송4길 · 법송6길 · 동래마을 · 송계마을 · 낭계마을입구 · 낭계마을 · 낭계마을 · 분지포</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%86%B5%EC%98%81%20671%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">672번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>가오치터미널 → 서호시장</b> (43개 정류장) — 가오치터미널 · 가오치 · 가오치마을 · 가오치 · 마상촌마을 · 마상촌마을입구 · 오륜동마을 · 오륜동마을 · 더카트인통영 · 거북선관광 · 도산종점 · 도산면사무소 · 도산농협 · 지법마을 · 덕치마을 · 덕치마을입구 · 한퇴마을 · 상노산 · 호반휴게소 · 구허마을 · 구허 · 조암마을 · 시외버스터미널 · 통영경찰서 · 한선2차아파트 · 한선3차아파트 · 죽림주공아파트 · 농업기술센터입구 · 한창그린파크 · 원문고개 · 새통영병원 · 한진로즈힐 · 하나은행 · 아울렛줌 · 무전새마을금고 · 북신시장 · 공설운동장 · 유영초등학교 · 토성고개 · 중앙시장 · 문화마당 · 서호시장 · 서호시장</p>
+<p class="desc"><b>서호시장 → 가오치터미널</b> (42개 정류장) — 서호시장 · 문화마당 · 중앙시장 · 토성고개 · 유영초등학교 · 북신오거리 · 북신시장 · 통영축협 · 수아지오 · 디지털프라자 · 한진로즈힐 · 새통영병원 · 원문마을 · 농업기술센터입구 · 더팰리스6차 · 한선1차아파트 · 푸르지오1차아파트 · 통영경찰서 · 시외버스터미널 · 조암마을 · 신세계자동차학원 · 구허 · 구허마을 · 상노산 · 한퇴마을 · 백동전원빌라 · 덕치마을입구 · 덕치마을 · 지법마을 · 도산농협 · 도산면사무소 · 도산종점 · 거북선관광 · 더카트인통영 · 오륜동마을 · 오륜동마을 · 마상촌마을입구 · 마상촌마을 · 가오치 · 가오치마을 · 가오치여객선터미널입구 · 가오치터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%86%B5%EC%98%81%20672%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">674번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>수월리 → 서호시장</b> (49개 정류장) — 수월리 · 수월마을 · 네르하 · 저산 · 동촌마을 · 서촌마을 · 유촌마을 · 가오치여객선터미널입구 · 가오치마을 · 가오치 · 마상촌마을 · 마상촌마을입구 · 오륜동마을 · 오륜동마을 · 더카트인통영 · 거북선관광 · 도산종점 · 도산면사무소 · 도산농협 · 지법마을 · 덕치마을 · 덕치마을입구 · 한퇴마을 · 상노산 · 호반휴게소 · 구허마을 · 구허 · 조암마을 · 시외버스터미널 · 통영경찰서 · 주영팰리스 · 죽림마을 · 향교마을 · 농업기술센터입구 · 한창그린파크 · 원문고개 · 새통영병원 · 한진로즈힐 · 하나은행 · 아울렛줌 · 무전새마을금고 · 북신시장 · 공설운동장 · 유영초등학교 · 토성고개 · 중앙시장 · 문화마당 · 서호시장 · 서호시장</p>
+<p class="desc"><b>서호시장 → 수월리</b> (42개 정류장) — 서호시장 · 문화마당 · 중앙시장 · 토성고개 · 유영초등학교 · 북신오거리 · 북신시장 · 통영축협 · 수아지오 · 디지털프라자 · 한진로즈힐 · 새통영병원 · 원문마을 · 농업기술센터입구 · 향교마을입구 · 죽림마을입구 · 주영팰리스3차앞 · 한국전력 · 통영경찰서 · 시외버스터미널 · 조암마을 · 신세계자동차학원 · 구허 · 구허마을 · 상노산 · 한퇴마을 · 백동전원빌라 · 덕치마을입구 · 덕치마을 · 지법마을 · 도산농협 · 도산면사무소 · 도산종점 · 거북선관광 · 범골마을 · 구촌마을 · 구촌마을 · 하양지마을 · 상양지마을 · 갈릴리교회 · 상양지마을입구 · 수월리</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%86%B5%EC%98%81%20674%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">675번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>저산 → 서호시장</b> (48개 정류장) — 저산 · 네르하 · 수월마을 · 하얀펜션 · 수월마을 · 상양지마을입구 · 갈릴리교회 · 상양지마을 · 하양지마을 · 구촌마을 · 구촌마을 · 범골마을입구 · 잠포마을 · 범골마을 · 거북선관광 · 도산종점 · 도산면사무소 · 도산농협 · 지법마을 · 덕치마을 · 덕치마을입구 · 한퇴마을 · 상노산 · 호반휴게소 · 구허마을 · 구허 · 조암마을 · 시외버스터미널 · 통영경찰서 · 주영팰리스 · 죽림마을 · 향교마을 · 농업기술센터입구 · 한창그린파크 · 원문고개 · 새통영병원 · 한진로즈힐 · 하나은행 · 아울렛줌 · 무전새마을금고 · 북신시장 · 공설운동장 · 유영초등학교 · 토성고개 · 중앙시장 · 문화마당 · 서호시장 · 서호시장</p>
+<p class="desc"><b>서호시장 → 저산</b> (46개 정류장) — 서호시장 · 문화마당 · 중앙시장 · 토성고개 · 유영초등학교 · 북신오거리 · 북신시장 · 통영축협 · 수아지오 · 디지털프라자 · 한진로즈힐 · 새통영병원 · 원문마을 · 농업기술센터입구 · 향교마을입구 · 죽림마을입구 · 주영팰리스3차앞 · 한국전력 · 통영경찰서 · 시외버스터미널 · 조암마을 · 신세계자동차학원 · 구허 · 구허마을 · 상노산 · 한퇴마을 · 백동전원빌라 · 덕치마을입구 · 덕치마을 · 지법마을 · 도산농협 · 도산면사무소 · 도산종점 · 거북선관광 · 더카트인통영 · 오륜동마을 · 오륜동마을 · 마상촌마을입구 · 마상촌마을 · 가오치 · 가오치마을 · 가오치여객선터미널입구 · 유촌마을 · 서촌마을 · 동촌마을 · 저산</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%86%B5%EC%98%81%20675%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">676번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>골안마을 → 서호시장</b> (38개 정류장) — 골안마을 · 도선마을 · 원산종점 · 도원초등학교 · 원동마을 · 노전마을 · 도산종점 · 도산면사무소 · 도산농협 · 지법마을 · 덕치마을 · 덕치마을입구 · 한퇴마을 · 상노산 · 호반휴게소 · 구허마을 · 구허 · 조암마을 · 시외버스터미널 · 통영경찰서 · 한선2차아파트 · 한선3차아파트 · 죽림주공아파트 · 농업기술센터입구 · 한창그린파크 · 원문고개 · 새통영병원 · 한진로즈힐 · 하나은행 · 아울렛줌 · 무전새마을금고 · 북신시장 · 공설운동장 · 유영초등학교 · 토성고개 · 중앙시장 · 문화마당 · 서호시장</p>
+<p class="desc"><b>서호시장 → 골안마을</b> (38개 정류장) — 서호시장 · 문화마당 · 중앙시장 · 토성고개 · 유영초등학교 · 북신오거리 · 북신시장 · 통영축협 · 수아지오 · 디지털프라자 · 한진로즈힐 · 새통영병원 · 원문마을 · 농업기술센터입구 · 더팰리스6차 · 한선1차아파트 · 푸르지오1차아파트 · 통영경찰서 · 시외버스터미널 · 조암마을 · 신세계자동차학원 · 구허 · 구허마을 · 상노산 · 한퇴마을 · 백동전원빌라 · 덕치마을입구 · 덕치마을 · 지법마을 · 도산농협 · 도산면사무소 · 노전마을 · 원동마을 · 원동마을 · 오산마을 · 평촌마을 · 도선마을 · 골안마을</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%86%B5%EC%98%81%20676%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">678번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>월평 → 서호시장</b> (43개 정류장) — 월평 · 철성초등학교 · 고성자동차학원 · 곡용(입체교차로) · 거운 · 평촌창동마을 · 평촌마을 · 원산종점 · 도원초등학교 · 원동마을 · 노전마을 · 도산종점 · 도산면사무소 · 도산농협 · 지법마을 · 덕치마을 · 덕치마을입구 · 한퇴마을 · 상노산 · 호반휴게소 · 구허마을 · 구허 · 조암마을 · 시외버스터미널 · 통영경찰서 · 한선2차아파트 · 한선3차아파트 · 죽림주공아파트 · 농업기술센터입구 · 한창그린파크 · 원문고개 · 새통영병원 · 한진로즈힐 · 하나은행 · 아울렛줌 · 무전새마을금고 · 북신시장 · 공설운동장 · 유영초등학교 · 토성고개 · 중앙시장 · 문화마당 · 서호시장</p>
+<p class="desc"><b>서호시장 → 월평</b> (40개 정류장) — 서호시장 · 문화마당 · 중앙시장 · 토성고개 · 유영초등학교 · 북신오거리 · 북신시장 · 통영축협 · 수아지오 · 디지털프라자 · 한진로즈힐 · 새통영병원 · 원문마을 · 농업기술센터입구 · 더팰리스6차 · 한선1차아파트 · 푸르지오1차아파트 · 통영경찰서 · 시외버스터미널 · 조암마을 · 신세계자동차학원 · 구허 · 구허마을 · 상노산 · 한퇴마을 · 백동전원빌라 · 덕치마을입구 · 덕치마을 · 지법마을 · 도산농협 · 도산면사무소 · 노전마을 · 원동마을 · 도원초등학교 · 원산종점 · 평촌마을 · 거운마을 · 곡용(입체교차로) · 고성자동차학원 · 월평</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%86%B5%EC%98%81%20678%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">348번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>산양스포츠파크 → 해간도종점</b> (64개 정류장) — 산양스포츠파크 · 산양우체국 · 산양중학교 · 산양초등학교 · 산양삼거리 · 산양읍사무소 · 남전마을입구 · 새길입구 · 세포마을 · 철둑입구 · 세포마을 · 세포고개 · 미수휴먼시아 · 미수교회 · 대우상가아파트 · 경남아파트 · 현대아파트 · 미수동주민센터 · 미수해안로 · 대영유토피아 · 종우아파트 · 봉평오거리 · 진남초등학교 · 두룡초등학교후문 · 두룡초등학교 · 신한토탈 아파트 · 서호시장 · 문화마당 · 중앙시장 · 토성고개 · 유영초등학교 · 북신오거리 · 북신시장 · 통영축협 · 수아지오 · 대성암 · 미늘고개 · 청구아파트 · 용남면사무소 · 용남초등학교 · 동신교회 · 오촌마을 · 삼화삼거리 · 동림파크 · 원평마을입구 · 원평마을 · 적촌마을 · 원평초등학교 · 죽촌마을 · 밤개마을 · 삼삼물산 · 견유마을입구 · 견유마을 · 견유마을 · 동원로얄아파트 · 충렬여중고 · 신촌마을 · 분덕마을 · 한려운수 · 연기마을입구 · 연기삼거리 · 연기 · 해간도펜션 · 해간도종점</p>
+<p class="desc"><b>해간도종점 → 산양스포츠파크</b> (65개 정류장) — 해간도종점 · 해간도펜션 · 연기마을 · 연기 · 연기삼거리 · 분덕마을 · 신촌마을 · 충렬여중고 · 동원로얄아파트 · 신촌마을 · 견유마을 · 견유마을입구 · 삼삼물산 · 밤개마을 · 밤개마을입구 · 죽촌마을 · 원평초등학교 · 적촌마을 · 원평마을 · 원평마을입구 · 삼화삼거리 · 오촌마을 · 동남전원맨션 · 미진이지비아2차 · 용남면사무소 · 청구아파트 · 미진이지비아 · 미늘고개 · 통영시청옆 · 무전골프장 · (구)무전동주민센터 · 통영시보건소 · 아울렛줌 · 무전새마을금고 · 북신시장 · 공설운동장 · 유영초등학교 · 토성고개 · 중앙시장 · 문화마당 · 서호시장 · 서호시장 · 만복아파트 · 윤이상기념관 · 충무교입구 · 충무교 · 미수해안로 · 미수동주민센터 · 현대아파트 · 경남아파트 · 대우상가아파트 · 유성타워앞 · 미수휴먼시아 · 세포고개 · 세포마을 · 철둑입구 · 새길입구 · 새길입구 · 남전마을입구 · 산양읍사무소 · 산양삼거리 · 산양초등학교 · 산양중학교 · 산양우체국 · 산양스포츠파크</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%86%B5%EC%98%81%20348%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">104번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>시외버스터미널 → 이운마을</b> (44개 정류장) — 시외버스터미널 · 통영경찰서 · 한선2차아파트 · 한선3차아파트 · 죽림주공아파트 · 농업기술센터입구 · 한창그린파크 · 원문고개 · 새통영병원 · 한진로즈힐 · 하나은행 · 아울렛줌 · 무전새마을금고 · 북신시장 · 공설운동장 · 유영초등학교 · 토성고개 · 중앙시장 · 문화마당 · 서호시장 · 서호시장 · 만복아파트 · 윤이상기념관 · 충무교입구 · 진남초등학교 · 봉평오거리 · 봉평농협 · 통영고등학교 · 성원1차아파트 · 도봉새마을금고 · 통영리스타트플랫폼 · 발개삼거리 · 유람선터미널 · 통영전통공예관 · 남포초등학교 · 도남동 · 수륙마을입구 · 공설해수욕장 · 미래고개 등산로입구 · 담안마을입구 · 영운초등학교 · 일운마을 · 영운리 · 이운마을</p>
+<p class="desc"><b>이운마을 → 시외버스터미널</b> (40개 정류장) — 이운마을 · 영운리 · 일운마을 · 영운초등학교 · 동원리조트 · 미래고개 등산로입구 · 공설해수욕장 · 수륙마을입구 · 도남동종점 · 남포초등학교 · 유람선터미널 · 발개삼거리 · 통영리스타트플랫폼 · 도봉새마을금고 · 성원1차아파트 · 통영고등학교 · 봉평오거리 · 진남초등학교 · 두룡초등학교후문 · 두룡초등학교 · 신한토탈 아파트 · 서호시장 · 문화마당 · 중앙시장 · 토성고개 · 유영초등학교 · 북신오거리 · 북신시장 · 통영축협 · 수아지오 · 디지털프라자 · 한진로즈힐 · 새통영병원 · 원문마을 · 농업기술센터입구 · 더팰리스6차 · 한선1차아파트 · 푸르지오1차아파트 · 통영경찰서 · 시외버스터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%86%B5%EC%98%81%20104%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">354번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>당포항 → 구집</b> (55개 정류장) — 당포항 · 원항고개 · 삼덕사입구 · 산양삼거리 · 산양읍사무소 · 남전마을입구 · 새길입구 · 세포마을 · 철둑입구 · 세포마을 · 세포고개 · 미수휴먼시아 · 미수교회 · 대우상가아파트 · 경남아파트 · 현대아파트 · 미수동주민센터 · 미수해안로 · 대영유토피아 · 종우아파트 · 봉평오거리 · 진남초등학교 · 두룡초등학교후문 · 두룡초등학교 · 신한토탈 아파트 · 서호시장 · 문화마당 · 중앙시장 · 토성고개 · 유영초등학교 · 북신오거리 · 북신시장 · 통영고려병원 · 디지털프라자 · 한진로즈힐 · 새통영병원 · 원문마을 · 농업기술센터입구 · 향교마을입구 · 주영팰리스3차앞 · 한국전력 · 통영경찰서 · 시외버스터미널 · 조암마을 · 신세계자동차학원 · 구허 · 광도농협 · 영신전원빌라 · 더베이골프클럽 · 손덕마을 · 창포마을입구 · 창포 · 창포마을 · 구집마을입구 · 구집</p>
+<p class="desc"><b>구집마을 → 당포항</b> (57개 정류장) — 구집마을 · 구집마을입구 · 하늘바다 · 창포마을 · 창포 · 창포마을입구 · 손덕마을 · 더베이골프클럽 · 영신전원빌라 · 광도농협입구 · 구허 · 조암마을 · 시외버스터미널 · 통영경찰서 · 주영팰리스 · 죽림마을 · 향교마을 · 농업기술센터입구 · 한창그린파크 · 원문고개 · 새통영병원 · 한진로즈힐 · 하나은행 · 청솔약국 · 북신시장 · 공설운동장 · 유영초등학교 · 토성고개 · 중앙시장 · 문화마당 · 서호시장 · 서호시장 · 만복아파트 · 윤이상기념관 · 충무교입구 · 진남초등학교 · 봉평오거리 · 운하맨션 · 대영유토피아 · 미수해안로 · 미수동주민센터 · 현대아파트 · 경남아파트 · 대우상가아파트 · 유성타워앞 · 미수휴먼시아 · 세포고개 · 세포마을 · 철둑입구 · 새길입구 · 새길입구 · 남전마을입구 · 산양읍사무소 · 산양삼거리 · 삼덕사입구 · 원항마을 · 당포항</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%86%B5%EC%98%81%20354%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">105번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>시외버스터미널 → 봉전마을입구</b> (51개 정류장) — 시외버스터미널 · 통영경찰서 · 한선2차아파트 · 한선3차아파트 · 죽림주공아파트 · 농업기술센터입구 · 한창그린파크 · 원문고개 · 새통영병원 · 한진로즈힐 · 하나은행 · 아울렛줌 · 무전새마을금고 · 북신시장 · 공설운동장 · 유영초등학교 · 토성고개 · 중앙시장 · 문화마당 · 서호시장 · 서호시장 · 만복아파트 · 윤이상기념관 · 충무교입구 · 진남초등학교 · 봉평오거리 · 봉평농협 · 통영고등학교 · 성원1차아파트 · 도봉새마을금고 · 통영리스타트플랫폼 · 발개삼거리 · 유람선터미널 · 통영전통공예관 · 남포초등학교 · 도남동 · 수륙마을입구 · 공설해수욕장 · 미래고개 등산로입구 · 담안마을입구 · 영운초등학교 · 일운마을 · 이운마을입구 · 미래사입구 · 남동해수산연구소 · 반송농원 · 신봉입구 · 신전삼거리 · 남촌마을 · 신봉종점 · 봉전마을입구</p>
+<p class="desc"><b>신봉종점 → 시외버스터미널</b> (48개 정류장) — 신봉종점 · 남촌마을 · 신전삼거리 · 신봉입구 · 반송농원 · 남동해수산연구소 · 미래사입구 · 영운리 · 이운마을 · 영운리 · 일운마을 · 영운초등학교 · 동원리조트 · 미래고개 등산로입구 · 공설해수욕장 · 수륙마을입구 · 도남동종점 · 남포초등학교 · 유람선터미널 · 발개삼거리 · 통영리스타트플랫폼 · 도봉새마을금고 · 성원1차아파트 · 통영고등학교 · 봉평오거리 · 진남초등학교 · 두룡초등학교후문 · 두룡초등학교 · 신한토탈 아파트 · 서호시장 · 문화마당 · 중앙시장 · 토성고개 · 유영초등학교 · 북신오거리 · 북신시장 · 통영축협 · 수아지오 · 디지털프라자 · 한진로즈힐 · 새통영병원 · 원문마을 · 농업기술센터입구 · 더팰리스6차 · 한선1차아파트 · 푸르지오1차아파트 · 통영경찰서 · 시외버스터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%86%B5%EC%98%81%20105%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">610번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>서호시장 → 시외버스터미널</b> (23개 정류장) — 서호시장 · 문화마당 · 중앙시장 · 남망산공원입구 · 삼성타워 · 청마문학관입구 · 대우협동빌라 · 만복제일맨션 · 북문탕 · 북신오거리 · 북신시장 · 통영축협 · 수아지오 · 디지털프라자 · 한진로즈힐 · 새통영병원 · 원문마을 · 농업기술센터입구 · 더팰리스6차 · 한선1차아파트 · 푸르지오1차아파트 · 통영경찰서 · 시외버스터미널</p>
+<p class="desc"><b>시외버스터미널 → 서호시장</b> (24개 정류장) — 시외버스터미널 · 통영경찰서 · 한선2차아파트 · 한선3차아파트 · 죽림주공아파트 · 농업기술센터입구 · 한창그린파크 · 원문고개 · 새통영병원 · 한진로즈힐 · 하나은행 · 아울렛줌 · 무전새마을금고 · 북신시장 · 북문탕 · 만복제일맨션 · 대우협동빌라 · 변전소 · 정량새마을금고 · 삼성타워 · 남망산공원입구 · 중앙시장 · 문화마당 · 서호시장</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%86%B5%EC%98%81%20610%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">341번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>미수광바위종점 → 시외버스터미널</b> (33개 정류장) — 미수광바위종점 · 미수휴먼시아 · 사량도여객선터미널 · 미수주공아파트 · 신우아파트 · 현대아파트 · 미수동주민센터 · 미수해안로 · 대영유토피아 · 종우아파트 · 봉평오거리 · 진남초등학교 · 두룡초등학교후문 · 두룡초등학교 · 신한토탈 아파트 · 서호시장 · 문화마당 · 중앙시장 · 토성고개 · 유영초등학교 · 북신오거리 · 북신시장 · 통영고려병원 · 디지털프라자 · 한진로즈힐 · 새통영병원 · 원문마을 · 농업기술센터입구 · 더팰리스6차 · 한선1차아파트 · 푸르지오1차아파트 · 통영경찰서 · 시외버스터미널</p>
+<p class="desc"><b>시외버스터미널 → 미수광바위종점</b> (32개 정류장) — 시외버스터미널 · 통영경찰서 · 한선2차아파트 · 한선3차아파트 · 죽림주공아파트 · 농업기술센터입구 · 한창그린파크 · 원문고개 · 새통영병원 · 한진로즈힐 · 하나은행 · 청솔약국 · 북신시장 · 공설운동장 · 유영초등학교 · 토성고개 · 중앙시장 · 문화마당 · 서호시장 · 서호시장 · 만복아파트 · 윤이상기념관 · 충무교입구 · 충무교 · 미수해안로 · 미수동주민센터 · 현대아파트 · 신우아파트 · 미수주공아파트 · 사량도여객선터미널 · 미수휴먼시아 · 미수광바위종점</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%86%B5%EC%98%81%20341%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">640번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>서호시장 → 시외버스터미널</b> (21개 정류장) — 서호시장 · 문화마당 · 중앙시장 · 토성고개 · 유영초등학교 · 북신오거리 · 북신시장 · 통영고려병원 · 디지털프라자 · 한진로즈힐 · 새통영병원 · 원문마을 · 농업기술센터입구 · 더팰리스6차 · 제석초등학교 · 국민연금공단 · 통영시립충무도서관 · 통영고용센터 · 내죽도수변공원 · 더팰리스5차 · 시외버스터미널</p>
+<p class="desc"><b>시외버스터미널 → 서호시장</b> (23개 정류장) — 시외버스터미널 · 더팰리스5차 · 내죽도수변공원 · 통영고용센터 · 통영시립충무도서관 · 국민연금공단 · 제석초등학교 · 죽림주공아파트 · 농업기술센터입구 · 한창그린파크 · 원문고개 · 새통영병원 · 한진로즈힐 · 하나은행 · 청솔약국 · 북신시장 · 공설운동장 · 유영초등학교 · 토성고개 · 중앙시장 · 문화마당 · 서호시장 · 서호시장</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%86%B5%EC%98%81%20640%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">601번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>서호시장 → 시외버스터미널</b> (17개 정류장) — 서호시장 · 서호시장 · 서피랑 · 산복도로 · 충무고등학교 · KT&amp;G · 통영고려병원 · 디지털프라자 · 한진로즈힐 · 새통영병원 · 원문마을 · 농업기술센터입구 · 더팰리스6차 · 한선1차아파트 · 푸르지오1차아파트 · 통영경찰서 · 시외버스터미널</p>
+<p class="desc"><b>시외버스터미널 → 서호시장</b> (18개 정류장) — 시외버스터미널 · 통영경찰서 · 한선2차아파트 · 한선3차아파트 · 죽림주공아파트 · 농업기술센터입구 · 한창그린파크 · 원문고개 · 새통영병원 · 한진로즈힐 · 하나은행 · 청솔약국 · KT&amp;G · 충무고등학교 · 산복도로 · 충렬사 · 서피랑 · 서호시장</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%86%B5%EC%98%81%20601%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">281번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>시외버스터미널 → 용화사</b> (30개 정류장) — 시외버스터미널 · 통영경찰서 · 주영팰리스 · 죽림마을 · 향교마을 · 농업기술센터입구 · 코아루아파트 · 동원 · 새통영병원 · 한진로즈힐 · 하나은행 · 청솔약국 · 북신시장 · 공설운동장 · 유영초등학교 · 토성고개 · 중앙시장 · 문화마당 · 서호시장 · 서호시장 · 만복아파트 · 윤이상기념관 · 충무교입구 · 진남초등학교 · 봉평오거리 · 통영중학교 · 용화사거리 · 천우아파트 · 봉평주공아파트 · 용화사</p>
+<p class="desc"><b>용화사 → 시외버스터미널</b> (30개 정류장) — 용화사 · 봉평주공아파트 · 천우아파트 · 용화사거리 · 통영중학교 · 봉평오거리 · 진남초등학교 · 두룡초등학교후문 · 두룡초등학교 · 신한토탈 아파트 · 서호시장 · 문화마당 · 중앙시장 · 토성고개 · 유영초등학교 · 북신오거리 · 북신시장 · 통영고려병원 · 말구리 · 원문고개 · 원문마을 · 동원중고등학교 · 코아루아파트 · 농업기술센터입구 · 향교마을입구 · 죽림마을입구 · 주영팰리스3차앞 · 한국전력 · 통영경찰서 · 시외버스터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%86%B5%EC%98%81%20281%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">381번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>시외버스터미널 → 산양스포츠파크</b> (43개 정류장) — 시외버스터미널 · 통영경찰서 · 한선2차아파트 · 한선3차아파트 · 죽림주공아파트 · 농업기술센터입구 · 코아루아파트 · 동원 · 새통영병원 · 한진로즈힐 · 하나은행 · 청솔약국 · 북신시장 · 공설운동장 · 유영초등학교 · 토성고개 · 중앙시장 · 문화마당 · 서호시장 · 서호시장 · 만복아파트 · 윤이상기념관 · 충무교입구 · 충무교 · 미수해안로 · 미수동주민센터 · 현대아파트 · 경남아파트 · 대우상가아파트 · 유성타워앞 · 미수휴먼시아 · 세포고개 · 세포마을 · 철둑입구 · 새길입구 · 새길입구 · 남전마을입구 · 산양읍사무소 · 산양삼거리 · 산양초등학교 · 산양중학교 · 산양우체국 · 산양스포츠파크</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%86%B5%EC%98%81%20381%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">181번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>도남동종점 → 시외버스터미널</b> (34개 정류장) — 도남동종점 · 남포초등학교 · 유람선터미널 · 발개대로 · 케이블카하부역사 · 루지 · 도남주공아파트 · 한려초등학교 · 성원1차아파트 · 통영고등학교 · 봉평오거리 · 진남초등학교 · 두룡초등학교후문 · 두룡초등학교 · 신한토탈 아파트 · 서호시장 · 문화마당 · 중앙시장 · 토성고개 · 유영초등학교 · 북신오거리 · 북신시장 · 통영고려병원 · 말구리 · 원문고개 · 원문마을 · 동원중고등학교 · 코아루아파트 · 농업기술센터입구 · 더팰리스6차 · 한선1차아파트 · 푸르지오1차아파트 · 통영경찰서 · 시외버스터미널</p>
+<p class="desc"><b>시외버스터미널 → 도남동</b> (37개 정류장) — 시외버스터미널 · 통영경찰서 · 한선2차아파트 · 한선3차아파트 · 죽림주공아파트 · 농업기술센터입구 · 코아루아파트 · 동원 · 새통영병원 · 한진로즈힐 · 하나은행 · 청솔약국 · 북신시장 · 공설운동장 · 유영초등학교 · 토성고개 · 중앙시장 · 문화마당 · 서호시장 · 서호시장 · 만복아파트 · 윤이상기념관 · 충무교입구 · 진남초등학교 · 봉평오거리 · 봉평농협 · 통영고등학교 · 성원1차아파트 · 한려초등학교 · 도남사회복지관 · 루지 · 케이블카하부역사 · 발개대로 · 유람선터미널 · 통영전통공예관 · 남포초등학교 · 도남동</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%86%B5%EC%98%81%20181%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">428번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>해양대종점 → 시외버스터미널</b> (37개 정류장) — 해양대종점 · 해성아파트 · 인평초등학교 · 인평주공아파트 · 충무중학교 · 한실아파트 · 도천동주민센터 · 경상국립대학교해양과학대학 · 통영대교밑 · 당동노인정 · 해저터널 · 영생아파트 · 통영농협 · 서호시장 · 문화마당 · 중앙시장 · 남망산공원입구 · 삼성타워 · 청마문학관입구 · 대우협동빌라 · 만복제일맨션 · 북문탕 · 북신오거리 · 북신시장 · 통영고려병원 · 말구리 · 원문고개 · 원문마을 · 동원중고등학교 · 코아루아파트 · 농업기술센터입구 · 향교마을입구 · 죽림마을입구 · 주영팰리스3차앞 · 한국전력 · 통영경찰서 · 시외버스터미널</p>
+<p class="desc"><b>시외버스터미널 → 해양대종점</b> (37개 정류장) — 시외버스터미널 · 통영경찰서 · 주영팰리스 · 죽림마을 · 향교마을 · 농업기술센터입구 · 코아루아파트 · 동원 · 새통영병원 · 한진로즈힐 · 하나은행 · 청솔약국 · 북신시장 · 북문탕 · 만복제일맨션 · 대우협동빌라 · 변전소 · 정량새마을금고 · 삼성타워 · 남망산공원입구 · 중앙시장 · 문화마당 · 서호시장 · 서호시장 · 통영농협 · 영생아파트 · 해저터널 · 당동노인정 · 통영대교밑 · 경상국립대학교해양과학대학 · 도천동주민센터 · 한실아파트 · 충무중학교 · 충무여자중학교 · 인평초등학교 · 해성아파트 · 해양대종점</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%86%B5%EC%98%81%20428%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">581번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>금평 → 시외버스터미널</b> (50개 정류장) — 금평 · 금평중촌마을 · 산양스포츠파크 · 산양스포츠파크 · 산양우체국 · 남전마을회관 · 산양중학교 · 산양초등학교 · 산양삼거리 · 산양읍사무소 · 남전마을입구 · 새길입구 · 세포마을 · 철둑입구 · 세포마을 · 세포고개 · 미수휴먼시아 · 미수교회 · 대우상가아파트 · 경남아파트 · 현대아파트 · 미수동주민센터 · 미수해안로 · 대영유토피아 · 종우아파트 · 봉평오거리 · 진남초등학교 · 두룡초등학교후문 · 두룡초등학교 · 신한토탈 아파트 · 서호시장 · 문화마당 · 중앙시장 · 토성고개 · 유영초등학교 · 북신오거리 · 북신시장 · 통영고려병원 · 말구리 · 원문고개 · 원문마을 · 동원중고등학교 · 코아루아파트 · 농업기술센터입구 · 향교마을입구 · 죽림마을입구 · 주영팰리스3차앞 · 한국전력 · 통영경찰서 · 시외버스터미널</p>
+<p class="desc"><b>시외버스터미널 → 금평</b> (48개 정류장) — 시외버스터미널 · 통영경찰서 · 주영팰리스 · 죽림마을 · 향교마을 · 농업기술센터입구 · 코아루아파트 · 동원 · 새통영병원 · 한진로즈힐 · 하나은행 · 청솔약국 · 북신시장 · 공설운동장 · 유영초등학교 · 토성고개 · 중앙시장 · 문화마당 · 서호시장 · 서호시장 · 만복아파트 · 윤이상기념관 · 충무교입구 · 진남초등학교 · 봉평오거리 · 운하맨션 · 대영유토피아 · 미수해안로 · 미수동주민센터 · 현대아파트 · 경남아파트 · 대우상가아파트 · 유성타워앞 · 미수휴먼시아 · 세포고개 · 세포마을 · 철둑입구 · 새길입구 · 새길입구 · 남전마을입구 · 산양읍사무소 · 산양삼거리 · 산양초등학교 · 산양중학교 · 산양우체국 · 산양스포츠파크 · 금평중촌마을 · 금평</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%86%B5%EC%98%81%20581%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">481번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>시외버스터미널 → 인평종점</b> (36개 정류장) — 시외버스터미널 · 통영경찰서 · 한선2차아파트 · 한선3차아파트 · 죽림주공아파트 · 농업기술센터입구 · 코아루아파트 · 동원 · 새통영병원 · 한진로즈힐 · 하나은행 · 청솔약국 · 북신시장 · 공설운동장 · 유영초등학교 · 토성고개 · 중앙시장 · 문화마당 · 서호시장 · 서호시장 · 통영농협 · 영생아파트 · 해저터널 · 당동노인정 · 통영대교밑 · 경상국립대학교해양과학대학 · 도천동주민센터 · 한실아파트 · 충무중학교 · 충무여자중학교 · 인평초등학교 · 해성아파트 · 해양대종점 · 천대마을입구 · 민양마을 · 인평종점</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%86%B5%EC%98%81%20481%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">184번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>도남동종점 → 시외버스터미널</b> (32개 정류장) — 도남동종점 · 남포초등학교 · 유람선터미널 · 발개삼거리 · 통영리스타트플랫폼 · 도봉새마을금고 · 성원1차아파트 · 통영고등학교 · 봉평오거리 · 진남초등학교 · 두룡초등학교후문 · 두룡초등학교 · 신한토탈 아파트 · 서호시장 · 문화마당 · 중앙시장 · 토성고개 · 유영초등학교 · 북신오거리 · 북신시장 · 통영고려병원 · 말구리 · 원문고개 · 원문마을 · 동원중고등학교 · 코아루아파트 · 농업기술센터입구 · 더팰리스6차 · 한선1차아파트 · 푸르지오1차아파트 · 통영경찰서 · 시외버스터미널</p>
+<p class="desc"><b>시외버스터미널 → 도남동</b> (35개 정류장) — 시외버스터미널 · 통영경찰서 · 한선2차아파트 · 한선3차아파트 · 죽림주공아파트 · 농업기술센터입구 · 코아루아파트 · 동원 · 새통영병원 · 한진로즈힐 · 하나은행 · 청솔약국 · 북신시장 · 공설운동장 · 유영초등학교 · 토성고개 · 중앙시장 · 문화마당 · 서호시장 · 서호시장 · 만복아파트 · 윤이상기념관 · 충무교입구 · 진남초등학교 · 봉평오거리 · 봉평농협 · 통영고등학교 · 성원1차아파트 · 도봉새마을금고 · 통영리스타트플랫폼 · 발개삼거리 · 유람선터미널 · 통영전통공예관 · 남포초등학교 · 도남동</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%86%B5%EC%98%81%20184%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">128번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>시외버스터미널 → 도남동</b> (39개 정류장) — 시외버스터미널 · 통영경찰서 · 주영팰리스 · 죽림마을 · 향교마을 · 농업기술센터입구 · 코아루아파트 · 동원 · 새통영병원 · 한진로즈힐 · 하나은행 · 청솔약국 · 북신시장 · 북문탕 · 만복제일맨션 · 대우협동빌라 · 변전소 · 정량새마을금고 · 삼성타워 · 남망산공원입구 · 중앙시장 · 문화마당 · 서호시장 · 서호시장 · 만복아파트 · 윤이상기념관 · 충무교입구 · 진남초등학교 · 봉평오거리 · 봉평농협 · 통영고등학교 · 성원1차아파트 · 도봉새마을금고 · 통영리스타트플랫폼 · 발개삼거리 · 유람선터미널 · 통영전통공예관 · 남포초등학교 · 도남동</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%86%B5%EC%98%81%20128%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">312번 <span class="meta">좌석버스</span></p>
+<p class="desc"><b>무전종점 → 산양스포츠파크</b> (37개 정류장) — 무전종점 · 무전새마을금고 · 북신시장 · 북문탕 · 만복제일맨션 · 대우협동빌라 · 변전소 · 정량새마을금고 · 삼성타워 · 남망산공원입구 · 중앙시장 · 문화마당 · 서호시장 · 서호시장 · 만복아파트 · 윤이상기념관 · 충무교입구 · 충무교 · 미수해안로 · 미수동주민센터 · 현대아파트 · 경남아파트 · 대우상가아파트 · 유성타워앞 · 미수휴먼시아 · 세포고개 · 세포마을 · 철둑입구 · 새길입구 · 새길입구 · 남전마을입구 · 산양읍사무소 · 산양삼거리 · 산양초등학교 · 산양중학교 · 산양우체국 · 산양스포츠파크</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%86%B5%EC%98%81%20312%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">411번 <span class="meta">좌석버스</span></p>
+<p class="desc"><b>인평종점 → 시외버스터미널</b> (41개 정류장) — 인평종점 · 민양마을 · 민양마을 · 천대마을입구 · 해양대종점 · 해성아파트 · 인평초등학교 · 인평주공아파트 · 충무중학교 · 한실아파트 · 도천동주민센터 · 경상국립대학교해양과학대학 · 통영대교밑 · 당동노인정 · 해저터널 · 영생아파트 · 통영농협 · 서호시장 · 문화마당 · 중앙시장 · 남망산공원입구 · 삼성타워 · 청마문학관입구 · 대우협동빌라 · 만복제일맨션 · 북문탕 · 북신오거리 · 북신시장 · 통영축협 · 수아지오 · 디지털프라자 · 한진로즈힐 · 새통영병원 · 원문마을 · 농업기술센터입구 · 향교마을입구 · 죽림마을입구 · 주영팰리스3차앞 · 한국전력 · 통영경찰서 · 시외버스터미널</p>
+<p class="desc"><b>시외버스터미널 → 인평종점</b> (41개 정류장) — 시외버스터미널 · 통영경찰서 · 주영팰리스 · 죽림마을 · 향교마을 · 농업기술센터입구 · 한창그린파크 · 원문고개 · 새통영병원 · 한진로즈힐 · 하나은행 · 아울렛줌 · 무전새마을금고 · 북신시장 · 북문탕 · 만복제일맨션 · 대우협동빌라 · 변전소 · 정량새마을금고 · 삼성타워 · 남망산공원입구 · 중앙시장 · 문화마당 · 서호시장 · 서호시장 · 통영농협 · 영생아파트 · 해저터널 · 당동노인정 · 통영대교밑 · 경상국립대학교해양과학대학 · 도천동주민센터 · 한실아파트 · 충무중학교 · 충무여자중학교 · 인평초등학교 · 해성아파트 · 해양대종점 · 천대마을입구 · 민양마을 · 인평종점</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%86%B5%EC%98%81%20411%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">541번 <span class="meta">좌석버스</span></p>
+<p class="desc"><b>풍화리해란 → 시외버스터미널</b> (49개 정류장) — 풍화리해란 · 사발개마을 · 해란마을사발개 · 다시몰마을 · 다시몰마을 · 향촌삼거리 · 향촌마을 · 향촌마을입구 · 경포마을 · 양화마을 · 소양마을 · 벌포마을 · 철둑입구 · 세포마을 · 세포고개 · 미수휴먼시아 · 미수교회 · 대우상가아파트 · 경남아파트 · 현대아파트 · 미수동주민센터 · 미수해안로 · 대영유토피아 · 종우아파트 · 봉평오거리 · 진남초등학교 · 두룡초등학교후문 · 두룡초등학교 · 신한토탈 아파트 · 서호시장 · 문화마당 · 중앙시장 · 토성고개 · 유영초등학교 · 북신오거리 · 북신시장 · 통영축협 · 수아지오 · 디지털프라자 · 한진로즈힐 · 새통영병원 · 원문마을 · 농업기술센터입구 · 향교마을입구 · 죽림마을입구 · 주영팰리스3차앞 · 한국전력 · 통영경찰서 · 시외버스터미널</p>
+<p class="desc"><b>시외버스터미널 → 풍화리해란</b> (60개 정류장) — 시외버스터미널 · 통영경찰서 · 주영팰리스 · 죽림마을 · 향교마을 · 농업기술센터입구 · 한창그린파크 · 원문고개 · 새통영병원 · 한진로즈힐 · 하나은행 · 아울렛줌 · 무전새마을금고 · 북신시장 · 공설운동장 · 유영초등학교 · 토성고개 · 중앙시장 · 문화마당 · 서호시장 · 서호시장 · 만복아파트 · 윤이상기념관 · 충무교입구 · 충무교 · 미수해안로 · 미수동주민센터 · 현대아파트 · 경남아파트 · 대우상가아파트 · 유성타워앞 · 미수휴먼시아 · 세포고개 · 세포마을 · 철둑입구 · 새길입구 · 궁항마을입구 · 궁항마을 · 다랑골 · 장촌마을 · 장촌마을회관 · 장월마을 · 남촌마을 · 남촌마을 · 풍화초등학교 · 모상마을 · 상장마을 · 상장마을 · 수월입구 · 수월마을 · 수월마을회관 · 묏골 · 묏골마을 · 수산자원연구소 · 명지고개 · 명지마을 · 함박마을입구 · 해란마을 · 덕진수산 · 풍화리해란</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%86%B5%EC%98%81%20541%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">630번 <span class="meta">좌석버스</span></p>
+<p class="desc"><b>서호시장 → 우포마을</b> (23개 정류장) — 서호시장 · 문화마당 · 중앙시장 · 토성고개 · 유영초등학교 · 북신오거리 · 북신시장 · 통영축협 · 수아지오 · 디지털프라자 · 한진로즈힐 · 무전수변공원 · 통영 수영장 · 소포마을입구 · 소포마을 · 대평소공원 · 대평마을 · 평림축구장 · 평림축구장입구 · 우포마을 · 삼광수산 · 우포마을 · 우포마을</p>
+<p class="desc"><b>우포마을 → 서호시장</b> (23개 정류장) — 우포마을 · 우포마을 · 삼광수산 · 우포마을 · 평림축구장입구 · 평림축구장 · 대평마을 · 대평소공원 · 소포마을 · 소포마을입구 · 통영 수영장 · 북신배수펌프장 · 한진로즈힐 · 하나은행 · 아울렛줌 · 무전새마을금고 · 북신시장 · 공설운동장 · 유영초등학교 · 토성고개 · 중앙시장 · 문화마당 · 서호시장</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%86%B5%EC%98%81%20630%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">758번 <span class="meta">좌석버스</span></p>
+<p class="desc"><b>거제대교종점 → 시외버스터미널</b> (32개 정류장) — 거제대교종점 · 신촌마을 · 충렬여중고 · 죽촌마을입구 · 죽촌마을 · 원평초등학교 · 적촌마을 · 원평마을 · 원평마을입구 · 삼화삼거리 · 오촌마을 · 동남전원맨션 · 미진이지비아2차 · 용남면사무소 · 청구아파트 · 미진이지비아 · 미늘고개 · 통영시청옆 · 무전골프장 · (구)무전동주민센터 · 통영시보건소 · 말구리 · 원문고개 · 원문마을 · 동원중고등학교 · 코아루아파트 · 농업기술센터입구 · 더팰리스6차 · 한선1차아파트 · 푸르지오1차아파트 · 통영경찰서 · 시외버스터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%86%B5%EC%98%81%20758%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">405번 <span class="meta">좌석버스</span></p>
+<p class="desc"><b>해양대종점 → 시외버스터미널</b> (27개 정류장) — 해양대종점 · 해성아파트 · 인평초등학교 · 인평주공아파트 · 충무중학교 · 한실아파트 · 도천동주민센터 · 경상국립대학교해양과학대학 · 통영대교밑 · 당동노인정 · 해저터널 · 영생아파트 · 통영농협 · 서호시장 · 문화마당 · 중앙시장 · 세병관 · 산복도로 · 충무고등학교 · 새통영병원 · 원문마을 · 농업기술센터입구 · 더팰리스6차 · 한선1차아파트 · 푸르지오1차아파트 · 통영경찰서 · 시외버스터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%86%B5%EC%98%81%20405%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">677번 <span class="meta">좌석버스</span></p>
+<p class="desc"><b>서호시장 → 원산종점</b> (38개 정류장) — 서호시장 · 문화마당 · 중앙시장 · 토성고개 · 유영초등학교 · 북신오거리 · 북신시장 · 통영축협 · 수아지오 · 디지털프라자 · 한진로즈힐 · 새통영병원 · 원문마을 · 농업기술센터입구 · 더팰리스6차 · 한선1차아파트 · 푸르지오1차아파트 · 통영경찰서 · 시외버스터미널 · 조암마을 · 신세계자동차학원 · 구허 · 구허마을 · 상노산 · 한퇴마을 · 백동전원빌라 · 덕치마을입구 · 덕치마을 · 지법마을 · 도산농협 · 도산면사무소 · 노전마을 · 원동마을 · 원동마을 · 사계마을 · 오산마을 · 평촌마을 · 원산종점</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%86%B5%EC%98%81%20677%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">440번 <span class="meta">좌석버스</span></p>
+<p class="desc"><b>해양대종점 → 신우희가로 기종점</b> (19개 정류장) — 해양대종점 · 해성아파트 · 인평초등학교 · 인평주공아파트 · 충무중학교 · 한실아파트 · 도천동주민센터 · 경상국립대학교해양과학대학 · 북신배수펌프장 · 새통영병원 · 원문마을 · 농업기술센터입구 · 더팰리스6차 · 한선1차아파트 · 푸르지오1차아파트 · 통영경찰서 · 시외버스터미널 · 조암마을 · 신우희가로 기종점</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%86%B5%EC%98%81%20440%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">661번 <span class="meta">좌석버스</span></p>
+<p class="desc"><b>서호시장 → 안정사</b> (41개 정류장) — 서호시장 · 문화마당 · 중앙시장 · 토성고개 · 유영초등학교 · 북신오거리 · 북신시장 · 통영축협 · 수아지오 · 디지털프라자 · 한진로즈힐 · 새통영병원 · 원문마을 · 농업기술센터입구 · 향교마을입구 · 죽림마을입구 · 주영팰리스3차앞 · 한국전력 · 통영경찰서 · 시외버스터미널 · 조암마을 · 신세계자동차학원 · 구허 · 광도농협 · 광도초등학교 · 노산 · 전두마을 · 대촌마을입구 · 수직마을 · 동성아스콘 · 적덕마을 · 입도마을 · 입도마을입구 · 범우개 · 예포마을 · 호암마을 · 주영안정빌라 · 성우오스타 · 성우오스타 · 안정마을 · 안정사</p>
+<p class="desc"><b>안정사 → 서호시장</b> (40개 정류장) — 안정사 · 안정마을 · 성우오스타 · 성우오스타 · 주영안정빌라 · 호암마을 · 예포마을 · 범우개 · 입도마을입구 · 입도마을 · 적덕마을 · 삼정레미콘 · 수직마을 · 대촌마을입구 · 전두마을 · 노산 · 광도초등학교 · 광도농협 · 구허 · 조암마을 · 시외버스터미널 · 통영경찰서 · 주영팰리스 · 죽림마을 · 향교마을 · 농업기술센터입구 · 한창그린파크 · 원문고개 · 새통영병원 · 한진로즈힐 · 하나은행 · 아울렛줌 · 무전새마을금고 · 북신시장 · 공설운동장 · 유영초등학교 · 토성고개 · 중앙시장 · 문화마당 · 서호시장</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%86%B5%EC%98%81%20661%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">965번 <span class="meta">좌석버스</span></p>
+<p class="desc"><b>고성당동 → 시외버스터미널</b> (30개 정류장) — 고성당동 · 당동 · 당동 · 용동마을 · 상원 · 마동마을 · 송곡 · 춘원마을입구 · 춘원마을 · 무량촌입구 · 임외마을 · 안정마을 · 성우오스타 · 주영안정빌라 · 호암마을 · 예포마을 · 범우개 · 입도마을입구 · 입도마을 · 적덕마을 · 삼정레미콘 · 수직마을 · 대촌마을입구 · 전두마을 · 노산 · 광도초등학교 · 광도농협 · 구허 · 조암마을 · 시외버스터미널</p>
+<p class="desc"><b>시외버스터미널 → 당동</b> (33개 정류장) — 시외버스터미널 · 조암마을 · 신세계자동차학원 · 구허 · 광도농협 · 광도초등학교 · 노산 · 전두마을 · 대촌마을입구 · 수직마을 · 동성아스콘 · 적덕마을 · 입도마을 · 입도마을입구 · 범우개 · 예포마을 · 호암마을 · 주영안정빌라 · 성우오스타 · 안정마을 · 안황스포츠센터 · 팔복주유소 · 임외사거리 · 무량촌입구 · 춘원마을 · 춘원마을입구 · 송곡마을 · 마동마을 · 상원 · 용동마을 · 당동 · 당동 · 당동</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%86%B5%EC%98%81%20965%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">906번 <span class="meta">좌석버스</span></p>
+<p class="desc"><b>내포 → 시외버스터미널</b> (32개 정류장) — 내포 · 적촌마을입구 · 적촌길 · 적촌승선장 · 밤개마을입구 · 죽촌마을 · 원평초등학교 · 적촌마을 · 원평마을 · 원평마을입구 · 삼화삼거리 · 오촌마을 · 동남전원맨션 · 미진이지비아2차 · 용남면사무소 · 청구아파트 · 미진이지비아 · 미늘고개 · 통영시청옆 · 무전골프장 · (구)무전동주민센터 · 통영시보건소 · 디지털프라자 · 한진로즈힐 · 새통영병원 · 원문마을 · 농업기술센터입구 · 더팰리스6차 · 한선1차아파트 · 푸르지오1차아파트 · 통영경찰서 · 시외버스터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%86%B5%EC%98%81%20906%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">940번 <span class="meta">좌석버스</span></p>
+<p class="desc"><b>도산면사무소 → 시외버스터미널</b> (12개 정류장) — 도산면사무소 · 도산농협 · 지법마을 · 덕치마을 · 덕치마을입구 · 한퇴마을 · 상노산 · 호반휴게소 · 구허마을 · 구허 · 조암마을 · 시외버스터미널</p>
+<p class="desc"><b>시외버스터미널 → 도산종점</b> (14개 정류장) — 시외버스터미널 · 조암마을 · 신세계자동차학원 · 구허 · 구허마을 · 상노산 · 한퇴마을 · 백동전원빌라 · 덕치마을입구 · 덕치마을 · 지법마을 · 도산농협 · 도산면사무소 · 도산종점</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%86%B5%EC%98%81%20940%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">953번 <span class="meta">좌석버스</span></p>
+<p class="desc"><b>성포 → 시외버스터미널</b> (36개 정류장) — 성포 · 사등면사무소 · 사근초등학교 · 지석마을 · 지석교 · 청곡마을 · 청포마을 · 오량마을 · 오량초등학교 · 신촌마을 · 충렬여중고 · 죽촌마을입구 · 원평마을입구 · 삼화삼거리 · 오촌마을 · 동남전원맨션 · 미진이지비아2차 · 용남면사무소 · 청구아파트 · 미진이지비아 · 미늘고개 · 통영시청옆 · 무전골프장 · (구)무전동주민센터 · 통영시보건소 · 디지털프라자 · 한진로즈힐 · 새통영병원 · 원문마을 · 농업기술센터입구 · 향교마을입구 · 죽림마을입구 · 주영팰리스3차앞 · 한국전력 · 통영경찰서 · 시외버스터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%86%B5%EC%98%81%20953%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">961번 <span class="meta">좌석버스</span></p>
+<p class="desc"><b>안정사 → 시외버스터미널</b> (21개 정류장) — 안정사 · 안정마을 · 성우오스타 · 성우오스타 · 주영안정빌라 · 호암마을 · 예포마을 · 범우개 · 입도마을입구 · 입도마을 · 적덕마을 · 삼정레미콘 · 수직마을 · 대촌마을입구 · 전두마을 · 노산 · 광도초등학교 · 광도농협 · 구허 · 조암마을 · 시외버스터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%86%B5%EC%98%81%20961%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">978번 <span class="meta">좌석버스</span></p>
+<p class="desc"><b>월평 → 시외버스터미널</b> (24개 정류장) — 월평 · 철성초등학교 · 고성자동차학원 · 곡용(입체교차로) · 거운 · 평촌창동마을 · 평촌마을 · 원산종점 · 도원초등학교 · 원동마을 · 노전마을 · 도산종점 · 도산면사무소 · 도산농협 · 지법마을 · 덕치마을 · 덕치마을입구 · 한퇴마을 · 상노산 · 호반휴게소 · 구허마을 · 구허 · 조암마을 · 시외버스터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%86%B5%EC%98%81%20978%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">963번 <span class="meta">좌석버스</span></p>
+<p class="desc"><b>황리임중 → 시외버스터미널</b> (24개 정류장) — 황리임중 · 성동조선 · 임내마을 · 임내삼거리 · 임외마을 · 안정마을 · 성우오스타 · 주영안정빌라 · 호암마을 · 예포마을 · 범우개 · 입도마을입구 · 입도마을 · 적덕마을 · 삼정레미콘 · 수직마을 · 대촌마을입구 · 전두마을 · 노산 · 광도초등학교 · 광도농협 · 구허 · 조암마을 · 시외버스터미널</p>
+<p class="desc"><b>시외버스터미널 → 황리임중</b> (27개 정류장) — 시외버스터미널 · 조암마을 · 신세계자동차학원 · 구허 · 광도농협 · 광도초등학교 · 노산 · 전두마을 · 대촌마을입구 · 수직마을 · 동성아스콘 · 적덕마을 · 입도마을 · 입도마을입구 · 범우개 · 예포마을 · 호암마을 · 주영안정빌라 · 성우오스타 · 안정마을 · 안황스포츠센터 · 팔복주유소 · 임외사거리 · 임내삼거리 · 임내마을 · 성동조선 · 황리임중</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%86%B5%EC%98%81%20963%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">930번 <span class="meta">좌석버스</span></p>
+<p class="desc"><b>우포마을 → 시외버스터미널</b> (20개 정류장) — 우포마을 · 우포마을 · 삼광수산 · 우포마을 · 평림축구장입구 · 평림축구장 · 대평마을 · 대평소공원 · 소포마을 · 소포마을입구 · 통영 수영장 · 북신배수펌프장 · 새통영병원 · 원문마을 · 농업기술센터입구 · 더팰리스6차 · 한선1차아파트 · 푸르지오1차아파트 · 통영경찰서 · 시외버스터미널</p>
+<p class="desc"><b>시외버스터미널 → 우포마을</b> (21개 정류장) — 시외버스터미널 · 통영경찰서 · 한선2차아파트 · 한선3차아파트 · 죽림주공아파트 · 농업기술센터입구 · 한창그린파크 · 원문고개 · 새통영병원 · 무전수변공원 · 통영 수영장 · 소포마을입구 · 소포마을 · 대평소공원 · 대평마을 · 평림축구장 · 평림축구장입구 · 우포마을 · 삼광수산 · 우포마을 · 우포마을</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%86%B5%EC%98%81%20930%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">973번 <span class="meta">좌석버스</span></p>
+<p class="desc"><b>저산 → 시외버스터미널</b> (27개 정류장) — 저산 · 네르하 · 수월마을 · 하얀펜션 · 수월마을 · 상양지마을입구 · 갈릴리교회 · 상양지마을 · 하양지마을 · 구촌마을 · 구촌마을 · 범골마을입구 · 범골마을 · 거북선관광 · 도산종점 · 도산면사무소 · 도산농협 · 지법마을 · 덕치마을 · 덕치마을입구 · 한퇴마을 · 상노산 · 호반휴게소 · 구허마을 · 구허 · 조암마을 · 시외버스터미널</p>
+<p class="desc"><b>시외버스터미널 → 저산</b> (26개 정류장) — 시외버스터미널 · 조암마을 · 신세계자동차학원 · 구허 · 구허마을 · 상노산 · 한퇴마을 · 백동전원빌라 · 덕치마을입구 · 덕치마을 · 지법마을 · 도산농협 · 도산면사무소 · 도산종점 · 거북선관광 · 범골마을 · 구촌마을 · 구촌마을 · 하양지마을 · 상양지마을 · 갈릴리교회 · 상양지마을입구 · 수월리 · 수월마을 · 네르하 · 저산</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%86%B5%EC%98%81%20973%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">954번 <span class="meta">좌석버스</span></p>
+<p class="desc"><b>구집마을 → 시외버스터미널</b> (13개 정류장) — 구집마을 · 구집마을입구 · 하늘바다 · 창포마을 · 창포 · 창포마을입구 · 손덕마을 · 더베이골프클럽 · 영신전원빌라 · 광도농협입구 · 구허 · 조암마을 · 시외버스터미널</p>
+<p class="desc"><b>시외버스터미널 → 구집</b> (13개 정류장) — 시외버스터미널 · 조암마을 · 신세계자동차학원 · 구허 · 광도농협 · 영신전원빌라 · 더베이골프클럽 · 손덕마을 · 창포마을입구 · 창포 · 창포마을 · 구집마을입구 · 구집</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%86%B5%EC%98%81%20954%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">955번 <span class="meta">좌석버스</span></p>
+<p class="desc"><b>대방포 → 시외버스터미널</b> (21개 정류장) — 대방포 · 양촌마을 · 양촌마을입구 · 음촌마을 · 음촌마을입구 · 연각사 · 신리마을 · 신리마을 입구 · 대안마을 · 대안마을 · 도토마리 · 세종어린이집 · 기호마을 · 원문마을 · 원문고개가스충전소 앞 · 농업기술센터입구 · 더팰리스6차 · 한선1차아파트 · 푸르지오1차아파트 · 통영경찰서 · 시외버스터미널</p>
+<p class="desc"><b>시외버스터미널 → 대방포</b> (22개 정류장) — 시외버스터미널 · 통영경찰서 · 한선2차아파트 · 한선3차아파트 · 죽림주공아파트 · 농업기술센터입구 · 한창그린파크 · 원문고개 · 원문마을 · 기호마을 · 기호마을입구 · 도토마리 · 대안마을 · 대안마을 · 신리마을 입구 · 신리마을 · 연각사 · 음촌마을입구 · 음촌마을 · 양촌마을입구 · 양촌마을 · 대방포</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%86%B5%EC%98%81%20955%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">964번 <span class="meta">좌석버스</span></p>
+<p class="desc"><b>무량촌 → 시외버스터미널</b> (23개 정류장) — 무량촌 · 무량마을 · 무량촌입구 · 임외마을 · 안정마을 · 성우오스타 · 주영안정빌라 · 호암마을 · 예포마을 · 범우개 · 입도마을입구 · 입도마을 · 적덕마을 · 삼정레미콘 · 수직마을 · 대촌마을입구 · 전두마을 · 노산 · 광도초등학교 · 광도농협 · 구허 · 조암마을 · 시외버스터미널</p>
+<p class="desc"><b>시외버스터미널 → 무량촌</b> (26개 정류장) — 시외버스터미널 · 조암마을 · 신세계자동차학원 · 구허 · 광도농협 · 광도초등학교 · 노산 · 전두마을 · 대촌마을입구 · 수직마을 · 동성아스콘 · 적덕마을 · 입도마을 · 입도마을입구 · 범우개 · 예포마을 · 호암마을 · 주영안정빌라 · 성우오스타 · 안정마을 · 안황스포츠센터 · 팔복주유소 · 임외사거리 · 무량촌입구 · 무량마을 · 무량촌</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%86%B5%EC%98%81%20964%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">971번 <span class="meta">좌석버스</span></p>
+<p class="desc"><b>분지포 → 시외버스터미널</b> (24개 정류장) — 분지포 · 만성수산 · 낭계마을 · 낭계마을 · 낭계마을입구 · 서해수산 · 송계마을 · 동래마을 · 법송5길 · 법송3길 · 법송1길 · 좌진마을 · 죽전마을 · 용호마을입구 · 용호마을 · 마구촌마을 · 애조마을 · 농업기술센터입구 · 향교마을입구 · 죽림마을입구 · 주영팰리스3차앞 · 한국전력 · 통영경찰서 · 시외버스터미널</p>
+<p class="desc"><b>시외버스터미널 → 분지포</b> (25개 정류장) — 시외버스터미널 · 통영경찰서 · 주영팰리스 · 죽림마을 · 향교마을 · 농업기술센터입구 · 한창그린파크 · 원문고개 · 원문마을 · 애조마을 · 마구촌입구 · 마구촌마을 · 용호마을 · 용호마을입구 · 죽전마을 · 좌진마을 · 법송1길 · 법송4길 · 법송6길 · 동래마을 · 송계마을 · 낭계마을입구 · 낭계마을 · 낭계마을 · 분지포</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%86%B5%EC%98%81%20971%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">976번 <span class="meta">좌석버스</span></p>
+<p class="desc"><b>골안마을 → 시외버스터미널</b> (19개 정류장) — 골안마을 · 도선마을 · 원산종점 · 도원초등학교 · 원동마을 · 노전마을 · 도산종점 · 도산면사무소 · 도산농협 · 지법마을 · 덕치마을 · 덕치마을입구 · 한퇴마을 · 상노산 · 호반휴게소 · 구허마을 · 구허 · 조암마을 · 시외버스터미널</p>
+<p class="desc"><b>시외버스터미널 → 골안마을</b> (20개 정류장) — 시외버스터미널 · 조암마을 · 신세계자동차학원 · 구허 · 구허마을 · 상노산 · 한퇴마을 · 백동전원빌라 · 덕치마을입구 · 덕치마을 · 지법마을 · 도산농협 · 도산면사무소 · 노전마을 · 원동마을 · 원동마을 · 오산마을 · 평촌마을 · 도선마을 · 골안마을</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%86%B5%EC%98%81%20976%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">51번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>충렬사 → 충렬사</b> (69개 정류장) — 충렬사 · 서피랑 · 서호시장 · 서호시장 · 만복아파트 · 윤이상기념관 · 충무교입구 · 진남초등학교 · 봉평오거리 · 통영중학교 · 용화사거리 · 천우아파트 · 봉평주공아파트 · 용화사 · 봉평주공아파트 · 천우아파트 · 용화사거리 · 전혁림미술관 · 도봉새마을금고 · 통영리스타트플랫폼 · 발개삼거리 · 유람선터미널 · 통영전통공예관 · 남포초등학교 · 도남동 · 수륙마을입구 · 공설해수욕장 · 미래고개 등산로입구 · 담안마을입구 · 영운초등학교 · 일운마을 · 이운마을입구 · 미래사입구 · 남동해수산연구소 · 반송농원 · 신봉입구 · 양촌마을 · 중촌마을 · 상촌아랫마을 · 상촌마을 · 박경리기념관 · 산양스포츠파크 · 산양우체국 · 산양중학교 · 산양초등학교 · 산양삼거리 · 산양읍사무소 · 남전마을입구 · 새길입구 · 세포마을 · 철둑입구 · 세포마을 · 세포고개 · 미수휴먼시아 · 미수교회 · 대우상가아파트 · 경남아파트 · 현대아파트 · 미수동주민센터 · 미수해안로 · 대영유토피아 · 종우아파트 · 봉평오거리 · 진남초등학교 · 두룡초등학교 · 신한토탈 아파트 · 서호시장 · 서피랑 · 충렬사</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%86%B5%EC%98%81%2051%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">52번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>충렬사 → 충렬사</b> (62개 정류장) — 충렬사 · 서피랑 · 서호시장 · 서호시장 · 만복아파트 · 윤이상기념관 · 충무교입구 · 진남초등학교 · 봉평오거리 · 운하맨션 · 대영유토피아 · 미수해안로 · 미수동주민센터 · 현대아파트 · 경남아파트 · 대우상가아파트 · 유성타워앞 · 미수휴먼시아 · 세포고개 · 세포마을 · 철둑입구 · 새길입구 · 새길입구 · 남전마을입구 · 산양읍사무소 · 산양삼거리 · 산양초등학교 · 산양중학교 · 산양우체국 · 산양스포츠파크 · 박경리기념관 · 상촌마을 · 상촌아랫마을 · 중촌마을 · 양촌마을 · 신봉입구 · 반송농원 · 남동해수산연구소 · 미래사입구 · 일운마을 · 영운초등학교 · 동원리조트 · 미래고개 등산로입구 · 공설해수욕장 · 수륙마을입구 · 도남동종점 · 남포초등학교 · 유람선터미널 · 발개대로 · 케이블카하부역사 · 루지 · 도남주공아파트 · 한려초등학교 · 성원1차아파트 · 통영고등학교 · 봉평오거리 · 진남초등학교 · 두룡초등학교 · 신한토탈 아파트 · 서호시장 · 서피랑 · 충렬사</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%86%B5%EC%98%81%2052%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">53번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>충렬사 → 충렬사</b> (79개 정류장) — 충렬사 · 서피랑 · 서호시장 · 서호시장 · 만복아파트 · 윤이상기념관 · 충무교입구 · 진남초등학교 · 봉평오거리 · 봉평농협 · 통영고등학교 · 성원1차아파트 · 한려초등학교 · 도남사회복지관 · 루지 · 케이블카하부역사 · 발개대로 · 유람선터미널 · 통영전통공예관 · 남포초등학교 · 도남동 · 수륙마을입구 · 공설해수욕장 · 미래고개 등산로입구 · 담안마을입구 · 영운초등학교 · 일운마을 · 영운리 · 이운마을입구 · 미래사입구 · 남동해수산연구소 · 반송농원 · 신봉입구 · 신전삼거리 · 남촌마을 · 신봉종점 · 봉전마을입구 · 봉전마을회관 · 봉전마을 · 봉전마을고개 · 봉전마을 · 새바지고개 · 물개마을 · 물개마을입구 · 척포 · 달아마을 · 달아공원 · 연명마을입구 · 연명마을윗길 · 중화마을회관 · 중화마을 · 당포항 · 원항고개 · 삼덕사입구 · 산양삼거리 · 산양읍사무소 · 남전마을입구 · 새길입구 · 세포마을 · 철둑입구 · 세포마을 · 세포고개 · 미수휴먼시아 · 미수교회 · 대우상가아파트 · 경남아파트 · 현대아파트 · 미수동주민센터 · 미수해안로 · 대영유토피아 · 종우아파트 · 봉평오거리 · 진남초등학교 · 두룡초등학교후문 · 두룡초등학교 · 신한토탈 아파트 · 서호시장 · 서피랑 · 충렬사</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%86%B5%EC%98%81%2053%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">54번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>충렬사 → 충렬사</b> (76개 정류장) — 충렬사 · 서피랑 · 서호시장 · 서호시장 · 만복아파트 · 윤이상기념관 · 충무교입구 · 진남초등학교 · 봉평오거리 · 운하맨션 · 대영유토피아 · 미수해안로 · 미수동주민센터 · 현대아파트 · 경남아파트 · 대우상가아파트 · 유성타워앞 · 미수휴먼시아 · 세포고개 · 세포마을 · 철둑입구 · 새길입구 · 새길입구 · 남전마을입구 · 산양읍사무소 · 산양삼거리 · 삼덕사입구 · 원항마을 · 당포항 · 중화마을고개 · 중화마을 · 중화마을회관 · 생태탐방원 · 연명마을윗길 · 연명마을입구 · 달아공원 · 달아마을 · 척포 · 물개마을 · 물개마을 · 새바지고개 · 봉전마을 · 봉전마을고개 · 봉전상촌길 · 화양초등학교 · 신봉종점 · 남촌마을 · 신전삼거리 · 신봉입구 · 반송농원 · 남동해수산연구소 · 미래사입구 · 영운리 · 일운마을 · 영운초등학교 · 동원리조트 · 미래고개 등산로입구 · 공설해수욕장 · 수륙마을입구 · 도남동종점 · 남포초등학교 · 유람선터미널 · 발개대로 · 케이블카하부역사 · 루지 · 도남주공아파트 · 한려초등학교 · 성원1차아파트 · 통영고등학교 · 봉평오거리 · 진남초등학교 · 두룡초등학교 · 신한토탈 아파트 · 서호시장 · 서피랑 · 충렬사</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%86%B5%EC%98%81%2054%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">55번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>충렬사 → 충렬사</b> (80개 정류장) — 충렬사 · 서피랑 · 서호시장 · 서호시장 · 만복아파트 · 윤이상기념관 · 충무교입구 · 진남초등학교 · 봉평오거리 · 봉평농협 · 통영고등학교 · 성원1차아파트 · 한려초등학교 · 도남사회복지관 · 루지 · 케이블카하부역사 · 발개대로 · 유람선터미널 · 통영전통공예관 · 남포초등학교 · 도남동 · 수륙마을입구 · 수륙마을 · 공설해수욕장 · 미래고개 등산로입구 · 담안마을입구 · 영운초등학교 · 일운마을 · 이운마을입구 · 미래사입구 · 남동해수산연구소 · 반송농원 · 신봉입구 · 신전삼거리 · 남촌마을 · 신봉종점 · 봉전마을입구 · 답하마을 · 봉전마을회관 · 봉전마을 · 봉전마을고개 · 봉전마을 · 새바지고개 · 물개마을 · 물개마을입구 · 척포 · 달아마을 · 달아공원 · 연명마을입구 · 연명마을윗길 · 한려해상생태탐방원 · 중화마을회관 · 중화마을 · 당포항 · 원항고개 · 삼덕사입구 · 산양삼거리 · 산양읍사무소 · 남전마을입구 · 새길입구 · 세포마을 · 철둑입구 · 세포마을 · 세포고개 · 미수휴먼시아 · 미수교회 · 대우상가아파트 · 경남아파트 · 현대아파트 · 미수동주민센터 · 미수해안로 · 대영유토피아 · 종우아파트 · 봉평오거리 · 진남초등학교 · 두룡초등학교 · 신한토탈 아파트 · 서호시장 · 서피랑 · 충렬사</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%86%B5%EC%98%81%2055%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">56번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>충렬사 → 충렬사</b> (77개 정류장) — 충렬사 · 서피랑 · 서호시장 · 서호시장 · 만복아파트 · 윤이상기념관 · 충무교입구 · 진남초등학교 · 봉평오거리 · 운하맨션 · 대영유토피아 · 미수해안로 · 미수동주민센터 · 현대아파트 · 경남아파트 · 대우상가아파트 · 유성타워앞 · 미수휴먼시아 · 세포고개 · 세포마을 · 철둑입구 · 새길입구 · 새길입구 · 남전마을입구 · 산양읍사무소 · 산양삼거리 · 삼덕사입구 · 원항마을 · 당포항 · 중화마을고개 · 중화마을 · 중화마을회관 · 생태탐방원 · 연명마을윗길 · 연명마을입구 · 달아공원 · 달아마을 · 척포 · 물개마을 · 물개마을 · 새바지고개 · 봉전마을 · 봉전마을고개 · 봉전상촌길 · 화양초등학교 · 답하마을 · 신봉종점 · 남촌마을 · 신전삼거리 · 신봉입구 · 반송농원 · 남동해수산연구소 · 미래사입구 · 일운마을 · 영운초등학교 · 동원리조트 · 미래고개 등산로입구 · 수륙마을 · 공설해수욕장 · 수륙마을입구 · 도남동종점 · 남포초등학교 · 유람선터미널 · 발개대로 · 케이블카하부역사 · 루지 · 도남주공아파트 · 한려초등학교 · 성원1차아파트 · 통영고등학교 · 봉평오거리 · 진남초등학교 · 두룡초등학교 · 신한토탈 아파트 · 서호시장 · 서피랑 · 충렬사</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%86%B5%EC%98%81%2056%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">61번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>시외버스터미널 → 시외버스터미널</b> (27개 정류장) — 시외버스터미널 · 조암마을 · 신세계자동차학원 · 구허 · 광도농협 · 영신전원빌라 · 더베이골프클럽 · 손덕마을 · 창포마을입구 · 창포 · 창포마을 · 구집마을입구 · 구집 · 적덕마을 · 삼정레미콘 · 수직마을 · 대촌마을입구 · 대촌마을 · 천개마을 · 대촌마을 · 전두마을 · 노산 · 광도초등학교 · 광도농협 · 구허 · 조암마을 · 시외버스터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%86%B5%EC%98%81%2061%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">81번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>거제대교종점 → 시외버스터미널</b> (37개 정류장) — 거제대교종점 · 신촌마을 · 충렬여중고 · 죽촌마을입구 · 죽촌마을 · 원평초등학교 · 적촌마을 · 원평마을 · 원평마을입구 · 삼화삼거리 · 오촌마을 · 동남전원맨션 · 미진이지비아2차 · 용남면사무소 · 청구아파트 · 미진이지비아 · 미늘고개 · 통영시청옆 · 무전골프장 · (구)무전동주민센터 · 통영시보건소 · 아울렛줌 · 무전새마을금고 · 통영고려병원 · 디지털프라자 · 한진로즈힐 · 새통영병원 · 원문마을 · 농업기술센터입구 · 더팰리스6차 · 제석초등학교 · 국민연금공단 · 통영시립충무도서관 · 한선1차아파트 · 푸르지오1차아파트 · 통영경찰서 · 시외버스터미널</p>
+<p class="desc"><b>시외버스터미널 → 거제대교</b> (34개 정류장) — 시외버스터미널 · 통영경찰서 · 한선2차아파트 · 한선3차아파트 · 통영시립충무도서관 · 국민연금공단 · 제석초등학교 · 죽림주공아파트 · 농업기술센터입구 · 한창그린파크 · 원문고개 · 새통영병원 · 한진로즈힐 · 하나은행 · 통영축협 · 수아지오 · 대성암 · 미늘고개 · 청구아파트 · 용남면사무소 · 용남초등학교 · 동신교회 · 오촌마을 · 삼화삼거리 · 동림파크 · 원평마을입구 · 원평마을 · 적촌마을 · 원평초등학교 · 죽촌마을 · 죽촌마을입구 · 충렬여중고 · 신촌마을 · 거제대교</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%86%B5%EC%98%81%2081%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">60번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>시외버스터미널 → 춘원마을</b> (39개 정류장) — 시외버스터미널 · 조암마을 · 신세계자동차학원 · 구허 · 광도농협 · 광도초등학교 · 노산 · 전두마을 · 대촌마을입구 · 수직마을 · 동성아스콘 · 적덕마을 · 입도마을 · 입도마을입구 · 범우개 · 예포마을 · 호암마을 · 주영안정빌라 · 성우오스타 · 성우오스타 · 안정마을 · 안정사 · 안정마을 · 안정LH아파트 · 성우오스타 · 안정마을 · 안황스포츠센터 · 팔복주유소 · 임외사거리 · 임내삼거리 · 임내마을 · 성동조선 · 황리임중 · 성동조선 · 임내마을 · 임내삼거리 · 임외사거리 · 무량촌입구 · 춘원마을</p>
+<p class="desc"><b>춘원마을 → 시외버스터미널</b> (36개 정류장) — 춘원마을 · 무량마을 · 무량촌 · 무량마을 · 무량촌입구 · 임외사거리 · 임내삼거리 · 임내마을 · 임내마을 · 임내삼거리 · 임외마을 · 안정마을 · 성우오스타 · 안정LH아파트 · 안정마을 · 안정사 · 안정마을 · 성우오스타 · 성우오스타 · 주영안정빌라 · 호암마을 · 예포마을 · 범우개 · 입도마을입구 · 입도마을 · 적덕마을 · 삼정레미콘 · 수직마을 · 대촌마을입구 · 전두마을 · 노산 · 광도초등학교 · 광도농협 · 구허 · 조암마을 · 시외버스터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%86%B5%EC%98%81%2060%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">410번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>해양대종점 → 시외버스터미널</b> (35개 정류장) — 해양대종점 · 해성아파트 · 인평초등학교 · 인평주공아파트 · 충무중학교 · 한실아파트 · 도천동주민센터 · 경상국립대학교해양과학대학 · 통영대교밑 · 당동노인정 · 해저터널 · 영생아파트 · 통영농협 · 서호시장 · 문화마당 · 중앙시장 · 남망산공원입구 · 삼성타워 · 청마문학관입구 · 대우협동빌라 · 만복제일맨션 · 북문탕 · 북신오거리 · 북신시장 · 통영고려병원 · 디지털프라자 · 한진로즈힐 · 새통영병원 · 원문마을 · 농업기술센터입구 · 더팰리스6차 · 한선1차아파트 · 푸르지오1차아파트 · 통영경찰서 · 시외버스터미널</p>
+<p class="desc"><b>시외버스터미널 → 해양대종점</b> (37개 정류장) — 시외버스터미널 · 통영경찰서 · 한선2차아파트 · 한선3차아파트 · 죽림주공아파트 · 농업기술센터입구 · 한창그린파크 · 원문고개 · 새통영병원 · 한진로즈힐 · 하나은행 · 청솔약국 · 북신시장 · 북문탕 · 만복제일맨션 · 대우협동빌라 · 변전소 · 정량새마을금고 · 삼성타워 · 남망산공원입구 · 중앙시장 · 문화마당 · 서호시장 · 서호시장 · 통영농협 · 영생아파트 · 해저터널 · 당동노인정 · 통영대교밑 · 경상국립대학교해양과학대학 · 도천동주민센터 · 한실아파트 · 충무중학교 · 충무여자중학교 · 인평초등학교 · 해성아파트 · 해양대종점</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%86%B5%EC%98%81%20410%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">418번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>해양대종점 → 오촌</b> (50개 정류장) — 해양대종점 · 해성아파트 · 인평초등학교 · 인평주공아파트 · 충무중학교 · 한실아파트 · 도천동주민센터 · 경상국립대학교해양과학대학 · 통영대교밑 · 당동노인정 · 해저터널 · 영생아파트 · 통영농협 · 서호시장 · 문화마당 · 중앙시장 · 남망산공원입구 · 동원아파트입구 · 중소기업은행 · 삼성타워 · 청마문학관입구 · 대우협동빌라 · 만복제일맨션 · 북문탕 · 북신오거리 · 북신시장 · 통영축협 · 수아지오 · 대성암 · 미늘고개 · 미늘고개입구 · 옻칠미술관 · 상삼마을 · 상삼마을 · 선촌마을 · 선촌마을 · 선촌마을입구 · 상삼마을입구 · 처음사랑교회 · 통영구치소 · 법원 · 화포마을 · 화포마을 · 법원 · 용남해안로 · 국가데이터처 통영사무소 · 동암입구 · 동암마을 · 동암마을 · 오촌</p>
+<p class="desc"><b>오촌 → 해양대종점</b> (41개 정류장) — 오촌 · 동암마을 · 동암마을 · 국가데이터처 통영사무소 · 용남해안로 · 선촌마을종점 · 선촌마을 · 상삼마을입구 · 통영시청옆 · 무전골프장 · (구)무전동주민센터 · 통영시보건소 · 아울렛줌 · 무전새마을금고 · 북신시장 · 북문탕 · 만복제일맨션 · 대우협동빌라 · 변전소 · 정량새마을금고 · 삼성타워 · 동원아파트입구 · 중소기업은행 · 남망산공원입구 · 중앙시장 · 문화마당 · 서호시장 · 서호시장 · 통영농협 · 영생아파트 · 해저터널 · 당동노인정 · 통영대교밑 · 경상국립대학교해양과학대학 · 도천동주민센터 · 한실아파트 · 충무중학교 · 충무여자중학교 · 인평초등학교 · 해성아파트 · 해양대종점</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%86%B5%EC%98%81%20418%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">455번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>해양대종점 → 대방포</b> (38개 정류장) — 해양대종점 · 해성아파트 · 인평초등학교 · 인평주공아파트 · 충무중학교 · 한실아파트 · 도천동주민센터 · 경상국립대학교해양과학대학 · 통영대교밑 · 당동노인정 · 해저터널 · 영생아파트 · 통영농협 · 서호시장 · 문화마당 · 중앙시장 · 토성고개 · 유영초등학교 · 북신오거리 · 북신시장 · 통영축협 · 수아지오 · 말구리 · 원문고개 · 원문마을 · 기호마을 · 기호마을입구 · 도토마리 · 대안마을 · 대안마을 · 신리마을 입구 · 신리마을 · 연각사 · 음촌마을입구 · 음촌마을 · 양촌마을입구 · 양촌마을 · 대방포</p>
+<p class="desc"><b>대방포 → 해양대종점</b> (41개 정류장) — 대방포 · 양촌마을 · 양촌마을입구 · 음촌마을 · 음촌마을입구 · 연각사 · 신리마을 · 신리마을 입구 · 대안마을 · 대안마을 · 도토마리 · 세종어린이집 · 기호마을 · 원문마을 · 원문고개가스충전소 앞 · 새통영병원 · 한진로즈힐 · 하나은행 · 아울렛줌 · 무전새마을금고 · 북신시장 · 공설운동장 · 유영초등학교 · 토성고개 · 중앙시장 · 문화마당 · 서호시장 · 서호시장 · 통영농협 · 영생아파트 · 해저터널 · 당동노인정 · 통영대교밑 · 경상국립대학교해양과학대학 · 도천동주민센터 · 한실아파트 · 충무중학교 · 충무여자중학교 · 인평초등학교 · 해성아파트 · 해양대종점</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%86%B5%EC%98%81%20455%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">456번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>해양대종점 → 오촌</b> (43개 정류장) — 해양대종점 · 해성아파트 · 인평초등학교 · 인평주공아파트 · 충무중학교 · 한실아파트 · 도천동주민센터 · 경상국립대학교해양과학대학 · 통영대교밑 · 당동노인정 · 해저터널 · 영생아파트 · 통영농협 · 서호시장 · 문화마당 · 중앙시장 · 토성고개 · 유영초등학교 · 북신오거리 · 북신시장 · 통영축협 · 수아지오 · 대성암 · 미늘고개입구 · 옻칠미술관 · 상삼마을 · 상삼마을 · 선촌마을 · 선촌마을 · 선촌마을입구 · 상삼마을입구 · 처음사랑교회 · 통영구치소 · 법원 · 화포마을 · 화포마을 · 법원 · 용남해안로 · 국가데이터처 통영사무소 · 동암입구 · 동암마을 · 동암마을 · 오촌</p>
+<p class="desc"><b>오촌 → 해양대종점</b> (36개 정류장) — 오촌 · 오촌길 · 오촌마을 · 동남전원맨션 · 미진이지비아2차 · 용남면사무소 · 청구아파트 · 미진이지비아 · 미늘고개 · 통영시청옆 · 무전골프장 · (구)무전동주민센터 · 통영시보건소 · 아울렛줌 · 무전새마을금고 · 북신시장 · 공설운동장 · 유영초등학교 · 토성고개 · 중앙시장 · 문화마당 · 서호시장 · 서호시장 · 통영농협 · 영생아파트 · 해저터널 · 당동노인정 · 통영대교밑 · 경상국립대학교해양과학대학 · 도천동주민센터 · 한실아파트 · 충무중학교 · 충무여자중학교 · 인평초등학교 · 해성아파트 · 해양대종점</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%86%B5%EC%98%81%20456%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">457번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>대방포 → 해양대종점</b> (38개 정류장) — 대방포 · 양촌마을 · 양촌마을입구 · 삼화삼거리 · 오촌마을 · 동남전원맨션 · 미진이지비아2차 · 용남면사무소 · 청구아파트 · 미진이지비아 · 미늘고개 · 통영시청옆 · 무전골프장 · (구)무전동주민센터 · 통영시보건소 · 아울렛줌 · 무전새마을금고 · 북신시장 · 공설운동장 · 유영초등학교 · 토성고개 · 중앙시장 · 문화마당 · 서호시장 · 서호시장 · 통영농협 · 영생아파트 · 해저터널 · 당동노인정 · 통영대교밑 · 경상국립대학교해양과학대학 · 도천동주민센터 · 한실아파트 · 충무중학교 · 충무여자중학교 · 인평초등학교 · 해성아파트 · 해양대종점</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%86%B5%EC%98%81%20457%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">531번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>척포 → 시외버스터미널</b> (51개 정류장) — 척포 · 달아마을 · 달아공원 · 연명마을 · 연명마을입구 · 연명마을윗길 · 중화마을회관 · 중화마을 · 당포항 · 원항고개 · 삼덕사입구 · 산양삼거리 · 산양읍사무소 · 남전마을입구 · 새길입구 · 세포마을 · 철둑입구 · 세포마을 · 세포고개 · 미수휴먼시아 · 미수교회 · 대우상가아파트 · 경남아파트 · 현대아파트 · 미수동주민센터 · 미수해안로 · 대영유토피아 · 종우아파트 · 봉평오거리 · 진남초등학교 · 두룡초등학교후문 · 두룡초등학교 · 신한토탈 아파트 · 서호시장 · 문화마당 · 중앙시장 · 토성고개 · 유영초등학교 · 북신오거리 · 북신시장 · 통영고려병원 · 디지털프라자 · 한진로즈힐 · 새통영병원 · 원문마을 · 농업기술센터입구 · 더팰리스6차 · 한선1차아파트 · 푸르지오1차아파트 · 통영경찰서 · 시외버스터미널</p>
+<p class="desc"><b>시외버스터미널 → 척포</b> (60개 정류장) — 시외버스터미널 · 통영경찰서 · 한선2차아파트 · 한선3차아파트 · 죽림주공아파트 · 농업기술센터입구 · 한창그린파크 · 원문고개 · 새통영병원 · 한진로즈힐 · 하나은행 · 청솔약국 · 북신시장 · 공설운동장 · 유영초등학교 · 토성고개 · 중앙시장 · 문화마당 · 서호시장 · 서호시장 · 만복아파트 · 윤이상기념관 · 충무교입구 · 충무교 · 미수해안로 · 미수동주민센터 · 현대아파트 · 경남아파트 · 대우상가아파트 · 유성타워앞 · 미수휴먼시아 · 세포고개 · 세포마을 · 철둑입구 · 새길입구 · 새길입구 · 남전마을입구 · 산양읍사무소 · 산양삼거리 · 산양초등학교 · 산양중학교 · 산양우체국 · 산양스포츠파크 · 박경리기념관 · 상촌마을 · 상촌아랫마을 · 중촌마을 · 양촌마을 · 신전삼거리 · 남촌마을 · 신봉종점 · 봉전마을입구 · 봉전마을회관 · 봉전마을 · 봉전마을고개 · 봉전마을 · 새바지고개 · 물개마을 · 물개마을입구 · 척포</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%86%B5%EC%98%81%20531%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">540번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>풍화리해란 → 시외버스터미널</b> (65개 정류장) — 풍화리해란 · 덕진수산 · 해란마을 · 함박마을입구 · 명지마을 · 명지고개 · 수산자원연구소 · 수산자원연구소 · 묏골마을 · 수월마을 · 수월마을회관 · 수월마을 · 수월입구 · 상장마을 · 상장마을 · 모상마을 · 풍화초등학교 · 남촌마을 · 남촌마을 · 남촌마을 · 장월마을 · 장촌마을 · 장촌마을 · 다랑골 · 궁항마을 · 궁항마을입구 · 새길입구 · 세포마을 · 철둑입구 · 세포마을 · 세포고개 · 미수휴먼시아 · 미수교회 · 대우상가아파트 · 경남아파트 · 현대아파트 · 미수동주민센터 · 미수해안로 · 대영유토피아 · 종우아파트 · 봉평오거리 · 진남초등학교 · 두룡초등학교후문 · 두룡초등학교 · 신한토탈 아파트 · 서호시장 · 문화마당 · 중앙시장 · 토성고개 · 유영초등학교 · 북신오거리 · 북신시장 · 통영축협 · 수아지오 · 디지털프라자 · 한진로즈힐 · 새통영병원 · 원문마을 · 농업기술센터입구 · 향교마을입구 · 죽림마을입구 · 주영팰리스3차앞 · 한국전력 · 통영경찰서 · 시외버스터미널</p>
+<p class="desc"><b>시외버스터미널 → 풍화리해란</b> (47개 정류장) — 시외버스터미널 · 통영경찰서 · 주영팰리스 · 죽림마을 · 향교마을 · 농업기술센터입구 · 한창그린파크 · 원문고개 · 새통영병원 · 한진로즈힐 · 하나은행 · 아울렛줌 · 무전새마을금고 · 북신시장 · 공설운동장 · 유영초등학교 · 토성고개 · 중앙시장 · 문화마당 · 서호시장 · 서호시장 · 만복아파트 · 윤이상기념관 · 충무교입구 · 충무교 · 미수해안로 · 미수동주민센터 · 현대아파트 · 경남아파트 · 대우상가아파트 · 유성타워앞 · 미수휴먼시아 · 세포고개 · 세포마을 · 철둑 · 벌포마을 · 소양마을 · 양화마을 · 경포마을 · 향촌마을입구 · 향촌마을 · 향촌삼거리 · 다시몰마을 · 다시몰마을 · 해란마을사발개 · 사발개마을 · 풍화리해란</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%86%B5%EC%98%81%20540%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">620번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>서호시장 → 시외버스터미널</b> (22개 정류장) — 서호시장 · 문화마당 · 중앙시장 · 남망산공원입구 · 삼성타워 · 청마문학관입구 · 대우협동빌라 · 만복제일맨션 · 통영시청 · 무전골프장 · (구)무전동주민센터 · 통영시보건소 · 디지털프라자 · 한진로즈힐 · 새통영병원 · 원문마을 · 농업기술센터입구 · 더팰리스6차 · 한선1차아파트 · 푸르지오1차아파트 · 통영경찰서 · 시외버스터미널</p>
+<p class="desc"><b>시외버스터미널 → 서호시장</b> (25개 정류장) — 시외버스터미널 · 통영경찰서 · 한선2차아파트 · 한선3차아파트 · 죽림주공아파트 · 농업기술센터입구 · 한창그린파크 · 원문고개 · 새통영병원 · 한진로즈힐 · 하나은행 · 통영시보건소 · (구)무전동주민센터 · 무전골프장 · 통영시청 · 만복제일맨션 · 대우협동빌라 · 변전소 · 정량새마을금고 · 삼성타워 · 남망산공원입구 · 중앙시장 · 문화마당 · 서호시장 · 서호시장</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%86%B5%EC%98%81%20620%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">673번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>서호시장 → 저산</b> (46개 정류장) — 서호시장 · 문화마당 · 중앙시장 · 토성고개 · 유영초등학교 · 북신오거리 · 북신시장 · 통영축협 · 수아지오 · 디지털프라자 · 한진로즈힐 · 새통영병원 · 원문마을 · 농업기술센터입구 · 향교마을입구 · 죽림마을입구 · 주영팰리스3차앞 · 한국전력 · 통영경찰서 · 시외버스터미널 · 조암마을 · 신세계자동차학원 · 구허 · 구허마을 · 상노산 · 한퇴마을 · 백동전원빌라 · 덕치마을입구 · 덕치마을 · 지법마을 · 도산농협 · 도산면사무소 · 도산종점 · 거북선관광 · 더카트인통영 · 오륜동마을 · 오륜동마을 · 마상촌마을입구 · 마상촌마을 · 가오치 · 가오치마을 · 가오치여객선터미널입구 · 유촌마을 · 서촌마을 · 동촌마을 · 저산</p>
+<p class="desc"><b>저산 → 서호시장</b> (47개 정류장) — 저산 · 네르하 · 수월마을 · 하얀펜션 · 수월마을 · 상양지마을입구 · 갈릴리교회 · 상양지마을 · 하양지마을 · 구촌마을 · 구촌마을 · 범골마을입구 · 범골마을 · 거북선관광 · 도산종점 · 도산면사무소 · 도산농협 · 지법마을 · 덕치마을 · 덕치마을입구 · 한퇴마을 · 상노산 · 호반휴게소 · 구허마을 · 구허 · 조암마을 · 시외버스터미널 · 통영경찰서 · 주영팰리스 · 죽림마을 · 향교마을 · 농업기술센터입구 · 한창그린파크 · 원문고개 · 새통영병원 · 한진로즈힐 · 하나은행 · 아울렛줌 · 무전새마을금고 · 북신시장 · 공설운동장 · 유영초등학교 · 토성고개 · 중앙시장 · 문화마당 · 서호시장 · 서호시장</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%86%B5%EC%98%81%20673%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">750번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>거제대교종점 → 신우희가로 기종점</b> (29개 정류장) — 거제대교종점 · 신촌마을 · 충렬여중고 · 죽촌마을입구 · 원평마을입구 · 삼화삼거리 · 오촌마을 · 동남전원맨션 · 미진이지비아2차 · 용남면사무소 · 청구아파트 · 미진이지비아 · 미늘고개 · 통영시청옆 · 무전골프장 · (구)무전동주민센터 · 통영시보건소 · 디지털프라자 · 한진로즈힐 · 새통영병원 · 원문마을 · 농업기술센터입구 · 더팰리스6차 · 한선1차아파트 · 푸르지오1차아파트 · 통영경찰서 · 시외버스터미널 · 조암마을 · 신우희가로 기종점</p>
+<p class="desc"><b>신우희가로 기종점 → 거제대교</b> (26개 정류장) — 신우희가로 기종점 · 신우희가로 · 이마트 · 시외버스터미널 · 통영경찰서 · 한선2차아파트 · 한선3차아파트 · 죽림주공아파트 · 농업기술센터입구 · 한창그린파크 · 원문고개 · 새통영병원 · 한진로즈힐 · 하나은행 · 대성암 · 미늘고개 · 청구아파트 · 용남면사무소 · 용남초등학교 · 동신교회 · 오촌마을 · 삼화삼거리 · 죽촌마을입구 · 충렬여중고 · 신촌마을 · 거제대교</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%86%B5%EC%98%81%20750%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">900번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>시외버스터미널 → 노산</b> (7개 정류장) — 시외버스터미널 · 조암마을 · 신세계자동차학원 · 구허 · 광도농협 · 광도초등학교 · 노산</p>
+<p class="desc"><b>노산 → 시외버스터미널</b> (6개 정류장) — 노산 · 광도초등학교 · 광도농협 · 구허 · 조암마을 · 시외버스터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%86%B5%EC%98%81%20900%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">948번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>시외버스터미널 → 해간도종점</b> (39개 정류장) — 시외버스터미널 · 통영경찰서 · 한선2차아파트 · 한선3차아파트 · 죽림주공아파트 · 농업기술센터입구 · 한창그린파크 · 원문고개 · 새통영병원 · 한진로즈힐 · 하나은행 · 대성암 · 미늘고개 · 청구아파트 · 용남면사무소 · 용남초등학교 · 동신교회 · 삼화삼거리 · 동림파크 · 원평마을입구 · 원평마을 · 적촌마을 · 원평초등학교 · 죽촌마을 · 밤개마을 · 삼삼물산 · 견유마을입구 · 견유마을 · 견유마을 · 동원로얄아파트 · 충렬여중고 · 신촌마을 · 분덕마을 · 한려운수 · 연기마을입구 · 연기삼거리 · 연기 · 해간도펜션 · 해간도종점</p>
+<p class="desc"><b>해간도종점 → 시외버스터미널</b> (42개 정류장) — 해간도종점 · 해간도펜션 · 연기마을 · 연기 · 연기삼거리 · 분덕마을 · 신촌마을 · 충렬여중고 · 동원로얄아파트 · 신촌마을 · 견유마을 · 견유마을입구 · 삼삼물산 · 밤개마을 · 밤개마을입구 · 죽촌마을 · 원평초등학교 · 적촌마을 · 원평마을 · 원평마을입구 · 삼화삼거리 · 오촌마을 · 동남전원맨션 · 미진이지비아2차 · 용남면사무소 · 청구아파트 · 미진이지비아 · 미늘고개 · 통영시청옆 · 무전골프장 · (구)무전동주민센터 · 통영시보건소 · 디지털프라자 · 한진로즈힐 · 새통영병원 · 원문마을 · 농업기술센터입구 · 더팰리스6차 · 한선1차아파트 · 푸르지오1차아파트 · 통영경찰서 · 시외버스터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%86%B5%EC%98%81%20948%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">74번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>한선1차아파트 → 시외버스터미널</b> (56개 정류장) — 한선1차아파트 · 푸르지오1차아파트 · 통영경찰서 · 시외버스터미널 · 조암마을 · 신세계자동차학원 · 구허 · 구허마을 · 상노산 · 한퇴마을 · 백동전원빌라 · 덕치마을입구 · 덕치마을 · 지법마을 · 도산농협 · 도산면사무소 · 도산종점 · 거북선관광 · 더카트인통영 · 오륜동마을 · 오륜동마을 · 마상촌마을입구 · 마상촌마을 · 가오치 · 가오치마을 · 가오치여객선터미널입구 · 유촌마을 · 서촌마을 · 동촌마을 · 저산 · 네르하 · 수월마을 · 하얀펜션 · 수월마을 · 상양지마을입구 · 갈릴리교회 · 상양지마을 · 하양지마을 · 구촌마을 · 구촌마을 · 범골마을입구 · 범골마을 · 거북선관광 · 도산종점 · 도산면사무소 · 도산농협 · 지법마을 · 덕치마을 · 덕치마을입구 · 한퇴마을 · 상노산 · 호반휴게소 · 구허마을 · 구허 · 조암마을 · 시외버스터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%86%B5%EC%98%81%2074%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">75번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>한선1차아파트 → 시외버스터미널</b> (56개 정류장) — 한선1차아파트 · 푸르지오1차아파트 · 통영경찰서 · 시외버스터미널 · 조암마을 · 신세계자동차학원 · 구허 · 구허마을 · 상노산 · 한퇴마을 · 백동전원빌라 · 덕치마을입구 · 덕치마을 · 지법마을 · 도산농협 · 도산면사무소 · 도산종점 · 거북선관광 · 범골마을 · 잠포마을 · 범골마을입구 · 구촌마을 · 구촌마을 · 하양지마을 · 상양지마을 · 갈릴리교회 · 상양지마을입구 · 수월리 · 수월마을 · 네르하 · 저산 · 동촌마을 · 서촌마을 · 유촌마을 · 가오치여객선터미널입구 · 가오치마을 · 가오치 · 마상촌마을 · 마상촌마을입구 · 오륜동마을 · 오륜동마을 · 더카트인통영 · 거북선관광 · 도산종점 · 도산면사무소 · 도산농협 · 지법마을 · 덕치마을 · 덕치마을입구 · 한퇴마을 · 상노산 · 호반휴게소 · 구허마을 · 구허 · 조암마을 · 시외버스터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%86%B5%EC%98%81%2075%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">140번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>신우희가로 → 도남동</b> (24개 정류장) — 신우희가로 · 이마트 · 시외버스터미널 · 통영경찰서 · 한선2차아파트 · 한선3차아파트 · 죽림주공아파트 · 농업기술센터입구 · 한창그린파크 · 원문고개 · 새통영병원 · 무전수변공원 · 진남초등학교 · 봉평오거리 · 봉평농협 · 통영고등학교 · 성원1차아파트 · 도봉새마을금고 · 통영리스타트플랫폼 · 발개삼거리 · 유람선터미널 · 통영전통공예관 · 남포초등학교 · 도남동</p>
+<p class="desc"><b>도남동종점 → 신우희가로 기종점</b> (21개 정류장) — 도남동종점 · 남포초등학교 · 유람선터미널 · 발개삼거리 · 통영리스타트플랫폼 · 도봉새마을금고 · 성원1차아파트 · 통영고등학교 · 통영중학교 · 용화사거리 · 북신배수펌프장 · 새통영병원 · 원문마을 · 농업기술센터입구 · 더팰리스6차 · 한선1차아파트 · 푸르지오1차아파트 · 통영경찰서 · 시외버스터미널 · 조암마을 · 신우희가로 기종점</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%86%B5%EC%98%81%20140%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">972번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>가오치터미널 → 시외버스터미널</b> (23개 정류장) — 가오치터미널 · 가오치 · 가오치마을 · 가오치 · 마상촌마을 · 마상촌마을입구 · 오륜동마을 · 오륜동마을 · 더카트인통영 · 거북선관광 · 도산종점 · 도산면사무소 · 도산농협 · 지법마을 · 덕치마을 · 덕치마을입구 · 한퇴마을 · 상노산 · 호반휴게소 · 구허마을 · 구허 · 조암마을 · 시외버스터미널</p>
+<p class="desc"><b>시외버스터미널 → 가오치터미널</b> (24개 정류장) — 시외버스터미널 · 조암마을 · 신세계자동차학원 · 구허 · 구허마을 · 상노산 · 한퇴마을 · 백동전원빌라 · 덕치마을입구 · 덕치마을 · 지법마을 · 도산농협 · 도산면사무소 · 도산종점 · 거북선관광 · 더카트인통영 · 오륜동마을 · 오륜동마을 · 마상촌마을입구 · 마상촌마을 · 가오치 · 가오치마을 · 가오치여객선터미널입구 · 가오치터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%86%B5%EC%98%81%20972%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">974번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>수월리 → 시외버스터미널</b> (29개 정류장) — 수월리 · 수월마을 · 네르하 · 저산 · 동촌마을 · 서촌마을 · 유촌마을 · 가오치여객선터미널입구 · 가오치마을 · 가오치 · 마상촌마을 · 마상촌마을입구 · 오륜동마을 · 오륜동마을 · 더카트인통영 · 거북선관광 · 도산종점 · 도산면사무소 · 도산농협 · 지법마을 · 덕치마을 · 덕치마을입구 · 한퇴마을 · 상노산 · 호반휴게소 · 구허마을 · 구허 · 조암마을 · 시외버스터미널</p>
+<p class="desc"><b>시외버스터미널 → 수월마을</b> (31개 정류장) — 시외버스터미널 · 조암마을 · 신세계자동차학원 · 구허 · 구허마을 · 상노산 · 한퇴마을 · 백동전원빌라 · 덕치마을입구 · 덕치마을 · 지법마을 · 도산농협 · 도산면사무소 · 도산종점 · 거북선관광 · 더카트인통영 · 오륜동마을 · 오륜동마을 · 마상촌마을입구 · 마상촌마을 · 가오치 · 가오치마을 · 가오치여객선터미널입구 · 유촌마을 · 서촌마을 · 동촌마을 · 저산 · 네르하 · 수월마을 · 하얀펜션 · 수월마을</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%86%B5%EC%98%81%20974%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">542번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>풍화리해란 → 시외버스터미널</b> (81개 정류장) — 풍화리해란 · 덕진수산 · 해란마을 · 함박마을입구 · 명지마을 · 명지고개 · 수산자원연구소 · 수산자원연구소 · 묏골마을 · 수월마을 · 수월마을회관 · 수월마을 · 수월입구 · 상장마을 · 상장마을 · 모상마을 · 풍화초등학교 · 남촌마을 · 남촌마을 · 남촌마을 · 장월마을 · 장촌마을 · 장촌마을 · 다랑골 · 궁항마을 · 궁항마을입구 · 새길입구 · 남전마을입구 · 산양읍사무소 · 산양삼거리 · 산양초등학교 · 산양중학교 · 산양우체국 · 산양스포츠파크 · 산양스포츠파크 · 산양스포츠파크 · 산양우체국 · 산양중학교 · 산양초등학교 · 산양삼거리 · 산양읍사무소 · 남전마을입구 · 새길입구 · 세포마을 · 철둑입구 · 세포마을 · 세포고개 · 미수휴먼시아 · 미수교회 · 대우상가아파트 · 경남아파트 · 현대아파트 · 미수동주민센터 · 미수해안로 · 대영유토피아 · 종우아파트 · 봉평오거리 · 진남초등학교 · 두룡초등학교후문 · 두룡초등학교 · 신한토탈 아파트 · 서호시장 · 문화마당 · 중앙시장 · 토성고개 · 유영초등학교 · 북신오거리 · 북신시장 · 통영축협 · 수아지오 · 디지털프라자 · 한진로즈힐 · 새통영병원 · 원문마을 · 농업기술센터입구 · 향교마을입구 · 죽림마을입구 · 주영팰리스3차앞 · 한국전력 · 통영경찰서 · 시외버스터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%86%B5%EC%98%81%20542%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">543번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>시외버스터미널 → 풍화리해란</b> (76개 정류장) — 시외버스터미널 · 통영경찰서 · 주영팰리스 · 죽림마을 · 향교마을 · 농업기술센터입구 · 한창그린파크 · 원문고개 · 새통영병원 · 한진로즈힐 · 하나은행 · 아울렛줌 · 무전새마을금고 · 북신시장 · 공설운동장 · 유영초등학교 · 토성고개 · 중앙시장 · 문화마당 · 서호시장 · 서호시장 · 만복아파트 · 윤이상기념관 · 충무교입구 · 충무교 · 미수해안로 · 미수동주민센터 · 현대아파트 · 경남아파트 · 대우상가아파트 · 유성타워앞 · 미수휴먼시아 · 세포고개 · 세포마을 · 철둑입구 · 새길입구 · 새길입구 · 남전마을입구 · 산양읍사무소 · 산양삼거리 · 산양초등학교 · 산양중학교 · 산양우체국 · 산양스포츠파크 · 산양스포츠파크 · 산양스포츠파크 · 산양우체국 · 산양중학교 · 산양초등학교 · 산양삼거리 · 산양읍사무소 · 남전마을입구 · 궁항마을입구 · 궁항마을 · 다랑골 · 장촌마을 · 장촌마을회관 · 장월마을 · 남촌마을 · 남촌마을 · 풍화초등학교 · 모상마을 · 상장마을 · 상장마을 · 수월입구 · 수월마을 · 수월마을회관 · 묏골 · 묏골마을 · 수산자원연구소 · 명지고개 · 명지마을 · 함박마을입구 · 해란마을 · 덕진수산 · 풍화리해란</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%86%B5%EC%98%81%20543%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">582번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>금평 → 시외버스터미널</b> (49개 정류장) — 금평 · 금평중촌마을 · 산양스포츠파크 · 산양스포츠파크 · 산양우체국 · 남전마을회관 · 산양중학교 · 산양초등학교 · 산양삼거리 · 산양읍사무소 · 남전마을입구 · 새길입구 · 세포마을 · 철둑입구 · 세포마을 · 세포고개 · 미수휴먼시아 · 미수교회 · 대우상가아파트 · 경남아파트 · 현대아파트 · 미수동주민센터 · 미수해안로 · 대영유토피아 · 종우아파트 · 봉평오거리 · 진남초등학교 · 두룡초등학교후문 · 두룡초등학교 · 신한토탈 아파트 · 서호시장 · 문화마당 · 중앙시장 · 토성고개 · 유영초등학교 · 북신오거리 · 북신시장 · 통영고려병원 · 말구리 · 원문고개 · 원문마을 · 동원중고등학교 · 코아루아파트 · 농업기술센터입구 · 향교마을입구 · 주영팰리스3차앞 · 한국전력 · 통영경찰서 · 시외버스터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%86%B5%EC%98%81%20582%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">931번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>시외버스터미널 → 우포마을</b> (39개 정류장) — 시외버스터미널 · 통영경찰서 · 한선2차아파트 · 한선3차아파트 · 죽림주공아파트 · 농업기술센터입구 · 한창그린파크 · 원문고개 · 새통영병원 · 한진로즈힐 · 하나은행 · 아울렛줌 · 무전새마을금고 · 북신시장 · 공설운동장 · 유영초등학교 · 토성고개 · 중앙시장 · 문화마당 · 서호시장 · 서호시장 · 통영농협 · 영생아파트 · 해저터널 · 당동노인정 · 통영대교밑 · 경상국립대학교해양과학대학 · 도천동주민센터 · 한실아파트 · 충무중학교 · 충무여자중학교 · 인평초등학교 · 해성아파트 · 해양대종점 · 민양마을윗길 · 갈목마을 · 작은갈목 · 비취캐슬펜션 · 우포마을</p>
+<p class="desc"><b>우포마을 → 시외버스터미널</b> (37개 정류장) — 우포마을 · 비취캐슬펜션 · 작은갈목 · 갈목마을 · 민양마을윗길 · 해양대종점 · 해성아파트 · 인평초등학교 · 인평주공아파트 · 충무중학교 · 한실아파트 · 도천동주민센터 · 경상국립대학교해양과학대학 · 통영대교밑 · 당동노인정 · 해저터널 · 영생아파트 · 통영농협 · 서호시장 · 문화마당 · 중앙시장 · 토성고개 · 유영초등학교 · 북신오거리 · 북신시장 · 통영축협 · 수아지오 · 디지털프라자 · 한진로즈힐 · 새통영병원 · 원문마을 · 농업기술센터입구 · 더팰리스6차 · 한선1차아파트 · 푸르지오1차아파트 · 통영경찰서 · 시외버스터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%86%B5%EC%98%81%20931%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">631번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>우포마을 → 서호시장</b> (19개 정류장) — 우포마을 · 비취캐슬펜션 · 작은갈목 · 갈목마을 · 민양마을윗길 · 해양대종점 · 해성아파트 · 인평초등학교 · 인평주공아파트 · 충무중학교 · 한실아파트 · 도천동주민센터 · 경상국립대학교해양과학대학 · 통영대교밑 · 당동노인정 · 해저터널 · 영생아파트 · 통영농협 · 서호시장</p>
+<p class="desc"><b>서호시장 → 우포마을</b> (20개 정류장) — 서호시장 · 서호시장 · 통영농협 · 영생아파트 · 해저터널 · 당동노인정 · 통영대교밑 · 경상국립대학교해양과학대학 · 도천동주민센터 · 한실아파트 · 충무중학교 · 충무여자중학교 · 인평초등학교 · 해성아파트 · 해양대종점 · 민양마을윗길 · 갈목마을 · 작은갈목 · 비취캐슬펜션 · 우포마을</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%86%B5%EC%98%81%20631%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">740번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>거제대교종점 → 신우희가로 기종점</b> (23개 정류장) — 거제대교종점 · 신촌마을 · 충렬여중고 · 죽촌마을입구 · 원평마을입구 · 삼화삼거리 · 오촌마을 · 동남전원맨션 · 미진이지비아2차 · 용남면사무소 · 청구아파트 · 미진이지비아 · 농업기술센터입구 · 더팰리스6차 · 한선1차아파트 · 푸르지오1차아파트 · 주영팰리스 · 주영팰리스3차앞 · 한국전력 · 통영경찰서 · 시외버스터미널 · 조암마을 · 신우희가로 기종점</p>
+<p class="desc"><b>신우희가로 기종점 → 거제대교</b> (25개 정류장) — 신우희가로 기종점 · 신우희가로 · 이마트 · 시외버스터미널 · 통영경찰서 · 주영팰리스 · 주영팰리스3차앞 · 한국전력 · 한선2차아파트 · 한선3차아파트 · 죽림주공아파트 · 농업기술센터입구 · 한창그린파크 · 대성암 · 미늘고개 · 청구아파트 · 용남면사무소 · 용남초등학교 · 동신교회 · 오촌마을 · 삼화삼거리 · 죽촌마을입구 · 충렬여중고 · 신촌마을 · 거제대교</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%86%B5%EC%98%81%20740%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">754번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>신우희가로 기종점 → 거제대교</b> (29개 정류장) — 신우희가로 기종점 · 신우희가로 · 이마트 · 시외버스터미널 · 통영경찰서 · 주영팰리스 · 주영팰리스3차앞 · 한국전력 · 한선2차아파트 · 한선3차아파트 · 죽림주공아파트 · 농업기술센터입구 · 한창그린파크 · 원문고개 · 새통영병원 · 한진로즈힐 · 하나은행 · 대성암 · 미늘고개 · 청구아파트 · 용남면사무소 · 용남초등학교 · 동신교회 · 오촌마을 · 삼화삼거리 · 죽촌마을입구 · 충렬여중고 · 신촌마을 · 거제대교</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%86%B5%EC%98%81%20754%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">616번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>도리골 → 시외버스터미널</b> (26개 정류장) — 도리골 · 두룡초등학교후문 · 신한토탈 아파트 · 서호시장 · 문화마당 · 중앙시장 · 남망산공원입구 · 삼성타워 · 청마문학관입구 · 대우협동빌라 · 만복제일맨션 · 북문탕 · 북신오거리 · 북신시장 · 통영축협 · 수아지오 · 디지털프라자 · 한진로즈힐 · 새통영병원 · 원문마을 · 농업기술센터입구 · 더팰리스6차 · 한선1차아파트 · 푸르지오1차아파트 · 통영경찰서 · 시외버스터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%86%B5%EC%98%81%20616%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">668번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>도리골 → 당동</b> (55개 정류장) — 도리골 · 두룡초등학교후문 · 신한토탈 아파트 · 서호시장 · 문화마당 · 중앙시장 · 토성고개 · 유영초등학교 · 북신오거리 · 북신시장 · 통영축협 · 수아지오 · 디지털프라자 · 한진로즈힐 · 새통영병원 · 원문마을 · 농업기술센터입구 · 향교마을입구 · 죽림마을입구 · 주영팰리스3차앞 · 한국전력 · 통영경찰서 · 시외버스터미널 · 조암마을 · 신세계자동차학원 · 구허 · 광도농협 · 광도초등학교 · 노산 · 전두마을 · 대촌마을입구 · 수직마을 · 동성아스콘 · 적덕마을 · 입도마을 · 입도마을입구 · 범우개 · 예포마을 · 호암마을 · 주영안정빌라 · 성우오스타 · 안정마을 · 안황스포츠센터 · 팔복주유소 · 임외사거리 · 무량촌입구 · 춘원마을 · 춘원마을입구 · 송곡마을 · 마동마을 · 상원 · 용동마을 · 당동 · 당동 · 당동</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%86%B5%EC%98%81%20668%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">76번 <span class="meta">마을버스</span></p>
+<p class="desc"><b>한선1차아파트 → 시외버스터미널</b> (58개 정류장) — 한선1차아파트 · 푸르지오1차아파트 · 통영경찰서 · 시외버스터미널 · 조암마을 · 신세계자동차학원 · 구허 · 구허마을 · 상노산 · 한퇴마을 · 백동전원빌라 · 덕치마을입구 · 덕치마을 · 지법마을 · 도산농협 · 도산면사무소 · 도산종점 · 거북선관광 · 더카트인통영 · 오륜동마을 · 오륜동마을 · 마상촌마을입구 · 마상촌마을 · 가오치 · 가오치마을 · 가오치여객선터미널입구 · 유촌마을 · 서촌마을 · 동촌마을 · 저산 · 네르하 · 수월마을 · 하얀펜션 · 수월마을 · 상양지마을입구 · 갈릴리교회 · 상양지마을 · 하양지마을 · 구촌마을 · 구촌마을 · 범골마을입구 · 잠포마을 · 잠포마을 · 범골마을 · 거북선관광 · 도산종점 · 도산면사무소 · 도산농협 · 지법마을 · 덕치마을 · 덕치마을입구 · 한퇴마을 · 상노산 · 호반휴게소 · 구허마을 · 구허 · 조암마을 · 시외버스터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%86%B5%EC%98%81%2076%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+</div></main>
+<footer><div class="wrap">
+<h2>이 사이트의 가이드</h2>
+<ul>
+<li><a href="https://seosan-info.github.io/tongyeong/">🏠 통영시 생활정보</a></li><li><a href="https://seosan-info.github.io/tongyeong/guide/">가이드 전체</a></li><li><a href="https://seosan-info.github.io/tongyeong/guide/hospital/">🏥 병의원·약국</a></li><li><a href="https://seosan-info.github.io/tongyeong/guide/mart/">🛒 마트·편의</a></li><li><a href="https://seosan-info.github.io/tongyeong/guide/sports/">💪 운동·체육</a></li><li><a href="https://seosan-info.github.io/tongyeong/guide/kids/">🛝 놀이터·키즈</a></li><li><a href="https://seosan-info.github.io/tongyeong/guide/trip/">🚗 아이 나들이</a></li><li><a href="https://seosan-info.github.io/tongyeong/guide/event/">🎉 축제·공연</a></li><li><a href="https://seosan-info.github.io/tongyeong/guide/deal/">🎁 내주변할인</a></li><li><a href="https://seosan-info.github.io/tongyeong/guide/bus/">🚌 버스노선표</a></li><li><a href="https://seosan-info.github.io/tongyeong/guide/dong/">🏘️ 동·읍·면별 15곳</a></li>
+</ul>
+<p class="fine">통영시 생활정보는 병의원·약국, 마트·편의점, 운동·시설, 놀이터·키즈카페, 아이 나들이, 축제·공연, 할인 이벤트, 버스노선표를 한 장에 모은 동네 생활정보 사이트입니다. 이 페이지는 검색으로 바로 찾아올 수 있도록 같은 자료를 이름·주소·전화와 함께 정리한 것입니다. 영업시간·요금·운행 시각은 바뀔 수 있으니 방문 전에 원본 사이트나 해당 업소에 확인하세요.</p>
+</div></footer>
+</body>
+</html>
