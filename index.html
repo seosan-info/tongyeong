@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>통영시 생활정보 | 병의원·약국·마트·놀이터 902곳 · 축제·공연 12건</title>
-<meta name="description" content="통영시 생활 정보를 한 장에. 병의원·약국 187, 마트·편의·전통시장 521, 운동·체육 159, 놀이터·키즈카페 35곳, 통영시청에서 차로 3시간 안 아이 나들이 854곳(1시간 169·1~2시간 465·2~3시간 220), 축제·공연·전시 12건, 12월 할인·이벤트 47개 브랜드(133개 지점), 통영 시내버스 128개 노선까지 2026년 12월 12일 기준 공개 자료와 지도 교차확인으로 정리했습니다.">
+<title>통영시 생활정보 | 병의원·약국·마트·놀이터 902곳 · 축제·공연 10건</title>
+<meta name="description" content="통영시 생활 정보를 한 장에. 병의원·약국 187, 마트·편의·전통시장 521, 운동·체육 159, 놀이터·키즈카페 35곳, 통영시청에서 차로 3시간 안 아이 나들이 854곳(1시간 169·1~2시간 465·2~3시간 220), 축제·공연·전시 10건, 12월 할인·이벤트 47개 브랜드(133개 지점), 통영 시내버스 128개 노선까지 2026년 12월 12일 기준 공개 자료와 지도 교차확인으로 정리했습니다.">
 <meta name="keywords" content="통영, 동피랑, 서피랑, 통영케이블카, 미륵산, 한산도, 통영 병원, 야간병원, 소아과, 아이랑 갈만한곳, 마트 휴무일, 축제, 통영국제음악당, 시내버스 시간표">
 <meta name="theme-color" content="#f5f6f2">
 <meta property="og:type" content="website">
@@ -692,7 +692,7 @@ body.lock{overflow:hidden}
 .card .ico{flex:0 0 auto;display:grid;place-items:center;width:36px;height:36px;border-radius:11px;background:var(--tint,#f1f3ee);color:var(--c,#3d4a44)}
 .card .ico svg{width:19px;height:19px}
 .card-id{flex:1;min-width:0}
-.card h3{margin:0;font-size:16px;font-weight:750;line-height:1.34;letter-spacing:-.028em;color:var(--ink);word-break:keep-all}
+.card h3{margin:0;font-size:16px;font-weight:750;line-height:1.34;letter-spacing:-.028em;color:var(--ink);word-break:keep-all;overflow-wrap:anywhere}
 .chip{display:inline-block;max-width:100%;margin-top:5px;padding:2px 7px;border-radius:7px;background:#f2f4ef;color:var(--ink2);
   font-size:11.5px;font-weight:650;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;vertical-align:top}
 .addr{display:flex;gap:6px;margin:11px 0 0;font-size:12.8px;line-height:1.5;color:var(--ink2);word-break:keep-all}
@@ -1178,6 +1178,12 @@ body.lock{overflow:hidden}
 .tsearch.has-q .tclear{display:block}
 .tchips{display:flex;gap:6px;overflow-x:auto;padding:0 0 6px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
 .tchips::-webkit-scrollbar{display:none}
+.tnotice{padding:16px 16px 14px;border:1px solid #d6e2ee;background:#f5f9fd;border-radius:14px}
+.tnotice .tn-h{margin:0 0 8px;font-size:15px;font-weight:760;color:var(--ink)}
+.tnotice .tn-b{margin:0;font-size:13.5px;line-height:1.62;color:#3c4a57;word-break:keep-all;overflow-wrap:anywhere}
+.tnotice .tn-i{margin:10px 0 0;font-size:13px;line-height:1.5;font-weight:650;color:#2f6b8f;word-break:keep-all;overflow-wrap:anywhere}
+.tnotice .tn-l{margin:12px 0 0;display:flex;gap:8px;flex-wrap:wrap}
+.tnotice .tn-l a{padding:7px 11px;border:1px solid #cddbe8;border-radius:9px;background:#fff;font-size:13px;font-weight:700;color:#1f5b86;text-decoration:none}
 .tchip{flex:0 0 auto;height:32px;padding:0 12px;border:1px solid var(--line);border-radius:999px;background:#fff;color:var(--ink2);font:inherit;font-size:13px;font-weight:600;cursor:pointer;white-space:nowrap}
 .tchip[aria-pressed="true"]{background:var(--green);border-color:var(--green);color:#fff}
 .thint{margin:2px 0 0;font-size:12.5px;color:var(--muted);line-height:1.5}
@@ -1916,7 +1922,7 @@ const TIERS = [
   { id:'clinic',  label:'🏥 병의원·약국',  sm:'🏥 병의원·약국',   icon:'medical', cat:'clinic', cats:['clinic','pharm'],
     subs:[['night','🌙 야간진료'],['holiday','🗓 일·공휴일 진료'],['소아청소년과','소아청소년과'],['내과·가정의학과','내과·가정의학과'],['이비인후과','이비인후과'],
           ['정형외과·외과','정형외과·외과'],['산부인과','산부인과'],['피부과·비뇨기과·신경과','피부과·비뇨기과·신경과'],
-          ['일반의원','일반의원'],['치과','치과'],['한의원·한방','한의원·한방'],['안과·기타 전문과','안과·기타'],['종합병원·응급','종합병원·응급'],['병원·요양병원','병원·요양병원'],['약국','약국']] },
+          ['일반의원','일반의원'],['치과','치과'],['한의원·한방','한의원·한방'],['안과·기타','안과·기타 전문과'],['보건기관','보건기관'],['종합병원·응급','종합병원·응급'],['병원·요양병원','병원·요양병원'],['약국','약국']] },
   { id:'mart',    label:'🛒 마트·편의',    sm:'🛒 마트·편의',   icon:'mart', cat:'mart',
     subs:[['대형마트·슈퍼','대형마트·슈퍼'],['동네마트·식자재','동네마트·식자재'],['전통시장','전통시장'],['편의점','편의점'],['생활·편의','생활·편의']] },
   { id:'fitness', label:'💪 운동·체육',    sm:'💪 운동·체육',   icon:'fitness', cat:'fit',
@@ -2180,7 +2186,7 @@ function evMatch(e, m){
   if (m !== 'all' && evMonthsOf(e).indexOf(m) < 0) return false;
   return true;
 }
-const EV_SUBS = ['축제·행사', '공연'];
+const EV_SUBS = ['축제·행사', '공연', '전시'];
 function evSubMatch(e, t){ return t === 'all' || e.tlabel === t; }
 /* 소분류 칩 숫자 — 지금 고른 달(state.evm) 기준 */
 function evSubCount(t){ return EVENTS.filter(e => evSubMatch(e, t) && evMatch(e, state.evm)).length; }
@@ -2257,8 +2263,8 @@ function renderSubs(){
   if (state.tier === 'bus'){
     el.subs.classList.add('on');
     el.subs.innerHTML = chipRow(null, TIERS.find(x => x.id === 'bus').subs
-      .filter(([id]) => id === 'city' || busCount(id) > 0)
-      .map(([id, label]) => [id, label, busCount(id), state.sub === id]), 'sub', 'split2');
+      .filter(([id]) => id === 'city' || id === 'inter' || busCount(id) > 0)
+      .map(([id, label]) => [id, label, (id === 'inter' && !TERM_ROUTES.length) ? '' : busCount(id), state.sub === id]), 'sub', 'split2');
     return;
   }
   if (state.tier === 'events'){
@@ -2677,6 +2683,7 @@ function renderCity(){
     + `<h2 class="grp" style="--tint:#e8f1f6;--c:#2f6b8f"><span class="gi">${svg('bus')}</span>통영 버스 ${rows.length}개 노선<span class="gn">첫차 · 막차</span><span class="rule"></span></h2>`
     + `<p class="nstop-guide" style="margin:0 0 10px">${B_NOTE_CITY}</p>`
     + `<div class="grid">${cards}</div>`
+    + (TERM_ROUTES.length ? '' : `<p class="nstop-guide" style="margin:0 0 10px"><b>시외·고속버스</b> 출발 시각·예매는 버스타고·티머니GO 등 공식 예매처에서 확인하세요. 위쪽 <b>시외·고속·공항</b> 탭에 터미널 안내와 예매처 링크가 있습니다.</p>`)
     + `<p class="nstop-upd" style="margin-top:14px">출처 · ${B_SRC_CITY}</p>`;
   nstopBind();
 }
@@ -2740,7 +2747,19 @@ function termCard(r){
     </div>
   </article>`;
 }
+/* 시외·고속버스 자료가 없는 사이트: 출발 시각·예매는 공식 예매처 안내로 대신한다 */
+function termNotice(){
+  const ti = (typeof TERM_INFO === 'object' && TERM_INFO) ? TERM_INFO : {};
+  const info = [ti.name, ti.addr, ti.tel ? '☎ ' + ti.tel : ''].filter(Boolean).join(' · ');
+  return `<div class="term"><div class="tnotice">
+    <p class="tn-h">시외·고속버스 안내</p>
+    <p class="tn-b">출발 시각과 예매는 <b>버스타고·티머니GO·코버스</b> 등 공식 예매처에서 확인하세요. 이 사이트는 시내버스 노선표만 정리하고 있어, 시외·고속버스 시간표는 실시간으로 바뀌는 공식 예매처 화면에서 보는 편이 정확합니다.</p>
+    ${info ? `<p class="tn-i">${termEsc(info)}</p>` : ''}
+    <p class="tn-l"><a href="https://www.bustago.or.kr/newweb/kr/ticket/ticket.do" target="_blank" rel="noopener">버스타고</a><a href="https://www.tmoneygo.com" target="_blank" rel="noopener">티머니GO</a><a href="https://www.kobus.co.kr/mrs/rotinf.do" target="_blank" rel="noopener">코버스</a></p>
+  </div></div>`;
+}
 function termUI(){
+  if (!TERM_ROUTES.length) return termNotice();
   const chip = (key, val, label) => `<button type="button" class="tchip" data-${key}="${val}" aria-pressed="${TERM_ST[key] === val}">${label}</button>`;
   return `<div class="term">
     <div class="tsearch${TERM_ST.q ? ' has-q' : ''}">
