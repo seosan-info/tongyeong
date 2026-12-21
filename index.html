@@ -2,6 +2,7 @@
 <html lang="ko">
 <head>
 <meta charset="utf-8">
+<meta name="msvalidate.01" content="012893B00B7B590B36D1CFA6C1F31504" />
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>통영시 심야약국·일요일 병원·마트 휴무일·아이 나들이 생활정보 | 통영시생활정보</title>
 <meta name="description" content="통영시 생활정보 — 심야약국·일요일 문 연 병원·약국 187곳, 시내버스 시간표·실시간 도착, 아이 나들이 857곳, 축제·공연 21건, 놀이터·키즈 35곳, 대형마트·전통시장 휴무일과 동네 할인까지 한눈에 확인하세요.">
@@ -4330,8 +4331,7 @@ function nsCard(d, g){
   const body = items.length
     ? '<ol class="nlist">' + items.map(nsRow).join('') + '</ol>'
     : (res && res.loading ? '<p class="nempty">실시간 도착정보 확인 중…</p>'
-      : '<p class="nempty">' + (nsNight() ? '현재 도착 예정 버스 없음 · 운행 종료 시간대일 수 있습니다'
-      : '지금 이 방면으로 다가오는 버스가 없습니다') + '</p>');
+      : '<p class="nstop-note">이 지역은 TAGO 실시간 도착정보가 제공되지 않아 아래 시간표 기준으로 안내합니다</p>');
   return '<article class="ndir' + (items.length ? ' is-live' : '') + '">'
     + '<header><button type="button" class="ndir-nm" data-stop-map data-nm="' + nsEsc((d.node && d.node.nm) || g.name)
     + '" data-no="' + nsEsc((d.node && d.node.no) || '') + '" data-lat="' + (d.node && d.node.lat != null ? d.node.lat : '')

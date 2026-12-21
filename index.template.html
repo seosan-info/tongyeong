@@ -2,6 +2,7 @@
 <html lang="ko">
 <head>
 <meta charset="utf-8">
+<meta name="msvalidate.01" content="012893B00B7B590B36D1CFA6C1F31504" />
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>통영시 생활정보 | 병의원·약국·마트·놀이터 __NP__곳 · 축제·공연 __NE__건</title>
 <meta name="description" content="통영시 생활 정보를 한 장에. 병의원·약국 __NC__, 마트·편의·전통시장 __NM__, 운동·체육 __NF__, 놀이터·키즈카페 __NK__곳, 통영시청에서 차로 2시간 안 아이 나들이 __NJ__곳(__J1__·__J2__), 축제·공연·전시 __NE__건, 12월 할인·이벤트 __ND__개 브랜드(__NS__개 지점), 통영 시내버스 __NB__개 노선까지 2026년 12월 13일 기준 공개 자료와 지도 교차확인으로 정리했습니다.">
@@ -3981,8 +3982,7 @@ function nsCard(d, g){
   const body = items.length
     ? '<ol class="nlist">' + items.map(nsRow).join('') + '</ol>'
     : (res && res.loading ? '<p class="nempty">실시간 도착정보 확인 중…</p>'
-      : '<p class="nempty">' + (nsNight() ? '현재 도착 예정 버스 없음 · 운행 종료 시간대일 수 있습니다'
-      : '지금 이 방면으로 다가오는 버스가 없습니다') + '</p>');
+      : '<p class="nstop-note">이 지역은 TAGO 실시간 도착정보가 제공되지 않아 아래 시간표 기준으로 안내합니다</p>');
   return '<article class="ndir' + (items.length ? ' is-live' : '') + '">'
     + '<header><button type="button" class="ndir-nm" data-stop-map data-nm="' + nsEsc((d.node && d.node.nm) || g.name)
     + '" data-no="' + nsEsc((d.node && d.node.no) || '') + '" data-lat="' + (d.node && d.node.lat != null ? d.node.lat : '')
